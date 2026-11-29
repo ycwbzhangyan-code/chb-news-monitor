@@ -1,5 +1,51 @@
 [
   {
+    "report_date": "2026-11-29",
+    "generated_at": "2026-11-29T04:11:26.781Z",
+    "stats": {
+      "total": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "tiers": {
+      "B": [],
+      "C": [],
+      "X": []
+    },
+    "by_category": {},
+    "run_health": {
+      "run_at": "2026-11-29T04:06:23.323Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "581/689源正常，108源失败，命中2148"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [],
+      "note": ""
+    }
+  },
+  {
     "report_date": "2026-11-28",
     "generated_at": "2026-11-28T05:12:36.868Z",
     "stats": {
@@ -47,7 +93,7 @@
   },
   {
     "report_date": "2026-11-26",
-    "generated_at": "2026-11-28T05:12:36.909Z",
+    "generated_at": "2026-11-29T04:11:26.819Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -109,7 +155,7 @@
   },
   {
     "report_date": "2026-11-25",
-    "generated_at": "2026-11-28T05:12:36.934Z",
+    "generated_at": "2026-11-29T04:11:26.841Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -175,7 +221,7 @@
   },
   {
     "report_date": "2026-11-24",
-    "generated_at": "2026-11-28T05:12:36.959Z",
+    "generated_at": "2026-11-29T04:11:26.861Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -341,7 +387,7 @@
   },
   {
     "report_date": "2026-11-23",
-    "generated_at": "2026-11-28T05:12:36.981Z",
+    "generated_at": "2026-11-29T04:11:26.881Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -411,7 +457,7 @@
   },
   {
     "report_date": "2026-11-22",
-    "generated_at": "2026-11-28T05:12:37.002Z",
+    "generated_at": "2026-11-29T04:11:26.900Z",
     "stats": {
       "total": 1,
       "A": 0,
