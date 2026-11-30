@@ -1,5 +1,51 @@
 [
   {
+    "report_date": "2026-11-30",
+    "generated_at": "2026-11-30T04:46:11.622Z",
+    "stats": {
+      "total": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "tiers": {
+      "B": [],
+      "C": [],
+      "X": []
+    },
+    "by_category": {},
+    "run_health": {
+      "run_at": "2026-11-30T04:40:23.463Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "596/689源正常，93源失败，命中1868"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [],
+      "note": ""
+    }
+  },
+  {
     "report_date": "2026-11-29",
     "generated_at": "2026-11-29T04:11:26.781Z",
     "stats": {
@@ -93,7 +139,7 @@
   },
   {
     "report_date": "2026-11-26",
-    "generated_at": "2026-11-29T04:11:26.819Z",
+    "generated_at": "2026-11-30T04:46:11.684Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -155,7 +201,7 @@
   },
   {
     "report_date": "2026-11-25",
-    "generated_at": "2026-11-29T04:11:26.841Z",
+    "generated_at": "2026-11-30T04:46:11.712Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -221,7 +267,7 @@
   },
   {
     "report_date": "2026-11-24",
-    "generated_at": "2026-11-29T04:11:26.861Z",
+    "generated_at": "2026-11-30T04:46:11.738Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -387,7 +433,7 @@
   },
   {
     "report_date": "2026-11-23",
-    "generated_at": "2026-11-29T04:11:26.881Z",
+    "generated_at": "2026-11-30T04:46:11.768Z",
     "stats": {
       "total": 1,
       "A": 0,
