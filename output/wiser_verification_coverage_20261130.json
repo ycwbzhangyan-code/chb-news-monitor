@@ -139,5 +139,20 @@
       "entry": "/sitemap/YYYYMMDD/pns.xml 按日期",
       "status": "窗口约1个月，回补引擎可用"
     }
-  ]
+  ],
+  "ocr_capability": {
+    "added_at": "2026-11-30T07:11:05.889Z",
+    "trigger": "用户指出明报11-24报道的创兴在图片表格里、繁体简称「創興」，HTML正文核验会漏检",
+    "implementation": "scripts/image_ocr_verify.js：抓文章内图片→Tesseract chi_tra+eng OCR→检测繁简/简称创兴（简称需金融语境）",
+    "language_pack": "tessdata/chi_tra.traineddata（59MB，随项目发布）",
+    "integration": [
+      "linkback_wiser_archive.js：verifyLinkWithOcr 正文失败后降级OCR，回填标 body_scope=image_ocr",
+      "broad_scan.js：正文无创兴时按全局预算OCR兜底，新增 verified_by=image_ocr 标记"
+    ],
+    "validated": {
+      "user_screenshot": "OCR准确识别「創 興 12 個 月 4.15 厘 1,000 美元...」（繁体简称+空格）",
+      "mingpao_1124": "正文含創興银行4.15厘雲利率，已回补核验（#4）",
+      "judge_regression": "7/7 通过"
+    }
+  }
 }

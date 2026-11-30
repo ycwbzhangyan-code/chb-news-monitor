@@ -29,6 +29,8 @@ const HDR = {
   'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
   'Accept-Language': 'zh-HK,zh-TW;q=0.9,zh;q=0.8',
 };
+// 完整行名 + 繁简变体；简称「創興/创兴」由 image_ocr_verify 在金融语境下单独判定，
+// 避免正文里「創興業」等词误伤。
 const CHB = /(创兴银行|創興銀行|创興銀行|Chong\s*Hing\s*Bank|Chong\s*Hing|chbank)/i;
 
 // 高价值媒体 sitemap —— 提供真实文章 URL（不是 GNews 加密链接）
@@ -309,13 +311,31 @@ async function main() {
     }
   }
 
+  // 图片 OCR 很昂贵（每篇要下载+识别多张图），设全局预算防止每日采集超时。
+  // 正文已含创兴的报道不需要 OCR；只有正文无创兴的候选才消耗预算。
+  const OCR_MAX_PER_RUN = parseInt(process.env.OCR_MAX_PER_RUN || '6', 10);
+  let ocrBudget = OCR_MAX_PER_RUN;
   const results = await mapLimit(uniq, 2, async (c) => {
     const html = await getText(c.url, 15000, !!c.useCurl);
     await new Promise(r => setTimeout(r, 600)); // 每篇后限速，避免 WAF
     if (!html) return null;
     scanned++;
     const body = stripBody(html);
-    if (!CHB.test(body)) return null;
+    let ocrHit = null;
+    if (!CHB.test(body)) {
+      // 正文无创兴：降级到图片 OCR。
+      // Wiser 宽口径记录中大量报道的创兴只出现在利率表格图片里，且用繁体简称「創興」。
+      // 受全局预算限制：每天最多 OCR OCR_MAX_PER_RUN 篇，优先保障正文通道不被拖慢。
+      if (ocrBudget > 0 && /<img\b/i.test(html)) {
+        ocrBudget--;
+        try {
+          const { verifyImagesInHtml } = require('./image_ocr_verify.js');
+          const o = verifyImagesInHtml(html, c.url, { maxImages: parseInt(process.env.OCR_MAX_IMAGES || '8', 10) });
+          if (o.ok) ocrHit = o;
+        } catch (e) {}
+      }
+      if (!ocrHit) return null;
+    }
     const meta = extractMeta(html, c.url);
     let date = meta.date || (c.lastmod || '').slice(0, 10);
     if (!date) {
@@ -329,11 +349,13 @@ async function main() {
     if (existHashes.has(urlHash) || existUrls.has(c.url)) { skippedDup++; return null; }
     const key = normalizeKey(meta.title);
     const hitMatch = body.match(new RegExp('.{0,80}(?:' + CHB.source + ').{0,140}', 'i'));
-    const evidence = hitMatch ? hitMatch[0] : body.slice(0, 300);
+    const evidence = ocrHit ? ocrHit.evidence : (hitMatch ? hitMatch[0] : body.slice(0, 300));
     const base = {
       source: c.source, srcId: c.srcId, title: meta.title || '',
       url: c.url, date: date || new Date().toISOString().slice(0, 10),
       titleHasChb, body: evidence, hash: urlHash, key,
+      verified_by: ocrHit ? 'image_ocr' : 'body',
+      ocr_kind: ocrHit ? ocrHit.kind : '',
     };
     if (key && existKeys.has(key)) {
       // 命中完整同题：优先回填同日期的 Wiser 无链接记录（精确标题+日期双条件）
@@ -346,19 +368,22 @@ async function main() {
     return base;
   });
 
+  let ocrHitCount = 0;
   for (const r of results) {
     if (!r) continue;
     found.push(r);
+    if (r.verified_by === 'image_ocr') ocrHitCount++;
     if (r.titleHasChb) titleHit++; else bodyHit++;
   }
 
   console.log('\n=== 扫描结果 ===');
   console.log('抓取正文: ' + scanned + ' | 正文含创兴: ' + found.length + '（标题含 ' + titleHit + ' / ★标题不含正文含 ' + bodyHit + '）');
+  if (ocrHitCount) console.log('其中 ★图片OCR命中（正文无创兴、图片含繁体創興）: ' + ocrHitCount + ' 篇');
   console.log('日期过旧跳过: ' + skippedDate + ' | 重复跳过: ' + skippedDup);
   console.log('\n★ 自主发现（标题不含创兴、正文含）:');
   found.filter(f => !f.titleHasChb).forEach(f => console.log('  - [' + f.source + '] ' + f.date + ' ' + f.title.slice(0, 55)));
 
-  const log = { run: new Date().toISOString(), days: DAYS, dry: DRY, scanned, found: found.length, titleHit, bodyHit, skippedDate, skippedDup, items: found };
+  const log = { run: new Date().toISOString(), days: DAYS, dry: DRY, scanned, found: found.length, titleHit, bodyHit, ocrHitCount, skippedDate, skippedDup, items: found };
   fs.writeFileSync(LOG_FILE, JSON.stringify(log, null, 2), 'utf-8');
 
   if (DRY) {

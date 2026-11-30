@@ -417,6 +417,35 @@ async function verifyLink(url) {
   return { ok: true, evidence: ev, bytes: html.length, body_len: body.length, scope };
 }
 
+/**
+ * 图片 OCR 降级核验：HTML 正文没抓到创兴时，抓文章内图片 OCR。
+ * 覆盖 Wiser 那种「创兴只出现在图片表格里、且用繁体简称『創興』」的报道。
+ * 只有 HTML 判据明确失败（非抓取受限）时才调用，避免每张图都 OCR 拖慢速度。
+ */
+async function verifyLinkWithOcr(url) {
+  const r = await verifyLink(url);
+  if (r.ok) return r;
+  // blocked / fetch_failed 是抓取层问题，OCR 也无能为力
+  if (r.reason === 'blocked' || r.reason === 'fetch_failed') return r;
+  let html;
+  try {
+    html = FETCH_HOOK ? await FETCH_HOOK(url) : curlText(url, 25);
+  } catch (e) { return r; }
+  if (!html || html.length < 500) return r;
+  try {
+    const { verifyImagesInHtml } = require('./image_ocr_verify.js');
+    const o = verifyImagesInHtml(html, url, { maxImages: parseInt(process.env.OCR_MAX_IMAGES || '15', 10) });
+    if (o.ok) {
+      return {
+        ok: true, evidence: o.evidence, scope: 'image_ocr:' + o.kind,
+        bytes: html.length, body_len: 0, images_scanned: o.imagesScanned,
+        ocr_hit: true, html_reason: r.reason,
+      };
+    }
+  } catch (e) {}
+  return { ...r, ocr_scanned: true };
+}
+
 if (require.main !== module) { module.exports = { verifyLink, coreContent, bodyZoneText, setFetchHook: (f) => { FETCH_HOOK = f; } }; }
 else (async () => {
   const news = loadJSON(NEWS_FILE, []);
@@ -433,7 +462,7 @@ else (async () => {
     const revokes = [];
     const pendings = [];
     await mapLimit(done, CONCURRENCY, async (it) => {
-      const v = await verifyLink(it.link);
+      const v = await verifyLinkWithOcr(it.link);
       if (v.ok) {
         keep++;
         if (!DRY) {
@@ -587,7 +616,7 @@ else (async () => {
         results.push({ id: it.id, source: it.source_name, title: target.slice(0, 40), result: 'candidate', url: cand, cov: +bestCov.toFixed(2) });
         return;
       }
-      const v = await verifyLink(cand);
+      const v = await verifyLinkWithOcr(cand);
       if (!v.ok) {
         state.attempts[it.id] = { at: now, result: 'verify_fail', reason: v.reason, url: cand, cov: +bestCov.toFixed(2) };
         results.push({ id: it.id, source: it.source_name, title: target.slice(0, 40), result: 'verify_fail', reason: v.reason, url: cand });
@@ -602,10 +631,17 @@ else (async () => {
         it.linkback_evidence = v.evidence.slice(0, 260);
         it.body_verified = true;
         it.verified_at = now;
-        it.body_scope = 'linkback_article_body';
+        it.body_scope = v.ocr_hit ? 'image_ocr' : 'linkback_article_body';
+        if (v.ocr_hit) {
+          it.ocr_kind = v.scope;                 // image_ocr:full_name / short_name_with_finance
+          it.ocr_images_scanned = v.images_scanned;
+          it.ocr_html_reason = v.html_reason;    // HTML 判据为何失败（no_chb_in_body 等）
+        }
         it.link_status = 'linkback_verified';
-        it.description = `Wiser归档原文回补·正文核验含创兴：${v.evidence.slice(0, 200)}`;
-        it.tier_reason = (it.tier_reason || '').includes('回补') ? it.tier_reason : `Wiser归档·正文已核验（原文回补 cov=${bestCov.toFixed(2)}）`;
+        it.description = v.ocr_hit
+          ? `Wiser归档原文回补·图片OCR核验含创兴(繁体)：${v.evidence.slice(0, 200)}`
+          : `Wiser归档原文回补·正文核验含创兴：${v.evidence.slice(0, 200)}`;
+        it.tier_reason = (it.tier_reason || '').includes('回补') ? it.tier_reason : `Wiser归档·${v.ocr_hit ? '图片OCR' : '正文'}已核验（原文回补 cov=${bestCov.toFixed(2)}）`;
         state.done[it.id] = { at: now, url: cand, cov: +bestCov.toFixed(2) };
         backfilled++;
       } else { backfilled++; }
