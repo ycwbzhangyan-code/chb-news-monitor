@@ -69,6 +69,16 @@ const LIST_PAGES = [
     linkRe: /href=["'](https:\/\/hk\.ulifestyle\.com\.hk\/(?:topic|activity)\/detail\/\d+[^"']*)["']/gi },
 ];
 
+// 站内搜索入口：对无按日期 sitemap、栏目页仅当日的媒体，用关键词搜索逐页回溯。
+// hket 实测 service.hket.com/search/result?dis=basic&keyword=..&p=N（POST）可翻页至 2025 年。
+// 每天只取前 1-2 页（最新），即可覆盖当日新增，实现主动监测。
+const SEARCH_PAGES = [
+  { name: '香港經濟日報·搜尋', srcId: 's0160',
+    endpoint: 'https://service.hket.com/search/result?dis=basic',
+    keywords: ['創興銀行'], pages: 2,
+    linkRe: /href="(https?:\/\/[a-z]+\.hket\.com\/article\/\d+[^"]*)"[^>]*title="([^"]+)"/gi },
+];
+
 const argv = process.argv.slice(2);
 function arg(name, def) {
   const i = argv.indexOf('--' + name);
@@ -92,6 +102,20 @@ function curlText(url, timeout = 15000) {
     let t = buf.toString('utf8');
     if ((t.match(/\uFFFD/g) || []).length > 5) t = buf.toString('gbk');
     return t;
+  } catch (e) { return null; }
+}
+
+// POST 抓取：hket 站内搜索翻页必须用 POST（GET 的 p 参数无效）
+function curlPostText(url, timeout = 20000) {
+  try {
+    const secs = Math.max(5, Math.ceil(timeout / 1000));
+    const origin = (() => { try { return new URL(url).origin + '/'; } catch (e) { return ''; } })();
+    const args = ['-sL', '--compressed', '--max-time', String(secs), '-X', 'POST',
+      '-A', HDR['User-Agent'], '-H', 'Accept-Language: ' + HDR['Accept-Language']];
+    if (origin) args.push('-H', 'Referer: ' + origin);
+    args.push(url);
+    const buf = execFileSync('curl', args, { maxBuffer: 12 * 1024 * 1024, timeout: timeout + 5000 });
+    return buf.toString('utf8');
   } catch (e) { return null; }
 }
 
@@ -237,6 +261,22 @@ async function main() {
       const picked = [...links].slice(0, MAX_PER_SITE).map(u => ({ url: u, lastmod: '', source: lp.name, srcId: lp.srcId, useCurl: !!lp.useCurl }));
       candidates.push(...picked);
       console.log('  [栏目页] ' + lp.name + ': ' + links.size + ' 篇，取 ' + picked.length);
+    }
+  }
+  for (const sp of SEARCH_PAGES) {
+    for (const kw of sp.keywords) {
+      const links = new Set();
+      for (let p = 1; p <= sp.pages; p++) {
+        const url = sp.endpoint + '&keyword=' + encodeURIComponent(kw) + '&p=' + p;
+        const html = curlPostText(url, 20000);
+        if (!html || isBlocked(html)) break;
+        sp.linkRe.lastIndex = 0;
+        let m;
+        while ((m = sp.linkRe.exec(html)) !== null) links.add(m[1]);
+      }
+      const picked = [...links].slice(0, MAX_PER_SITE).map(u => ({ url: u, lastmod: '', source: sp.name + '·' + kw, srcId: sp.srcId }));
+      candidates.push(...picked);
+      console.log('  [站内搜索] ' + sp.name + '「' + kw + '」: ' + links.size + ' 篇，取 ' + picked.length);
     }
   }
   console.log('\n候选 URL 合计: ' + candidates.length);

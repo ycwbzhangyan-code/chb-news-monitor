@@ -1,0 +1,2397 @@
+{
+  "attempts": {
+    "5": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.28（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053968/za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E7%9C%BE%E5%AE%89za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "10": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.61（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "28": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4569509/英鎊定期2026丨英國加息周期開啟可撐英鎊轉勢？1周先享回報16厘",
+      "cov": 1
+    },
+    "30": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.57（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "35": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4152855/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "43": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "45": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "46": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/大眾銀行港元定存利率-大眾銀行港元定期存款優惠每日更新",
+      "cov": 0.92
+    },
+    "49": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4565162/美元定存2026丨外資行突出招1個月快賺7厘",
+      "cov": 1
+    },
+    "56": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4225048/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "57": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "noun_list_only",
+      "url": "https://wealth.hket.com/article/4224765/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "79": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "80": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.69（阈值0.92）",
+      "best_url": "https://news.mingpao.com/pns/%e7%b6%93%e6%bf%9f/article/20261111/s00004/1794329478444/%e5%af%8c%e9%82%a612%e5%80%8b%e6%9c%88%e6%be%b3%e5%85%83%e5%ae%9a%e5%ad%98%e5%b9%b4%e5%88%a9%e7%8e%874-8%e5%8e%98"
+    },
+    "81": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.73（阈值0.92）",
+      "best_url": "https://news.mingpao.com/pns/%e7%b6%93%e6%bf%9f/article/20261111/s00004/1794329478444/%e5%af%8c%e9%82%a612%e5%80%8b%e6%9c%88%e6%be%b3%e5%85%83%e5%ae%9a%e5%ad%98%e5%b9%b4%e5%88%a9%e7%8e%874-8%e5%8e%98"
+    },
+    "90": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.28（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053968/za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E7%9C%BE%E5%AE%89za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "102": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.57（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "112": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「港元定期 88厘vs20厘超短期綽頭」无结果"
+    },
+    "123": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/大眾銀行港元定存利率-大眾銀行港元定期存款優惠每日更新",
+      "cov": 0.92
+    },
+    "128": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「紐元定期 12月加息？1個月存期賺5」无结果"
+    },
+    "129": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "130": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.85（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4206906/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "138": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.57（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "142": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.28（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053968/za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E7%9C%BE%E5%AE%89za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "145": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.83（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4101538/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "146": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4551400/美元定存2026丨中資行鎖長錢+1年期存息高見4.32厘",
+      "cov": 1
+    },
+    "147": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "152": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.61（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "153": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.81（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4217359/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "154": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "166": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "175": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "176": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213842/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "179": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213071/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "180": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213086/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "181": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213071/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "182": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/大眾銀行港元定存利率-大眾銀行港元定期存款優惠每日更新",
+      "cov": 0.92
+    },
+    "184": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.56（阈值0.92）",
+      "best_url": "https://inews.hket.com/article/4122989/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "187": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "190": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "192": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4542700/港元定期2026丨20銀行搶長錢+一年存息高見3.55厘",
+      "cov": 1
+    },
+    "194": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "196": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "197": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.86（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4199469/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "198": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "199": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "200": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "201": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.61（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "203": {
+      "at": "2026-11-30T06:03:10.612Z",
+      "result": "verify_fail",
+      "reason": "list_page_pattern",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4540263/港元活期存款2026丨息率搶高見7.88厘+入場門檻一覽"
+    },
+    "205": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "207": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "208": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "211": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www1.hkej.com/dailynews/property/article/4537904/SIERRA+SEA+2C加推53伙+周六發售",
+      "cov": 1
+    },
+    "216": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "219": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://ps.hket.com/article/4207519/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "221": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "228": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.57（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "229": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "230": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "231": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4206887/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "232": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4206887/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "233": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4152855/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "234": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "235": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4206217/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "236": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/大眾銀行港元定存利率-大眾銀行港元定期存款優惠每日更新",
+      "cov": 0.92
+    },
+    "237": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4217315/?mtc=40001&srkw=港元定存",
+      "cov": 0.94
+    },
+    "239": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4206217/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "240": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4206906/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "243": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "244": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "fetch_failed",
+      "url": "https://www1.hkej.com/dailynews/headline/article/4533647/東亞按揭搶客+傳現金回贈加至2%",
+      "cov": 1
+    },
+    "245": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4532971/加元定期2026丨加拿大加息呼聲漲+發鈔行搶先調高加元存息",
+      "cov": 1
+    },
+    "248": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "noun_list_only",
+      "url": "https://wealth.hket.com/article/4205244/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "250": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "251": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "252": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.28（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053968/za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E7%9C%BE%E5%AE%89za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "253": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3896201/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "254": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "258": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "259": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4530686/港元定期2026丨加息戰白熱化+中資行6厘迎戰+10月存息一覽",
+      "cov": 1
+    },
+    "260": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "264": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "266": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.57（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "267": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4206215/?mtc=40001&srkw=創興銀行",
+      "cov": 0.92
+    },
+    "268": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "269": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "270": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "271": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://ps.hket.com/article/4203259/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "276": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "277": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4217315/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "278": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「創興上調按揭回贈至1.7% 屬市場最」无结果"
+    },
+    "279": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "noun_list_only",
+      "url": "https://wealth.hket.com/article/4191368/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "280": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.35（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "281": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.88（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "283": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.86（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4045660/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "284": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4199460/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "285": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "286": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "fetch_failed",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4523620/創興銀行中期多賺28%",
+      "cov": 1
+    },
+    "287": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "292": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4199469/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "293": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "294": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "298": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4030451/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "299": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "300": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.88（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/3830121/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "304": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4197898/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "305": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.85（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4135837/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "307": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.88（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4200213/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "308": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.90（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4098971/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "315": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4206619/?mtc=40001&srkw=港元定存",
+      "cov": 0.93
+    },
+    "316": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.75（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3827487/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "317": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://wealth.hket.com/article/4186443/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "320": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "321": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "322": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "325": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://wealth.hket.com/article/4186443/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "327": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4193976/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "331": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.88（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "333": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4191765/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "334": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4191767/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "337": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "338": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.75（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3971331/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "339": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "noun_list_only",
+      "url": "https://wealth.hket.com/article/4191505/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "340": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.88（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4191368/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "341": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "342": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4199469/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "343": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.75（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4200213/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "344": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4190283/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "345": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.28（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053968/za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E7%9C%BE%E5%AE%89za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "346": {
+      "at": "2026-11-30T06:03:13.193Z",
+      "result": "verify_fail",
+      "reason": "list_page_pattern",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4506113/美元定存2026丨聯儲局加息五五波+大行突推3個月5厘存息"
+    },
+    "347": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4188495/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "348": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.85（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "351": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.81（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4147280/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "353": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4188181/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "354": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「港元定期存款 18厘爆息新優惠開搶」无结果"
+    },
+    "355": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「紐元定期 港銀上調存息 3個月8.8」无结果"
+    },
+    "365": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "367": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4191767/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "373": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "385": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "388": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "390": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.90（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "392": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4181303/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "396": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4180009/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "397": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4180006/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "398": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4179731/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "404": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4176142/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "405": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4176169/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "407": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.52（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4181303/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "409": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "413": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "414": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "415": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "416": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "420": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://wealth.hket.com/article/4170261/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "421": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4170244/?mtc=40001&srkw=創興銀行",
+      "cov": 0.94
+    },
+    "423": {
+      "at": "2026-11-30T06:03:17.444Z",
+      "result": "verify_fail",
+      "reason": "list_page_pattern",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4469518/美元定存2026丨14銀行破4厘吸客+呢間3個月見8.88厘"
+    },
+    "425": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4168815/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "429": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4167640/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "430": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "431": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "432": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "433": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "435": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.82（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4152855/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "436": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4167345/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "437": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "439": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4166473/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "443": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3897051/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "445": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "447": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.61（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "448": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "450": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "452": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.50（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053976/%E9%A6%99%E6%B8%AF%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%88%A9%E7%8E%87%E6%AF%94%E8%BC%83-%E6%9C%80%E6%96%B0%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E9%AB%98%E6%81%AF%E4%B9%8B%E9%81%B8-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "456": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "fetch_failed",
+      "url": "https://www1.hkej.com/dailynews/headline/article/4454021/銀行搶樓按+現金回贈1.4%勢再加",
+      "cov": 1
+    },
+    "457": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "460": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://wealth.hket.com/article/3909831/?mtc=40001&srkw=港元定存",
+      "cov": 0.93
+    },
+    "467": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.27（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20116883/%E9%A6%99%E6%B8%AFy%E4%B8%96%E4%BB%A3%E5%BF%AB%E6%A8%82%E6%8C%87%E6%95%B8%E6%96%B0%E4%BD%8E-30%E8%87%B345%E6%AD%B2%E8%81%B7%E5%A0%B4%E5%A3%93%E5%8A%9B%E5%A4%A7-%E8%AD%B0%E5%93%A1%E4%BF%83%E6%8E%A8%E7%A8%85%E5%8B%99%E5%84%AA%E6%83%A0%E6%95%91-%E5%B1%80%E6%96%B9%E9%95%B7%E6%96%87%E5%9B%9E%E6%87%89"
+    },
+    "469": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3938249/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "470": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.62（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "474": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "475": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "477": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4155206/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "478": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "479": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4153971/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "482": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4153669/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "484": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4441060/港元定存2026丨港元存息升浪未完+發鈔行加息搶資金",
+      "cov": 1
+    },
+    "491": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4152058/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "492": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "fetch_failed",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4439794/澳元定期2026丨存息破20厘夠進取+兼享滙價潛在4%升幅",
+      "cov": 1
+    },
+    "494": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4148811/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "496": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4176881/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "500": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "501": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4149291/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "502": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.86（阈值0.92）",
+      "best_url": "https://inews.hket.com/article/4206619/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "511": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.62（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "514": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "518": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "525": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.82（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4160562/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "527": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213831/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "542": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "544": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4131256/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "545": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4085000/?mtc=40001&srkw=港元定存",
+      "cov": 0.92
+    },
+    "548": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "noun_list_only",
+      "url": "https://wealth.hket.com/article/4129770/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "551": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.28（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053968/za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E7%9C%BE%E5%AE%89za-bank%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0-%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "552": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4127678/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "553": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.36（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4114344/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "555": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4125589/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "556": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "558": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "559": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://wealth.hket.com/article/3909899/?mtc=40001&srkw=港元定存",
+      "cov": 0.93
+    },
+    "563": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "564": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4124070/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "565": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4390559/美元定存2026丨美短期難減息+3個月美元定存企硬逾3厘",
+      "cov": 1
+    },
+    "566": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4122989/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "569": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4122473/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "571": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.87（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4101060/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "574": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "575": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "578": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "579": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4377031/港元定存2026丨中外資行高息誘客+盤點3個月存息走勢+最高6.88厘",
+      "cov": 1
+    },
+    "588": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「人民幣定期 人民幣見3年高 存息6.」无结果"
+    },
+    "591": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "592": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "597": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4109770/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "601": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4106192/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "603": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "605": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "no_index",
+      "note": "站内搜索「【稅貸戰】一年一度借平錢最後機會　稅」无结果"
+    },
+    "606": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4105698/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "609": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "610": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4349467/港元定存2026丨季結前加息+12個月長息具競爭力+回報最高有2.8厘",
+      "cov": 1
+    },
+    "615": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3938249/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "617": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4101533/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "618": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.79（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4156184/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "619": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4213071/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "621": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4100716/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "626": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "629": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.91（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4096665/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "633": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.80（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "635": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4094429/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "637": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4094026/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "638": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.62（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "639": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "640": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4090028/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "641": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "644": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4088382/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "645": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "647": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4087248/?mtc=40001&srkw=港元定存",
+      "cov": 1
+    },
+    "649": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4086645/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "650": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.62（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "656": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "658": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4082818/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "659": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4082388/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "661": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://wealth.hket.com/article/3909899/?mtc=40001&srkw=港元定存",
+      "cov": 0.93
+    },
+    "663": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.70（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "664": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4306819/港元定存丨銀行掀加息戰+恒生罕推5厘吸存款+",
+      "cov": 1
+    },
+    "665": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.90（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "666": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "670": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.88（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/4231749/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "671": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://wealth.hket.com/article/3909842/?mtc=40001&srkw=港元定存",
+      "cov": 0.93
+    },
+    "673": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://inews.hket.com/article/4206619/?mtc=40001&srkw=港元定存",
+      "cov": 0.93
+    },
+    "675": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "676": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.54（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/4200646/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    },
+    "679": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "680": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "result": "no_index",
+      "note": "该日期sitemap无记录（超出明报历史窗口约1个月）"
+    },
+    "682": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.65（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "684": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_chb_in_body",
+      "url": "https://wealth.hket.com/article/3909831/?mtc=40001&srkw=港元定存",
+      "cov": 0.96
+    },
+    "686": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4069958/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "687": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4069198/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "689": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "no_financial_context",
+      "url": "https://wealth.hket.com/article/4068769/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "693": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.90（阈值0.92）",
+      "best_url": "https://invest.hket.com/article/3908498/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C"
+    },
+    "701": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4106663/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "703": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4063226/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "705": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "verify_fail",
+      "reason": "body_too_short",
+      "url": "https://invest.hket.com/article/4066021/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "706": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.62（阈值0.92）",
+      "best_url": "https://hk.ulifestyle.com.hk/topic/detail/20053898/%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87-%E5%A4%A7%E7%9C%BE%E9%8A%80%E8%A1%8C%E6%B8%AF%E5%85%83%E5%AE%9A%E6%9C%9F%E5%AD%98%E6%AC%BE%E5%84%AA%E6%83%A0%E6%AF%8F%E6%97%A5%E6%9B%B4%E6%96%B0"
+    },
+    "709": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "result": "no_match",
+      "note": "最佳标题覆盖率 0.86（阈值0.92）",
+      "best_url": "https://wealth.hket.com/article/3909896/?mtc=40001&srkw=%E6%B8%AF%E5%85%83%E5%AE%9A%E5%AD%98"
+    }
+  },
+  "done": {
+    "4": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "url": "https://news.mingpao.com/pns/經濟/article/20261124/s00004/1795452727163/股市波動-做高息美元定存分散投資",
+      "cov": 1
+    },
+    "7": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4570272/港元定期2026丨波動市尋資金避風港+1個月vs2個月存期點揀？",
+      "cov": 1
+    },
+    "29": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4228217/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "34": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4227761/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "36": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4227588/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "39": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "url": "https://news.mingpao.com/pns/經濟/article/20261118/s00004/1794938878413/創興3個月澳元定存年利率4-5厘",
+      "cov": 1
+    },
+    "40": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4567690/澳元定期2026丨中小銀行跟加存息+邊間最吸引？",
+      "cov": 1
+    },
+    "47": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4226312/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "76": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://knowledge.hket.com/article/4223254/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "89": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4222605/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "98": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4217359/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "101": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4217311/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "111": {
+      "at": "2026-11-27T09:46:01.266Z",
+      "url": "https://news.mingpao.com/pns/經濟/article/20261106/s00004/1793898502839/澳元短期定存最高8-88厘-須防匯兌風險",
+      "cov": 1
+    },
+    "137": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4228217/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "140": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4218961/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "141": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4219093/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "158": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4217311/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "170": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4214446/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "171": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4190194/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "174": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4192093/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "177": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4190194/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "178": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "url": "https://hk.ulifestyle.com.hk/topic/detail/20053959/創興銀行港元定存利率-創興銀行港元定期存款優惠-每日更新",
+      "cov": 1
+    },
+    "183": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4544613/澳元定期2026丨發鈔行加入高息爭奪戰+最新存息一覽+",
+      "cov": 1
+    },
+    "185": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4207021/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "188": {
+      "at": "2026-11-27T09:47:39.692Z",
+      "url": "https://hk.ulifestyle.com.hk/topic/detail/20053959/創興銀行港元定存利率-創興銀行港元定期存款優惠-每日更新",
+      "cov": 1
+    },
+    "195": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4211370/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "202": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4192093/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "213": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://paper.hket.com/article/4207897/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "224": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4207557/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "241": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4205813/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "263": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://paper.hket.com/article/4203633/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "273": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4203198/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "282": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4526474/澳元定期2026丨息差優勢撐滙價+港銀加存息至4.7厘",
+      "cov": 1
+    },
+    "291": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4199041/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "296": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4198343/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "324": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4193785/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "328": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www1.hkej.com/dailynews/finnews/article/4512914/信銀國際隋洋+轉投創銀任副總裁",
+      "cov": 1
+    },
+    "332": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4510675/澳元定期2026丨澳央行放鷹+逾4.5厘存息選擇多",
+      "cov": 1
+    },
+    "356": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4188450/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "364": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4187837/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "366": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "369": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4184617/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "374": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4495399/英鎊定期2026丨港銀超前部署加存息+1年期見3.6厘",
+      "cov": 1
+    },
+    "375": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4172934/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "376": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4183596/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "384": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4492743/美元定存2026丨4厘起跳選擇多+港銀全方位吸資",
+      "cov": 1
+    },
+    "389": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www1.hkej.com/dailynews/finnews/article/4491693/創興銀行新技術+防AI「變臉」詐騙",
+      "cov": 1
+    },
+    "393": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4181366/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "394": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4491358/創興銀行引入反深度偽造技術+助客戶防範詐騙風險",
+      "cov": 1
+    },
+    "400": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4179046/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "401": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4483709/澳元定期2026丨發鈔行加澳元存息+賺息又賺價",
+      "cov": 1
+    },
+    "402": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4177523/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "403": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4176631/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "410": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4480747/港元活期存款2026丨12銀行高息爭活期+最高10厘",
+      "cov": 1
+    },
+    "418": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4171082/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "422": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4169484/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "426": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4168580/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "434": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4167379/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "438": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4166745/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "440": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4463800/英鎊定期2026丨英倫銀行議息料不變+存息鎊滙預測率先睇",
+      "cov": 1
+    },
+    "441": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4459848/澳元定期2026丨澳洲加息分歧+港銀先起動4厘以上選擇多",
+      "cov": 1
+    },
+    "442": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4163468/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "444": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4162106/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "449": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4456769/港元定存2026丨15銀行3厘以上息率大比併",
+      "cov": 1
+    },
+    "459": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4159163/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "461": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4158358/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "472": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4156184/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "480": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4154077/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "485": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4153257/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "488": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4152560/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "490": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4152415/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "493": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4148894/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "495": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4148890/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "497": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "498": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4148612/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "503": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4147280/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "504": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4146648/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "509": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4142019/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "510": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4141364/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "515": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4140746/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "516": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "517": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4140951/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "526": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "546": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4129765/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "549": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4129439/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "550": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "554": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "561": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4124709/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "567": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "568": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4122183/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "570": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4122223/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "581": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4111730/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "582": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4115471/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "585": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4115472/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "586": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4115374/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "587": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www2.hkej.com/instantnews/hongkong/article/4373038/港元活期存款2026丨五花八門極高年息吸客+呢間額外有10厘",
+      "cov": 1
+    },
+    "589": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4111135/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "593": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4109937/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "594": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4110086/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "598": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "600": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4106262/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "602": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4102040/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "607": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4106104/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "614": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4103804/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "616": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4102192/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "620": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4101932/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "624": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4098116/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "625": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4108031/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "628": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4096665/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "632": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "634": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4094415/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "636": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4093646/?mtc=40001&srkw=創興銀行",
+      "cov": 0.97
+    },
+    "642": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "646": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4087010/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "648": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4085660/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "651": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4086976/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "652": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4086269/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "653": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4086248/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "654": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "660": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4082474/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "662": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4077700/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "669": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4074584/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "672": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4073816/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "677": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "683": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4071310/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "685": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4069575/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "688": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4068969/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "690": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    },
+    "695": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.96
+    },
+    "697": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4065662/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "698": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4065819/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "699": {
+      "at": "2026-11-27T09:46:16.534Z",
+      "url": "https://www1.hkej.com/dailynews/finnews/article/4292946/朱兆荃任創興銀行獨立非執董",
+      "cov": 1
+    },
+    "702": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4063557/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "707": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/4062032/?mtc=40001&srkw=創興銀行",
+      "cov": 1
+    },
+    "708": {
+      "at": "2026-11-30T06:00:27.543Z",
+      "url": "https://wealth.hket.com/article/3909893/?mtc=40001&srkw=創興銀行",
+      "cov": 0.93
+    }
+  },
+  "updated_at": "2026-11-30T06:00:27.543Z"
+}
