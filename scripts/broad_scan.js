@@ -58,6 +58,11 @@ const LIST_PAGES = [
   { name: '信報·頭條評論', srcId: 's0152', base: 'https://www.hkej.com',
     urls: ['https://www.hkej.com/dailynews/headline', 'https://www.hkej.com/dailynews/commentary'],
     linkRe: /href=["'](\/dailynews\/[^"']*\/article\/\d+\/[^"']+)["']/gi },
+  // 信报即时新闻：用户 11-23 的「港元定期2026丨波動市尋資金避風港」即在此栏目
+  // （/instantnews/hongkong/article/4570272/…），此前只扫 dailynews 会漏掉整条即时新闻线。
+  { name: '信報·即時新聞', srcId: 's0152', base: 'https://www.hkej.com',
+    urls: ['https://www.hkej.com/instantnews/hongkong'],
+    linkRe: /href=["'](\/instantnews\/[^"']*\/article\/\d+\/[^"']+)["']/gi },
   // 明报：首页是 JS 跳转壳，真实入口 /ins/經濟/main（401KB/86篇）为静态 HTML。
   // 文章链接为 ../ins/... 相对路径，base 用两级深度的壳 URL 才能 new URL 解析到域名根；
   // node-fetch 被 403（TLS 指纹），整条通道走 curl。
