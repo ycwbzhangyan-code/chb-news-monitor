@@ -1,5 +1,51 @@
 [
   {
+    "report_date": "2026-12-01",
+    "generated_at": "2026-12-01T12:36:19.971Z",
+    "stats": {
+      "total": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "tiers": {
+      "B": [],
+      "C": [],
+      "X": []
+    },
+    "by_category": {},
+    "run_health": {
+      "run_at": "2026-12-01T12:30:10.468Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "566/689源正常，123源失败，命中1399"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [],
+      "note": ""
+    }
+  },
+  {
     "report_date": "2026-11-30",
     "generated_at": "2026-11-30T04:46:11.622Z",
     "stats": {
@@ -139,7 +185,7 @@
   },
   {
     "report_date": "2026-11-26",
-    "generated_at": "2026-11-30T04:46:11.684Z",
+    "generated_at": "2026-12-01T12:36:20.039Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -201,7 +247,7 @@
   },
   {
     "report_date": "2026-11-25",
-    "generated_at": "2026-11-30T04:46:11.712Z",
+    "generated_at": "2026-12-01T12:36:20.072Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -267,7 +313,7 @@
   },
   {
     "report_date": "2026-11-24",
-    "generated_at": "2026-11-30T04:46:11.738Z",
+    "generated_at": "2026-12-01T12:36:20.102Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -283,8 +329,8 @@
           "id": 4,
           "hash": "dba445ddd9070aa96ecfe1214e7481c3f6ec8e39",
           "title": "股市波動 做高息美元定存分散投資",
-          "link": "",
-          "description": "Wiser 2026 监测记录；Wiser 宽口径收录（标题不点名创兴），未提供原文链接，正文未核验。",
+          "link": "https://news.mingpao.com/pns/經濟/article/20261124/s00004/1795452727163/股市波動-做高息美元定存分散投資",
+          "description": "Wiser归档原文回补·正文核验含创兴：個月、18個月及12個月美元定存，最低起存額均為1000美元，昨日該行網站標示此3個定存期的年利率分別為4.5厘、4.4厘及4.3厘。 又如創興銀行的個人客戶只需透過網上銀行或手機流動理財，開立12個月美元定存，存款額介乎1000美元至600萬美元之間，便可享4.15厘的「雲利率」。 要留意的是，美國於9月展開加息周期，目前市場普遍預期局方將於12月再加息一次。若有意觀望美聯儲息口走向，現階段或可",
           "source_id": "wiser_archive",
           "source_name": "明報",
           "source_cat": "wiser_archive",
@@ -292,7 +338,7 @@
           "pub_date": "2026-11-24",
           "fetch_date": "2026-11-27T04:26:46.178400Z",
           "tier": "C",
-          "tier_reason": "Wiser专业监测收录·wide_unverified",
+          "tier_reason": "Wiser归档·正文已核验（原文回补 cov=1.00）",
           "sentiment": "Positive",
           "status": "active",
           "provenance": "wiser_archive",
@@ -300,8 +346,14 @@
           "wiser_no": 628,
           "wiser_layer": "wide_unverified",
           "wiser_label": "Wiser宽口径·标题不含创兴·未核验",
-          "body_verified": false,
-          "created_at": "2026-11-27T04:26:46.178402Z"
+          "body_verified": true,
+          "created_at": "2026-11-27T04:26:46.178402Z",
+          "linkback_at": "2026-11-27T09:46:01.266Z",
+          "linkback_cov": 1,
+          "linkback_evidence": "個月、18個月及12個月美元定存，最低起存額均為1000美元，昨日該行網站標示此3個定存期的年利率分別為4.5厘、4.4厘及4.3厘。 又如創興銀行的個人客戶只需透過網上銀行或手機流動理財，開立12個月美元定存，存款額介乎1000美元至600萬美元之間，便可享4.15厘的「雲利率」。 要留意的是，美國於9月展開加息周期，目前市場普遍預期局方將於12月再加息一次。若有意觀望美聯儲息口走向，現階段或可考慮將資",
+          "verified_at": "2026-11-27T09:46:01.266Z",
+          "body_scope": "linkback_article_body",
+          "link_status": "linkback_verified"
         },
         {
           "id": 5,
@@ -360,8 +412,8 @@
           "id": 4,
           "hash": "dba445ddd9070aa96ecfe1214e7481c3f6ec8e39",
           "title": "股市波動 做高息美元定存分散投資",
-          "link": "",
-          "description": "Wiser 2026 监测记录；Wiser 宽口径收录（标题不点名创兴），未提供原文链接，正文未核验。",
+          "link": "https://news.mingpao.com/pns/經濟/article/20261124/s00004/1795452727163/股市波動-做高息美元定存分散投資",
+          "description": "Wiser归档原文回补·正文核验含创兴：個月、18個月及12個月美元定存，最低起存額均為1000美元，昨日該行網站標示此3個定存期的年利率分別為4.5厘、4.4厘及4.3厘。 又如創興銀行的個人客戶只需透過網上銀行或手機流動理財，開立12個月美元定存，存款額介乎1000美元至600萬美元之間，便可享4.15厘的「雲利率」。 要留意的是，美國於9月展開加息周期，目前市場普遍預期局方將於12月再加息一次。若有意觀望美聯儲息口走向，現階段或可",
           "source_id": "wiser_archive",
           "source_name": "明報",
           "source_cat": "wiser_archive",
@@ -369,7 +421,7 @@
           "pub_date": "2026-11-24",
           "fetch_date": "2026-11-27T04:26:46.178400Z",
           "tier": "C",
-          "tier_reason": "Wiser专业监测收录·wide_unverified",
+          "tier_reason": "Wiser归档·正文已核验（原文回补 cov=1.00）",
           "sentiment": "Positive",
           "status": "active",
           "provenance": "wiser_archive",
@@ -377,8 +429,14 @@
           "wiser_no": 628,
           "wiser_layer": "wide_unverified",
           "wiser_label": "Wiser宽口径·标题不含创兴·未核验",
-          "body_verified": false,
-          "created_at": "2026-11-27T04:26:46.178402Z"
+          "body_verified": true,
+          "created_at": "2026-11-27T04:26:46.178402Z",
+          "linkback_at": "2026-11-27T09:46:01.266Z",
+          "linkback_cov": 1,
+          "linkback_evidence": "個月、18個月及12個月美元定存，最低起存額均為1000美元，昨日該行網站標示此3個定存期的年利率分別為4.5厘、4.4厘及4.3厘。 又如創興銀行的個人客戶只需透過網上銀行或手機流動理財，開立12個月美元定存，存款額介乎1000美元至600萬美元之間，便可享4.15厘的「雲利率」。 要留意的是，美國於9月展開加息周期，目前市場普遍預期局方將於12月再加息一次。若有意觀望美聯儲息口走向，現階段或可考慮將資",
+          "verified_at": "2026-11-27T09:46:01.266Z",
+          "body_scope": "linkback_article_body",
+          "link_status": "linkback_verified"
         },
         {
           "id": 5,
