@@ -1,7 +1,7 @@
 [
   {
     "report_date": "2026-12-03",
-    "generated_at": "2026-12-03T07:49:39.277Z",
+    "generated_at": "2026-12-03T22:32:47.680Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -154,11 +154,52 @@
           "created_at": "2026-12-03T07:47:16.959Z"
         }
       ]
+    },
+    "run_health": {
+      "run_at": "2026-12-03T22:26:56.524Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "621/710源正常，89源失败，命中2098"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "hket_search_scan",
+          "ok": false,
+          "detail": "execFileSync is not defined"
+        },
+        {
+          "name": "external_media_scan",
+          "ok": false,
+          "detail": "execFileSync is not defined"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [
+        "hket_search_scan",
+        "external_media_scan"
+      ],
+      "note": ""
     }
   },
   {
     "report_date": "2026-12-02",
-    "generated_at": "2026-12-03T07:49:39.252Z",
+    "generated_at": "2026-12-03T22:32:47.718Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -226,7 +267,7 @@
   },
   {
     "report_date": "2026-12-01",
-    "generated_at": "2026-12-03T07:49:39.230Z",
+    "generated_at": "2026-12-03T22:32:47.744Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -380,7 +421,7 @@
   },
   {
     "report_date": "2026-11-30",
-    "generated_at": "2026-12-03T07:49:39.208Z",
+    "generated_at": "2026-12-03T22:32:47.767Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -538,7 +579,7 @@
   },
   {
     "report_date": "2026-11-29",
-    "generated_at": "2026-12-03T07:49:39.187Z",
+    "generated_at": "2026-12-03T22:32:47.794Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -650,7 +691,7 @@
   },
   {
     "report_date": "2026-11-27",
-    "generated_at": "2026-12-03T07:49:39.166Z",
+    "generated_at": "2026-12-03T22:32:47.824Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -716,7 +757,7 @@
   },
   {
     "report_date": "2026-11-26",
-    "generated_at": "2026-12-03T07:49:39.144Z",
+    "generated_at": "2026-12-03T22:32:47.847Z",
     "stats": {
       "total": 2,
       "A": 0,

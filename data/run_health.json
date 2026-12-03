@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-02T18:43:08.150Z",
+  "run_at": "2026-12-03T22:26:56.524Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "596/689源正常，93源失败，命中2061"
+      "detail": "621/710源正常，89源失败，命中2098"
     },
     {
       "name": "site_crawlers",
@@ -20,9 +20,22 @@
       "name": "broad_scan",
       "ok": true,
       "detail": "新增0条/回填0条"
+    },
+    {
+      "name": "hket_search_scan",
+      "ok": false,
+      "detail": "execFileSync is not defined"
+    },
+    {
+      "name": "external_media_scan",
+      "ok": false,
+      "detail": "execFileSync is not defined"
     }
   ],
-  "status": "ok_no_hits",
-  "failed_steps": [],
-  "note": "各采集环节正常完成，今日未发现正文含创兴银行的新闻"
+  "status": "partial_failure",
+  "failed_steps": [
+    "hket_search_scan",
+    "external_media_scan"
+  ],
+  "note": "部分采集环节失败：hket_search_scan"
 }
