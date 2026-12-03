@@ -225,6 +225,22 @@ async function runCloudDailyJob() {
       console.log(`  -> hket站内搜索出错（非致命）: ${e.message}`);
     }
 
+    // 2026-12-03 Wisers 外媒体扩容源主动扫描（内地 + 港澳，含真实 RSS 与 GNews 发现源）
+    console.log('  -> Wisers外扩容源扫描（内地/港澳媒体）...');
+    try {
+      const eout = execFileSync(process.execPath,
+        [path.join(__dirname, '..', '..', 'scripts', 'external_media_scan.js'), '--days', '7', '--import'],
+        { encoding: 'utf-8', timeout: 300000 });
+      const em = eout.match(/入库新增 (\d+) 条/);
+      const ev = eout.match(/正文核验通过 (\d+) 条/);
+      if (em) totalNewNews += parseInt(em[1]);
+      recordStep('external_media_scan', true, `核验${ev ? ev[1] : '?'}条/入库${em ? em[1] : '0'}条`);
+      console.log(`     Wisers外扩容源入库: ${em ? em[1] : '见日志'} 条`);
+    } catch (e) {
+      recordStep('external_media_scan', false, e.message);
+      console.log(`  -> Wisers外扩容源扫描出错（非致命）: ${e.message}`);
+    }
+
     // 记录采集日志
     try { store.addFetchLogs(results); } catch(e) { console.log(`  -> 日志记录失败（非致命）: ${e.message}`); }
 

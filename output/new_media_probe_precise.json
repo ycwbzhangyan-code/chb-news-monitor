@@ -1,0 +1,300 @@
+{
+  "run": "2026-12-03T08:56:05.532Z",
+  "targets": [
+    {
+      "name": "财联社",
+      "domain": "cls.cn",
+      "count": 1,
+      "items": [
+        {
+          "title": "越秀集团旗下创兴银行一把手换人，张招兴辞任李锋接棒，年报曾称将有序调控内房业务占比 - 财联社电报",
+          "date": "2023-10-12",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RSnR5cjZYZDdYSVlJTDYza0xOZjlFNUhxMWtGaHJ0OWp2cDJYLVBHZDg4UzdTVFlEdWRaTVRWZWVpVFhKVVE?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "界面新闻",
+      "domain": "jiemian.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "澎湃新闻",
+      "domain": "thepaper.cn",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "每日经济新闻",
+      "domain": "nbd.com.cn",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "经济观察报",
+      "domain": "eeo.com.cn",
+      "count": 1,
+      "items": [
+        {
+          "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等 - 经济观察网",
+          "date": "2026-07-31",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrTVN5YW9XM1cxdm5vUGxVb0R0bmp1UzdkXzJPa1lKd0lCajJ5M2NGTmtjNWJDOEJJZ3Y2bW1vRERlRW5EUTR0SE1KOWhxMThNUjVzLXBFaw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "证券时报",
+      "domain": "stcn.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "中国证券报",
+      "domain": "cs.com.cn",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "财新网",
+      "domain": "caixin.com",
+      "count": 2,
+      "items": [
+        {
+          "title": "广州政府出资40 亿助越秀收购创兴 - 财新",
+          "date": "2014-02-18",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03bW5iN0lTSThPWFhLQ1ZGbGpMelZZUWdEcDRSUmdSYmVEeEZKbFVhaUs4N2V6LXBiOEtZSXpvNm9yWU9LSGFVZWRkenVjSnVBblRTc1VLS1o0NEt6TWJmWFpUMUU?oc=5"
+        },
+        {
+          "title": "越秀116亿港元收购创兴银行 - 财新",
+          "date": "2013-10-27",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbFQyS0syQlJmeG1Sd1dsRG8tR3hWbTN6ZUVPQ0d6QWVDR2M5TWk4Yi04TFNQSFJkWWdVWGMwZjVHZ1otYTJBVlJQU2hza005bGZKYy1nRnRUaERyUGloWl9R?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "第一财经",
+      "domain": "yicai.com",
+      "count": 1,
+      "items": [
+        {
+          "title": "创兴银行核心净利升42% 越秀集团或支持补充资本 - 第一财经",
+          "date": "2015-02-26",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJenZJVTBpVnNQVGhLSUY1clBESXI3Y1Z3VkU5clJ2ZkltZnZlY1AtNi1FZFdjZktfUVN6WDVDdTByd1l5c3FTM2lhbGxJaWdy?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "东方财富",
+      "domain": "eastmoney.com",
+      "count": 3,
+      "items": [
+        {
+          "title": "中信银行(国际)隋洋离任 加入创兴银行出任副行政总裁 - 财富号",
+          "date": "2026-09-14",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uNHFkQTNpcGdTTmYyQnh4R21DNjVra0llblNoRFZGLUsyck5jM3VTYzFEa0VNOW9QLThEd1NwMWpaNEdDcWEyZzFwUmNzMEh1TEd4c29aSUtubk9PZFoyRXcxYWc1bGt1T1VZ?oc=5"
+        },
+        {
+          "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等 - 东方财富网",
+          "date": "2026-07-31",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PeWFCYzVYNzV3YWN1eHBWUDZXUVNOaUZuSFd4R09CVmVHbEgwZndFYno3T1JEOFkzTWs2REVPVFpVdmtIYUJwZEZoT1RXekpNVTRfRjByeHZGX3p6aFAySQ?oc=5"
+        },
+        {
+          "title": "越秀集团116亿港元收购创兴银行获批 一箭三雕 - 东方财富",
+          "date": "2014-01-10",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42MWdFTEVNaEViSXRKa3gyajZWMUFPZEhwNlg3Mk9DZ1gyd3lSNG5ZMVdZX0xycGh1UDMzOWgxMy1ya0ZXWXFqRXQ2TG1ydmNSR19fMHNrM254UlhfWHk4?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "同花顺财经",
+      "domain": "10jqka.com.cn",
+      "count": 2,
+      "items": [
+        {
+          "title": "廖创兴企业(HK0194) 高管介绍_F10_同花顺金融服务网 - 同花顺F10",
+          "date": "2012-06-19",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQ2FFWUxUd2J5ME9vbXBTNU9HbXVELV95bFJVMVNwTVNaUGNFMjFNX0lqNFBzREtyM3NodjlwT29DWjctM1hTbmJYSWlNWjdqQlJYbXVOVjNYUQ?oc=5"
+        },
+        {
+          "title": "廖创兴企业 - 同花顺F10",
+          "date": "2012-06-19",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94eS1IdmRQb3NJaUFsTnpkTmxibjdVRjZjODhIbDZnWW12eUpqc2tXRnYzNUlrQ190Tnd5WVJFTG5rVmhBUURhb3lHRmVNMVNiM1AxQkdDX0VuZw?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "上海证券报·中国证券网",
+      "domain": "cnstock.com",
+      "count": 1,
+      "items": [
+        {
+          "title": "创兴银行：李锋获委任为董事会主席 - 上海证券报·中国证券网",
+          "date": "2023-10-13",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IRXpGYmg1ZkxxaGJXcU9UcmtnVzMyOU1nY1g3N3FaY2t2SEEzZkYzQ1pBc0c2SlMzRTQ0VjlKNUVRd1NCT2RoVzJvcVNrZVF4TXZKMk4wU2ItdnpTMmhvNElEQQ?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "中国经济网",
+      "domain": "ce.cn",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "新华网",
+      "domain": "xinhuanet.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "人民网",
+      "domain": "people.com.cn",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "中国新闻网",
+      "domain": "chinanews.com.cn",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "凤凰网财经",
+      "domain": "ifeng.com",
+      "count": 6,
+      "items": [
+        {
+          "title": "创兴银行公布2026年度中期业绩：利润同比增加 资产质量持续提升 - 凤凰网深圳",
+          "date": "2026-09-26",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UdWNGY0tfTWJGYUJZVlhvcERiN3M2XzVWb0lRMDkyV3pYVXJWZC1Kc1ZSYTV0UmZEd0ZQTHpWUFpoSEhJVG5hSnVR?oc=5"
+        },
+        {
+          "title": "创兴银行公布2025年度业绩：资产质量稳健，资本实力持续增强 - 凤凰网深圳",
+          "date": "2026-04-24",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yQ05XaUt0U2tuX2gzclhrcmlJakNoVmxPRXpFY1lmeVUyZFU1ZXhYcnpxY2lyZDl1dFRqMDFHZ0hWVDllTEZzd1RR?oc=5"
+        },
+        {
+          "title": "创兴银行公布2024年度业绩——核心业务稳中有进 资产规模突破3200亿港元 - 凤凰网深圳",
+          "date": "2025-04-25",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9NS1R4QnEzaWNTX2Zma0xDcjlrTzlkVjJkT3gzV29CZk42cXlTczVLaDJiaU1qQkhEOVVEdEJuaWJ0NU1Mbnk4blFB?oc=5"
+        },
+        {
+          "title": "创兴银行公布2024年度中期业绩：核心业务持续稳健 资本基础巩固雄厚 - 凤凰网深圳",
+          "date": "2024-09-27",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Jb0NjbDRtelpYSkdRMGJNVklHTWJOdmVFdThWNnVSVkxwdk9IeFF3QTNuRXZlVng0WFJaZVFuQi1lYmhjekRGeHhn?oc=5"
+        },
+        {
+          "title": "创兴银行公布2023年度业绩：资产规模突破3000亿港元 净利润同比上升46.24% - 凤凰网深圳",
+          "date": "2024-04-26",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEMkxYNWtYcFN3QkM0T0hmaFc1cEJEdXBqLUcta0hqeVZaNHZvRWFTQmxPbk55aUZfWkVDcHpiVmt2ZFRJdnQwRkhn?oc=5"
+        },
+        {
+          "title": "创兴银行广州番禺支行开业，大湾区布局更趋完善 - 凤凰网",
+          "date": "2023-06-14",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPTW9ERjFNZFhaT2wwTDJEYzR0bTBLQ3FkcmEtM0o4cXFlRjcxZHdoZEdmRkFEdWFfMEgtYkFNc2h4YmVLU2V2S1pybjc?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "网易财经",
+      "domain": "163.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "新浪财经",
+      "domain": "sina.com.cn",
+      "count": 3,
+      "items": [
+        {
+          "title": "隋洋 SUI Yang，离开中信银行(国际)、加入创兴银行，出任副行政总裁 - 新浪财经",
+          "date": "2026-09-14",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkF5QUJGZ0lMZHh2Uy0ycElCckdNZXZ4a3hfOEV1ay1GN0dwbnJfMmpoMkR5YUMzTU54dDk5dUpfLTVROHlyRDZhVHUyUjd1Zy11SlNrZW1qZWFXbnczWmdNbEhPNUpnTm1qajlEdkItZlZPT3pXb3NZZ2NCWUJWUU5ZSkxVQ0M2?oc=5"
+        },
+        {
+          "title": "罕见！创兴银行突然宣布退市 股价应声暴涨50% 发生了什么？ - 新浪财经",
+          "date": "2021-05-20",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemFHRkNWMlJwZUM4WjdndXI1ZTZwTUx2Z3VkcU5qaHVPdGNEQ0x5MUpqLU00cEFYWF9waGEtZGZ3U0xlektoc1o0ajhWWm94VW40Y3JnWnVVTTU4SjNDMmNJVFZRQ0tibVRscDhHaFBzaFg0aTFhWG02a2UzX3lSTA?oc=5"
+        },
+        {
+          "title": "廖创兴企业 - 新浪网",
+          "date": "2015-08-20",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rREp2YkVHazJDQ3ZRRUNjUzE3dGhSeUprSkNvQzNnNzRnUGs0Yl9oLTJPNUttT2c2SE00UUM4YW5tYjhuTy1INTBqQUR1ak5jYVJGZWYyc3J6V1dIVnlKMk9sdkl0MDBN?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "腾讯财经",
+      "domain": "qq.com",
+      "count": 1,
+      "items": [
+        {
+          "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等 - 腾讯新闻",
+          "date": "2026-07-31",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZHNPWnVrN0xsVUxpVlNPemxWYXBDOVFFMnlKV1NfSWZ4dFpIT2l4THg3bWJKM0Z3TF9mOU4yOWFWX3lkaldKSFNvZ05LUklTX0g1Ql9n?oc=5"
+        }
+      ]
+    },
+    {
+      "name": "深圳新闻网",
+      "domain": "sznews.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "读特新闻",
+      "domain": "dutenews.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "广州日报",
+      "domain": "dayoo.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "南方都市报",
+      "domain": "oeeee.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "澳门日报",
+      "domain": "macaodaily.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "香港商报",
+      "domain": "hkcd.com.hk",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "橙新闻",
+      "domain": "orangenews.hk",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "点新闻",
+      "domain": "dotdotnews.com",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "AM730",
+      "domain": "am730.com.hk",
+      "count": 0,
+      "items": []
+    },
+    {
+      "name": "巴士的报",
+      "domain": "bastillepost.com",
+      "count": 0,
+      "items": []
+    }
+  ]
+}

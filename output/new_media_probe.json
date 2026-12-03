@@ -1,0 +1,335 @@
+{
+  "run": "2026-12-03T08:55:01.828Z",
+  "targets": [
+    {
+      "name": "财联社",
+      "domain": "cls.cn",
+      "count": 3,
+      "items": [
+        {
+          "title": "实控人涉嫌犯罪已出境？创兴资源最新回应 - 财联社电报",
+          "date": "2024-11-08",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5pV1FzUnl4RjRJSDdHR3dkRW5fWEFnb0thWEh5Nms1dE15QVJ2eTVSV0hGTW9BZ3dQbkFPZmZkbXYzaE9BRkE?oc=5"
+        },
+        {
+          "title": "越秀集团旗下创兴银行一把手换人，张招兴辞任李锋接棒，年报曾称将有序调控内房业务占比 - 财联社电报",
+          "date": "2023-10-12",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RSnR5cjZYZDdYSVlJTDYza0xOZjlFNUhxMWtGaHJ0OWp2cDJYLVBHZDg4UzdTVFlEdWRaTVRWZWVpVFhKVVE?oc=5"
+        },
+        {
+          "title": "再现零元转股权 ST天业拟承债收购创兴置业 - 财联社电报",
+          "date": "2019-06-17",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE91WTZfME5GamZ4cXBzSkdHRlh4WDlDa0VaUVRCQ2w4c0xacjkxRUw1cjdJZ3Z2MEl3aE1UZko2RktST2M?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "界面新闻",
+      "domain": "jiemian.com",
+      "count": 1,
+      "items": [
+        {
+          "title": "失联、爆雷、四连跌停，创兴资源老板余增云的百亿华侨系风波不断 - Jiemian.com",
+          "date": "2024-09-13",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84WEpBWGlMelpuTEtSRFBZRVpobjZoLUJ1ODNmV2o5Nlc1YjF4YUxKU1ZKTm9GQTIyNnlOQlpiVVlMREo3M2JQM3Jpb25ZR1VGRUVvdzRn?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "澎湃新闻",
+      "domain": "thepaper.cn",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "每日经济新闻",
+      "domain": "nbd.com.cn",
+      "count": 1,
+      "items": [
+        {
+          "title": "调查丨创兴资源实控人余增云“被公告”失联前 旗下两“黄金”项目已现兑付问题 - 每日经济新闻",
+          "date": "2024-09-12",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjYi1EMl8xVTVRdXRfQ2k5TjVDSkNvOXl4SFZrdUNMcmZ4bmd5TjVkUlhuV29XcmVrOVNVNlV4S2ZEQlVIQXYzcUdUeV9aRHdLVGZKU3ZyclNSRmJfMGU1cVZRUmFTZw?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "经济观察报",
+      "domain": "eeo.com.cn",
+      "count": 2,
+      "items": [
+        {
+          "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等 - 经济观察网",
+          "date": "2026-07-31",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrTVN5YW9XM1cxdm5vUGxVb0R0bmp1UzdkXzJPa1lKd0lCajJ5M2NGTmtjNWJDOEJJZ3Y2bW1vRERlRW5EUTR0SE1KOWhxMThNUjVzLXBFaw?oc=5"
+        },
+        {
+          "title": "创兴资源实际控制人失联 - 经济观察网",
+          "date": "2024-09-10",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nZjhNQW5Bb3hkSlB6eWx1WEprdm01TVIwd0NVb1BKLTNSYUUwNl9RdDVNVnNZSHo2V0Z3Q29DQldxT3N2dWNuV185Nmt6UzFqZjR3ODBwUQ?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "证券时报",
+      "domain": "stcn.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "中国证券报",
+      "domain": "cs.com.cn",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "财新网",
+      "domain": "caixin.com",
+      "count": 2,
+      "items": [
+        {
+          "title": "广州政府出资40 亿助越秀收购创兴 - 财新",
+          "date": "2014-02-18",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03bW5iN0lTSThPWFhLQ1ZGbGpMelZZUWdEcDRSUmdSYmVEeEZKbFVhaUs4N2V6LXBiOEtZSXpvNm9yWU9LSGFVZWRkenVjSnVBblRTc1VLS1o0NEt6TWJmWFpUMUU?oc=5"
+        },
+        {
+          "title": "越秀116亿港元收购创兴银行 - 财新",
+          "date": "2013-10-27",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbFQyS0syQlJmeG1Sd1dsRG8tR3hWbTN6ZUVPQ0d6QWVDR2M5TWk4Yi04TFNQSFJkWWdVWGMwZjVHZ1otYTJBVlJQU2hza005bGZKYy1nRnRUaERyUGloWl9R?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "第一财经",
+      "domain": "yicai.com",
+      "count": 2,
+      "items": [
+        {
+          "title": "*ST创兴股权交易纠纷案庭审：揭开华侨系资产处置监管谜团 - 第一财经",
+          "date": "2025-11-12",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55dXg4Zzl2LUR6cWVpdXNuLTZ6VGYtMmdaNDVlTEl1UjNsd3JpOU9FMDBwckFXVEROZjJJOUlpQTluQ1lTcUpHYkZKaVZqT25KQUw4?oc=5"
+        },
+        {
+          "title": "创兴银行核心净利升42% 越秀集团或支持补充资本 - 第一财经",
+          "date": "2015-02-26",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJenZJVTBpVnNQVGhLSUY1clBESXI3Y1Z3VkU5clJ2ZkltZnZlY1AtNi1FZFdjZktfUVN6WDVDdTByd1l5c3FTM2lhbGxJaWdy?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "东方财富",
+      "domain": "eastmoney.com",
+      "count": 8,
+      "items": [
+        {
+          "title": "鹏华创兴增利债券D(016331)基金行业变动详情_ 基金档案 - 东方财富",
+          "date": "2026-11-30",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Yc2dDc1NPNVJOOUlKQkJ6ckR3WHVtUHFoUHlMVFZhVE9aR1BqcDRmeElkOWlLbzNCdHRDNXFMWkdjeDFlLUlkbWV1M21NVDlDMGE5YTMyMERqdDViNF9qcEJPQjNLZ3NM?oc=5"
+        },
+        {
+          "title": "中信银行(国际)隋洋离任 加入创兴银行出任副行政总裁 - 财富号",
+          "date": "2026-09-14",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uNHFkQTNpcGdTTmYyQnh4R21DNjVra0llblNoRFZGLUsyck5jM3VTYzFEa0VNOW9QLThEd1NwMWpaNEdDcWEyZzFwUmNzMEh1TEd4c29aSUtubk9PZFoyRXcxYWc1bGt1T1VZ?oc=5"
+        },
+        {
+          "title": "创兴3(400300)股价_行情走势_介绍—东方财富新三板 - 东方财富网",
+          "date": "2026-08-17",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KcGU5c2Q4ZTRKSVFvVEpOejVBU3ZvQndYT2taRURFdHNxdG9pQVdLbGxCcTI4NGhRQ0tkbkU0Yy13THlzSnEtWE52RGNsck9qbWpvLXZnMA?oc=5"
+        },
+        {
+          "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等 - 东方财富网",
+          "date": "2026-07-31",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PeWFCYzVYNzV3YWN1eHBWUDZXUVNOaUZuSFd4R09CVmVHbEgwZndFYno3T1JEOFkzTWs2REVPVFpVdmtIYUJwZEZoT1RXekpNVTRfRjByeHZGX3p6aFAySQ?oc=5"
+        },
+        {
+          "title": "创兴资源45岁董事长涉嫌犯罪被批准逮捕！最新公告：与公司无关 - 东方财富网",
+          "date": "2025-10-30",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aRXNMMmFvS0J4UXN1eFlHUG5fay00MEtxenpLSFdyWkVmd3dUdU90UllHQmNwd25xM09ENnJXeEFiWU5SdklxdTFOYmJTdWh6Wm1wNi03TXNRcEptaC16Yg?oc=5"
+        },
+        {
+          "title": "退市创兴(600193)盘口异动_行情_走势图 - 东方财富",
+          "date": "2020-01-11",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkVVBhWHVaWDZNR0FJLTVfcnU3WkdRdFNwVHFTOVdiUTM0YnRmWWZkWllEZDJHTGdteV8tUXpybTBEcEkxQ25RTE1fWjVIVEFqVFl0VE5HdzVhdkFDMVU2MGNpQlRISUE?oc=5"
+        },
+        {
+          "title": "创兴精密 公司资料 公司介绍 - 东方财富网",
+          "date": "2019-11-11",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RWGZmVV9qQ3FKTmY0RzA5NExJbDVRbWdNS1Ryc19mbkRac0N4dWJiOWRaVlhWNWNEYkFDRnZod0MxU0lTRlJvdUxVZEwxcmJNbndnWDZ2YWdORnp6Y0F5M2hWTjBLc2FWbGlVZzlrdXhuTXN5dVE?oc=5"
+        },
+        {
+          "title": "越秀集团116亿港元收购创兴银行获批 一箭三雕 - 东方财富",
+          "date": "2014-01-10",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42MWdFTEVNaEViSXRKa3gyajZWMUFPZEhwNlg3Mk9DZ1gyd3lSNG5ZMVdZX0xycGh1UDMzOWgxMy1ya0ZXWXFqRXQ2TG1ydmNSR19fMHNrM254UlhfWHk4?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "同花顺财经",
+      "domain": "10jqka.com.cn",
+      "count": 1,
+      "items": [
+        {
+          "title": "廖创兴企业(HK0194) 高管介绍_F10_同花顺金融服务网 - 同花顺F10",
+          "date": "2012-06-19",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPQ2FFWUxUd2J5ME9vbXBTNU9HbXVELV95bFJVMVNwTVNaUGNFMjFNX0lqNFBzREtyM3NodjlwT29DWjctM1hTbmJYSWlNWjdqQlJYbXVOVjNYUQ?oc=5"
+        }
+      ],
+      "inWisers": true
+    },
+    {
+      "name": "上海证券报·中国证券网",
+      "domain": "cnstock.com",
+      "count": 1,
+      "items": [
+        {
+          "title": "创兴银行：李锋获委任为董事会主席 - 上海证券报·中国证券网",
+          "date": "2023-10-13",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IRXpGYmg1ZkxxaGJXcU9UcmtnVzMyOU1nY1g3N3FaY2t2SEEzZkYzQ1pBc0c2SlMzRTQ0VjlKNUVRd1NCT2RoVzJvcVNrZVF4TXZKMk4wU2ItdnpTMmhvNElEQQ?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "中国经济网",
+      "domain": "ce.cn",
+      "count": 1,
+      "items": [
+        {
+          "title": "“吐槽”后“动真格” 创兴资源大股东着手兑现承诺 - 中国经济网",
+          "date": "2014-05-05",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NV3NYVm9RSmQtWGZ2bjhNckZ5VXB3cndvbjc3cTZrazJGSV9wTGlnQ19DR240Y3NWUDUyTnM4OXlPblowdlpkdU9aSVpfbzk2b1hXVkRNdzd4RGFqdTBUTC1QMUJqN3k1SHVaOV9pSQ?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "新华网",
+      "domain": "xinhuanet.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "人民网",
+      "domain": "people.com.cn",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "中国新闻网",
+      "domain": "chinanews.com.cn",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "凤凰网财经",
+      "domain": "ifeng.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "网易财经",
+      "domain": "163.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "新浪财经",
+      "domain": "sina.com.cn",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "腾讯财经",
+      "domain": "qq.com",
+      "count": 4,
+      "items": [
+        {
+          "title": "【培育强科创兴产业动能】从“拼政策”到“拼生态” 株洲园区招商比拼链式新打法 - news.qq.com",
+          "date": "2026-12-01",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXRnZnQTJhQWRJV19GVFBVWkJDZXJ1RV8tLVNaNlEzWTlSbXpJMlpTRjZJMzhTNGFjVzJ4M1NWSEVIUXlWcTJwRWlsVUFUT2pzdjRSeE1B?oc=5"
+        },
+        {
+          "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等 - 腾讯新闻",
+          "date": "2026-07-31",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZHNPWnVrN0xsVUxpVlNPemxWYXBDOVFFMnlKV1NfSWZ4dFpIT2l4THg3bWJKM0Z3TF9mOU4yOWFWX3lkaldKSFNvZ05LUklTX0g1Ql9n?oc=5"
+        },
+        {
+          "title": "“活力宝山 科创兴区”！宝山未来五年要这么干！ - 腾讯新闻",
+          "date": "2026-01-23",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0waEhGWkF6VWJHNDd6Z25CamVLbFJiZ3dpQVVpcUpMaDR4X3MzVzRYVHlyRDBISGdSQkFXakZYUDE5QVQzQ0lBUUpQMXcwS29IdEpSeEVn?oc=5"
+        },
+        {
+          "title": "调查丨创兴资源实控人余增云“被公告”失联前 旗下两“黄金”项目已现兑付问题 - 腾讯新闻",
+          "date": "2024-09-12",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TcXR6UGwwZkFDSkR3cm5hSE5mLXFOdHNLb2lxZUwxemMwVXlwalB2V0VHZUZTb0hGSGp2eGJvdVlvcUszVmd6VjJucFdMT0ZwTVZpTlNR?oc=5"
+        }
+      ],
+      "inWisers": false
+    },
+    {
+      "name": "广州日报",
+      "domain": "dayoo.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "南方都市报",
+      "domain": "oeeee.com",
+      "count": 0,
+      "items": [],
+      "inWisers": true
+    },
+    {
+      "name": "澳门日报",
+      "domain": "macaodaily.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "香港商报",
+      "domain": "hkcd.com.hk",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "橙新闻",
+      "domain": "orangenews.hk",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "点新闻",
+      "domain": "dotdotnews.com",
+      "count": 0,
+      "items": [],
+      "inWisers": false
+    },
+    {
+      "name": "香港经济日报·内地版",
+      "domain": "hket.com",
+      "count": 0,
+      "items": [],
+      "inWisers": true
+    }
+  ]
+}

@@ -358,6 +358,21 @@ router.get('/system/status', (req, res) => {
     latest_news_date: stats.latest_date,
     total_sources: (() => { try { return require('../../config/sources_full_config.json').sources.length; } catch (e) { return 3865; } })(),
     rss_sources: (() => { try { return require('../../config/sources_full_config.json').sources.filter(s => s.rss).length; } catch (e) { return 355; } })(),
+    // 2026-12-03 Wisers 外媒体扩容覆盖
+    external_media: (() => {
+      try {
+        const cfg = require('../../config/sources_full_config.json');
+        const ext = cfg.sources.filter(s => s.id && s.id.startsWith('ext_'));
+        const news = store.getAllNews().filter(n => n.provenance === 'external_media_scan');
+        return {
+          sources: ext.length,
+          real_rss: ext.filter(s => s.access === 'rss').length,
+          discovery: ext.filter(s => s.access === 'gnews_discovery').length,
+          verified_items: news.length,
+          expanded_at: (cfg.meta && cfg.meta.external_media_expansion && cfg.meta.external_media_expansion.date) || null,
+        };
+      } catch (e) { return { sources: 0, real_rss: 0, discovery: 0, verified_items: 0 }; }
+    })(),
     paid_subscriptions: paidSubscriptions,
     server_time: new Date().toISOString(),
   });

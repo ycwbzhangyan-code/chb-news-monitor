@@ -1,0 +1,37 @@
+{
+  "run": "2026-12-03T09:03:04.877Z",
+  "days": 365,
+  "discovered": 3,
+  "verified": 0,
+  "pending": 3,
+  "resolved": [],
+  "unverified": [
+    {
+      "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等",
+      "date": "2026-07-31",
+      "domain": "eastmoney.com",
+      "source": "东方财富",
+      "srcId": "ext_978a9de8",
+      "gnewsLink": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PeWFCYzVYNzV3YWN1eHBWUDZXUVNOaUZuSFd4R09CVmVHbEgwZndFYno3T1JEOFkzTWs2REVPVFpVdmtIYUJwZEZoT1RXekpNVTRfRjByeHZGX3p6aFAySQ?oc=5",
+      "reason": "no_real_link"
+    },
+    {
+      "title": "中信银行(国际)隋洋离任 加入创兴银行出任副行政总裁",
+      "date": "2026-09-14",
+      "domain": "eastmoney.com",
+      "source": "东方财富",
+      "srcId": "ext_978a9de8",
+      "gnewsLink": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uNHFkQTNpcGdTTmYyQnh4R21DNjVra0llblNoRFZGLUsyck5jM3VTYzFEa0VNOW9QLThEd1NwMWpaNEdDcWEyZzFwUmNzMEh1TEd4c29aSUtubk9PZFoyRXcxYWc1bGt1T1VZ?oc=5",
+      "reason": "no_real_link"
+    },
+    {
+      "title": "创兴银行北京分行被罚447万，涉未按规定开展客户尽职调查等",
+      "date": "2026-07-31",
+      "domain": "qq.com",
+      "source": "腾讯新闻",
+      "srcId": "ext_472cc0ca",
+      "gnewsLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZHNPWnVrN0xsVUxpVlNPemxWYXBDOVFFMnlKV1NfSWZ4dFpIT2l4THg3bWJKM0Z3TF9mOU4yOWFWX3lkaldKSFNvZ05LUklTX0g1Ql9n?oc=5",
+      "reason": "no_search_api"
+    }
+  ]
+}
