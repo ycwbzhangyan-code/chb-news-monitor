@@ -205,6 +205,26 @@ async function runCloudDailyJob() {
       console.log(`  -> 广撒网扫描出错（非致命）: ${e.message}`);
     }
 
+    // 2026-12-03 hket 站内搜索主动监测：broad_scan 的 hket sitemap 通道已失效
+    // （*.xml 返回频道壳页），搜索页才是当前唯一稳定的历史/当日原文入口。
+    // 带重试退避，一次 Cloudflare 抖动不会让整条通道归零，避免再次出现「连续多日 0 入库」。
+    console.log('  -> hket 站内搜索正文核验（当日新增/历史回填）...');
+    try {
+      const hout = execFileSync(process.execPath,
+        [path.join(__dirname, '..', '..', 'scripts', 'hket_search_scan.js'),
+         '--days', '7', '--pages', '2', '--keywords', '創興銀行,創興', '--import'],
+        { encoding: 'utf-8', timeout: 420000 });
+      const hm = hout.match(/入库新增 (\d+) 条/);
+      const hu = hout.match(/归档回填 (\d+) 条/);
+      if (hm) totalNewNews += parseInt(hm[1]);
+      if (hu) totalNewNews += parseInt(hu[1]);
+      recordStep('hket_search_scan', true, `新增${hm ? hm[1] : '?'}条/回填${hu ? hu[1] : '0'}条`);
+      console.log(`     hket站内搜索入库: ${hm ? hm[1] : '见日志'} 条，回填 ${hu ? hu[1] : '0'} 条`);
+    } catch (e) {
+      recordStep('hket_search_scan', false, e.message);
+      console.log(`  -> hket站内搜索出错（非致命）: ${e.message}`);
+    }
+
     // 记录采集日志
     try { store.addFetchLogs(results); } catch(e) { console.log(`  -> 日志记录失败（非致命）: ${e.message}`); }
 
@@ -244,7 +264,7 @@ async function runCloudDailyJob() {
 
   // P0-3：汇总运行健康状态
   {
-    const critical = ['rss_fetch', 'body_verification', 'broad_scan', 'collection_pipeline'];
+    const critical = ['rss_fetch', 'body_verification', 'broad_scan', 'hket_search_scan', 'collection_pipeline'];
     const criticalFailed = runHealth.failed_steps.filter(s => critical.includes(s));
     if (!runHealth.steps.length || criticalFailed.includes('collection_pipeline')) {
       runHealth.status = 'failed';
