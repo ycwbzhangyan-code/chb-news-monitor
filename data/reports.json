@@ -210,6 +210,47 @@
           "created_at": "2026-12-03T07:47:16.959Z"
         }
       ]
+    },
+    "run_health": {
+      "run_at": "2026-12-03T22:26:56.524Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "621/710源正常，89源失败，命中2098"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "hket_search_scan",
+          "ok": false,
+          "detail": "execFileSync is not defined"
+        },
+        {
+          "name": "external_media_scan",
+          "ok": false,
+          "detail": "execFileSync is not defined"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [
+        "hket_search_scan",
+        "external_media_scan"
+      ],
+      "note": ""
     }
   },
   {
@@ -772,7 +813,7 @@
   },
   {
     "report_date": "2026-11-26",
-    "generated_at": "2026-12-03T07:49:39.144Z",
+    "generated_at": "2026-12-03T22:32:47.847Z",
     "stats": {
       "total": 2,
       "A": 0,

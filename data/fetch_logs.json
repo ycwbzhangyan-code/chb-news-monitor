@@ -715,7 +715,7 @@
     "source_name": "星島頭條·RSS",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 0,
+    "items_matched": 1,
     "error": null,
     "duration_ms": 202
   },
@@ -884,7 +884,7 @@
     "source_id": "x0019",
     "source_name": "GNews-ChongHingBank",
     "status": "ok",
-    "items_fetched": 34,
+    "items_fetched": 32,
     "items_matched": 12,
     "error": null,
     "duration_ms": 649
@@ -1074,7 +1074,7 @@
     "source_id": "x0038",
     "source_name": "GNews-香港人壽",
     "status": "ok",
-    "items_fetched": 100,
+    "items_fetched": 35,
     "items_matched": 1,
     "error": null,
     "duration_ms": 585
@@ -1577,7 +1577,7 @@
     "items_fetched": 0,
     "items_matched": 0,
     "error": "timeout",
-    "duration_ms": 15001
+    "duration_ms": 15004
   },
   {
     "run_date": "2026-12-04T03:13:51.120Z",
@@ -2253,8 +2253,8 @@
     "run_date": "2026-12-04T03:13:51.120Z",
     "source_id": "w4273",
     "source_name": "Wiser-hkinsider.com.hk",
-    "status": "ok",
-    "items_fetched": 10,
+    "status": "error",
+    "items_fetched": 0,
     "items_matched": 0,
     "error": null,
     "duration_ms": 2995
@@ -3044,7 +3044,7 @@
     "source_id": "w4352",
     "source_name": "WG-td.gov.hk/en/home/index.ht",
     "status": "ok",
-    "items_fetched": 42,
+    "items_fetched": 43,
     "items_matched": 0,
     "error": null,
     "duration_ms": 558
