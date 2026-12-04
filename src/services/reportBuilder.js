@@ -55,14 +55,16 @@ function getReportForDate(dateStr) {
 
 function getLatestReport() {
   const stats = store.getStats();
-  if (!stats.latest_date) {
-    // 尝试从已存报告获取
-    const reports = store.getAllReports();
-    if (reports.length > 0) return reports[0];
-    return null;
-  }
-  const dateStr = store.normalizeDate(stats.latest_date);
-  return getReportForDate(dateStr);
+  const reports = store.getAllReports();
+  // 2026-12-04：首页日期此前只取「最新新闻日期」，采集正常但当日无命中时
+  // 会一直停留在上一次有新闻的日期，看起来像系统停摆。若已保存的日报日期
+  // 更新（含当日 0 条 + 运行健康的报告），优先返回该已保存日报。
+  const savedReport = reports.length ? reports[0] : null;
+  const savedDate = savedReport ? store.normalizeDate(savedReport.report_date) : null;
+  if (!stats.latest_date) return savedReport || null;
+  const newsDate = store.normalizeDate(stats.latest_date);
+  if (savedDate && newsDate && savedDate > newsDate) return savedReport;
+  return getReportForDate(newsDate);
 }
 
 function getReportRange(start, end) {

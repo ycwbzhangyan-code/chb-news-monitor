@@ -17,6 +17,10 @@ const store = require('../../src/services/store');
 const nodemailer = require('nodemailer');
 const path = require('path');
 const fs = require('fs');
+// 2026-12-04 修复：hket_search_scan / external_media_scan 两个新增步骤此前
+// 只在更早的 try 块内声明过 execFileSync，导致线上报 "execFileSync is not defined"。
+// 提升为模块级引入，各步骤内原有的局部声明保留（覆盖同名，行为不变）。
+const { execFileSync } = require('child_process');
 
 // 邮件配置（从环境变量读取）
 const EMAIL_CONFIG = {
@@ -298,6 +302,15 @@ async function runCloudDailyJob() {
     const hp = path.join(__dirname, '..', '..', 'data', 'run_health.json');
     try { fs.writeFileSync(hp, JSON.stringify(runHealth, null, 2), 'utf-8'); }
     catch (e) { console.log(`  -> 运行健康记录写入失败: ${e.message}`); }
+    // 2026-12-04：报告是在健康状态汇总前保存的，会把临时的 "ok" 写进日报。
+    // 汇总后回写最终健康状态，确保「无命中」不会被误显示为正常运行有命中。
+    if (reportSaved) {
+      try {
+        const finalReport = getReportForDate(todayStr);
+        finalReport.run_health = runHealth;
+        saveDailyReport(finalReport);
+      } catch (e) { console.log(`  -> 报告健康状态回写失败（非致命）: ${e.message}`); }
+    }
     console.log(`[运行健康] ${runHealth.status}: ${runHealth.note}`);
   }
 

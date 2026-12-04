@@ -157,8 +157,15 @@ async function main() {
   for (const d of discovered.filter(x => x.domain !== 'eastmoney.com')) unverified.push({ ...d, reason: 'no_search_api' });
 
   console.log('\n[3/3] 汇总...');
-  console.log('  正文核验通过 ' + resolved.length + ' 条 | 发现待核验 ' + unverified.length + ' 条');
-  fs.writeFileSync(DISC_FILE, JSON.stringify({ run: new Date().toISOString(), days: DAYS, discovered: discovered.length, verified: resolved.length, pending: unverified.length, resolved, unverified }, null, 2));
+  // 2026-12-04：此前每次运行都整份覆盖发现清单，导致历史「已发现但拿不到原文」
+  // 的条目（如北京分行被罚、隋洋加盟）在次日短窗口扫描中被抹掉。改为合并保留。
+  const prev = (() => { try { return JSON.parse(fs.readFileSync(DISC_FILE, 'utf8')); } catch (e) { return null; } })();
+  const discKey = x => (x.title || '') + '|' + (x.domain || x.source || '');
+  const seenDisc = new Set(unverified.map(discKey));
+  const carried = (prev && prev.unverified ? prev.unverified : []).filter(x => !seenDisc.has(discKey(x)));
+  const allUnverified = unverified.concat(carried);
+  console.log('  正文核验通过 ' + resolved.length + ' 条 | 发现待核验 ' + allUnverified.length + ' 条（历史保留 ' + carried.length + ' 条）');
+  fs.writeFileSync(DISC_FILE, JSON.stringify({ run: new Date().toISOString(), days: DAYS, discovered: discovered.length, verified: resolved.length, pending: allUnverified.length, carried_over: carried.length, resolved, unverified: allUnverified }, null, 2));
 
   if (DRY) { console.log('  DRY-RUN 未入库。发现清单: output/external_media_discoveries.json'); return; }
 

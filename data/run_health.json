@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-02T18:43:08.150Z",
+  "run_at": "2026-12-04T03:04:05.575Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "596/689源正常，93源失败，命中2061"
+      "detail": "658/710源正常，52源失败，命中2315"
     },
     {
       "name": "site_crawlers",
@@ -20,6 +20,16 @@
       "name": "broad_scan",
       "ok": true,
       "detail": "新增0条/回填0条"
+    },
+    {
+      "name": "hket_search_scan",
+      "ok": true,
+      "detail": "新增0条/回填0条"
+    },
+    {
+      "name": "external_media_scan",
+      "ok": true,
+      "detail": "核验0条/入库0条"
     }
   ],
   "status": "ok_no_hits",

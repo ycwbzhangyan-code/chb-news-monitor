@@ -1,7 +1,7 @@
 {
-  "run": "2026-12-03T09:03:04.877Z",
-  "days": 365,
-  "discovered": 3,
+  "run": "2026-12-04T03:13:51.057Z",
+  "days": 7,
+  "discovered": 0,
   "verified": 0,
   "pending": 3,
   "resolved": [],
@@ -33,5 +33,6 @@
       "gnewsLink": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiZHNPWnVrN0xsVUxpVlNPemxWYXBDOVFFMnlKV1NfSWZ4dFpIT2l4THg3bWJKM0Z3TF9mOU4yOWFWX3lkaldKSFNvZ05LUklTX0g1Ql9n?oc=5",
       "reason": "no_search_api"
     }
-  ]
+  ],
+  "carried_over": 3
 }
