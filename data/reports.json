@@ -1,7 +1,7 @@
 [
   {
     "report_date": "2026-12-04",
-    "generated_at": "2026-12-04T03:13:51.162Z",
+    "generated_at": "2026-12-04T11:51:34.952Z",
     "stats": {
       "total": 0,
       "A": 0,
@@ -17,12 +17,12 @@
     },
     "by_category": {},
     "run_health": {
-      "run_at": "2026-12-04T03:04:05.575Z",
+      "run_at": "2026-12-04T11:45:16.778Z",
       "steps": [
         {
           "name": "rss_fetch",
           "ok": true,
-          "detail": "658/710源正常，52源失败，命中2315"
+          "detail": "617/710源正常，93源失败，命中2220"
         },
         {
           "name": "site_crawlers",
@@ -50,14 +50,14 @@
           "detail": "核验0条/入库0条"
         }
       ],
-      "status": "ok_no_hits",
+      "status": "ok",
       "failed_steps": [],
-      "note": "各采集环节正常完成，今日未发现正文含创兴银行的新闻"
+      "note": ""
     }
   },
   {
     "report_date": "2026-12-03",
-    "generated_at": "2026-12-04T03:13:51.254Z",
+    "generated_at": "2026-12-04T11:51:34.988Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -210,52 +210,11 @@
           "created_at": "2026-12-03T07:47:16.959Z"
         }
       ]
-    },
-    "run_health": {
-      "run_at": "2026-12-03T22:26:56.524Z",
-      "steps": [
-        {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "621/710源正常，89源失败，命中2098"
-        },
-        {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "execFileSync is not defined"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": false,
-          "detail": "execFileSync is not defined"
-        }
-      ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan",
-        "external_media_scan"
-      ],
-      "note": ""
     }
   },
   {
     "report_date": "2026-12-02",
-    "generated_at": "2026-12-04T03:13:51.304Z",
+    "generated_at": "2026-12-04T11:51:35.019Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -323,7 +282,7 @@
   },
   {
     "report_date": "2026-12-01",
-    "generated_at": "2026-12-04T03:13:51.338Z",
+    "generated_at": "2026-12-04T11:51:35.047Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -477,7 +436,7 @@
   },
   {
     "report_date": "2026-11-30",
-    "generated_at": "2026-12-04T03:13:51.393Z",
+    "generated_at": "2026-12-04T11:51:35.072Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -635,7 +594,7 @@
   },
   {
     "report_date": "2026-11-29",
-    "generated_at": "2026-12-04T03:13:51.441Z",
+    "generated_at": "2026-12-04T11:51:35.094Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -747,7 +706,7 @@
   },
   {
     "report_date": "2026-11-27",
-    "generated_at": "2026-12-04T03:13:51.508Z",
+    "generated_at": "2026-12-04T11:51:35.122Z",
     "stats": {
       "total": 1,
       "A": 0,

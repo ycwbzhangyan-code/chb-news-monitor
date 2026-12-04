@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-04T03:13:40.627Z",
+  "run": "2026-12-04T11:51:23.851Z",
   "days": 7,
   "pages": 2,
   "dry": false,
@@ -7,10 +7,10 @@
     "創興銀行",
     "創興"
   ],
-  "scanned": 120,
+  "scanned": 0,
   "found": 0,
   "ocrHit": 0,
-  "skippedDate": 37,
-  "skippedDup": 8,
+  "skippedDate": 0,
+  "skippedDup": 0,
   "items": []
 }

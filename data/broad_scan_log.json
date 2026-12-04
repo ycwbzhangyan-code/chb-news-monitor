@@ -1,13 +1,13 @@
 {
-  "run": "2026-12-04T03:10:57.043Z",
+  "run": "2026-12-04T11:51:09.050Z",
   "days": 7,
   "dry": false,
-  "scanned": 178,
+  "scanned": 131,
   "found": 0,
   "titleHit": 0,
   "bodyHit": 0,
   "ocrHitCount": 0,
-  "skippedDate": 6,
-  "skippedDup": 4,
+  "skippedDate": 1,
+  "skippedDup": 2,
   "items": []
 }
