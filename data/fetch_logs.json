@@ -1,1788 +1,2178 @@
 [
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3076",
     "source_name": "HYPEBEAST HYPEBEAST",
     "status": "ok",
-    "items_fetched": 20,
+    "items_fetched": 18,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 989
+    "duration_ms": 911
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3077",
     "source_name": "Vogue 時尚網",
     "status": "ok",
-    "items_fetched": 30,
+    "items_fetched": 29,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 721
+    "duration_ms": 592
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3079",
     "source_name": "ellechina.com ELLE網",
     "status": "ok",
     "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 766
+    "duration_ms": 646
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3086",
     "source_name": "esquire.com 時尚先生網",
     "status": "ok",
     "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1017
+    "duration_ms": 950
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3087",
     "source_name": "cosmopolitan.com 時尚COSMOPOLITAN",
     "status": "ok",
     "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1361
+    "duration_ms": 1031
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3088",
     "source_name": "adstyle.com 安邸AD",
     "status": "http_404",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 404",
-    "duration_ms": 1663
+    "duration_ms": 1412
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3090",
     "source_name": "ELLE Men ELLEMEN睿士",
     "status": "ok",
     "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1000
+    "duration_ms": 829
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3091",
     "source_name": "marieclaire.com 嘉人網",
     "status": "ok",
     "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1291
+    "duration_ms": 1260
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3104",
     "source_name": "icbc.com.cn 中國工商銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 975
+    "duration_ms": 821
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3105",
     "source_name": "glsc.com.cn 國聯證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 977
+    "duration_ms": 818
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3108",
     "source_name": "gf.com.cn 廣發證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 51
+    "duration_ms": 886
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3109",
     "source_name": "guosen.com.cn 國信證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 28
+    "duration_ms": 886
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3110",
     "source_name": "swsc.com.cn 西南證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 52
+    "duration_ms": 886
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3113",
     "source_name": "china.jdpower.com 君迪",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1716
+    "duration_ms": 2163
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3114",
     "source_name": "fjrx.com.cn 福建省農商銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 31
+    "duration_ms": 896
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3115",
     "source_name": "gzcb.com.cn 廣州銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 24
+    "duration_ms": 887
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3117",
     "source_name": "njcb.com.cn 南京銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 48
+    "duration_ms": 885
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3119",
     "source_name": "bankofbeijing.com.cn 北京銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 26
+    "duration_ms": 888
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3120",
     "source_name": "gyzq.com.cn 國元證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 49
+    "duration_ms": 893
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3125",
     "source_name": "xyzq.com.cn 興業證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 32
+    "duration_ms": 884
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3127",
     "source_name": "hx168.com.cn 華西證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 48
+    "duration_ms": 899
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3128",
     "source_name": "chinaclear.com.cn 中國結算",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 27
+    "duration_ms": 888
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3132",
     "source_name": "crhjt.com.cn 恆泰證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 28
+    "duration_ms": 892
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3133",
     "source_name": "dfzq.com.cn 東方證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 47
+    "duration_ms": 889
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3140",
     "source_name": "bocd.com.cn 成都銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 22
+    "duration_ms": 898
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3151",
     "source_name": "xib.com.cn 廈門國際銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 12
+    "duration_ms": 894
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3154",
     "source_name": "cbhb.com.cn 渤海銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 26
+    "duration_ms": 892
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3155",
     "source_name": "nbcb.com.cn 寧波銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 17
+    "duration_ms": 898
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3157",
     "source_name": "ghzq.com.cn 國海證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 36
+    "duration_ms": 895
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3158",
     "source_name": "bcg.com.cn 波士頓咨詢公司",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 44
+    "duration_ms": 899
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3159",
     "source_name": "jxnxs.com.cn 宜春農商銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 36
+    "duration_ms": 53
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3162",
     "source_name": "mszq.com.cn 民生證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 27
+    "duration_ms": 59
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3168",
     "source_name": "adbc.com.cn 中國農業發展銀行",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 158
+    "duration_ms": 44
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3176",
     "source_name": "gzs.com.cn 中信證券華南股份有限公司",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 40
+    "duration_ms": 55
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3177",
     "source_name": "longone.com.cn 東海證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 78
+    "duration_ms": 52
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3178",
     "source_name": "njzq.com.cn 南京證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 29
+    "duration_ms": 39
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3181",
     "source_name": "ydsc.com.cn 英大證券",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 35
+    "duration_ms": 46
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3183",
     "source_name": "dzbc.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 72
+    "duration_ms": 36
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3184",
     "source_name": "cytb.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 26
+    "duration_ms": 42
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3185",
     "source_name": "cdb.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 77
+    "duration_ms": 29
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3186",
     "source_name": "gsbank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 45
+    "duration_ms": 51
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3188",
     "source_name": "ibank.com",
     "status": "ok",
     "items_fetched": 4,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 590
+    "duration_ms": 481
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3190",
     "source_name": "hsbank.com.cn 湖北省城市信用社联合社",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 64
+    "duration_ms": 55
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3191",
     "source_name": "bank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 20
+    "duration_ms": 30
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3192",
     "source_name": "bank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 44
+    "duration_ms": 27
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3193",
     "source_name": "czbank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 58
+    "duration_ms": 52
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3194",
     "source_name": "qhbank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 43
+    "duration_ms": 38
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3195",
     "source_name": "tsbank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 12
+    "duration_ms": 33
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3196",
     "source_name": "com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 43
+    "duration_ms": 42
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3197",
     "source_name": "com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 12
+    "duration_ms": 38
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3198",
     "source_name": "wb.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 32
+    "duration_ms": 38
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3199",
     "source_name": "com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 29
+    "duration_ms": 44
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3200",
     "source_name": "icbc.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 31
+    "duration_ms": 32
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3201",
     "source_name": "ecbank.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 25
+    "duration_ms": 49
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3202",
     "source_name": "zb.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 31
+    "duration_ms": 33
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3205",
     "source_name": "83~b.com.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 22
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "s3206",
-    "source_name": "czbank.com.cn",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 18
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "s3209",
-    "source_name": "bsb.com.cn",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 26
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "s3213",
-    "source_name": "lyx.com.cn",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 21
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "s3275",
-    "source_name": "y2.com.cn",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 17
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "s3304",
-    "source_name": "zte.com.cn ZTE",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 22
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "s3321",
-    "source_name": "sz9.com.cn",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
     "duration_ms": 36
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "s3206",
+    "source_name": "czbank.com.cn",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 41
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "s3209",
+    "source_name": "bsb.com.cn",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 48
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "s3213",
+    "source_name": "lyx.com.cn",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 29
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "s3275",
+    "source_name": "y2.com.cn",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 34
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "s3304",
+    "source_name": "zte.com.cn ZTE",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 36
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "s3321",
+    "source_name": "sz9.com.cn",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 39
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3349",
     "source_name": "C",
     "status": "ok",
-    "items_fetched": 38,
+    "items_fetched": 37,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 47
+    "duration_ms": 242
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3366",
     "source_name": "0",
     "status": "http_404",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 404",
-    "duration_ms": 708
+    "duration_ms": 742
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3385",
     "source_name": "a",
     "status": "http_404",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 404",
-    "duration_ms": 701
+    "duration_ms": 533
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3483",
     "source_name": "01",
     "status": "http_404",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 404",
-    "duration_ms": 821
+    "duration_ms": 918
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3690",
     "source_name": "1",
     "status": "http_404",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 404",
-    "duration_ms": 776
+    "duration_ms": 931
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3729",
     "source_name": "01",
     "status": "http_404",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 404",
-    "duration_ms": 915
+    "duration_ms": 951
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3778",
     "source_name": "cs.com.cn _]zon8.cn",
     "status": "ok",
     "items_fetched": 30,
-    "items_matched": 1,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 118
+    "duration_ms": 202
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "s3791",
     "source_name": "sina.com.cn 新浪网",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 189
+    "duration_ms": 239
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0001",
     "source_name": "明報·財經",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 25
+    "duration_ms": 49
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0002",
     "source_name": "星島頭條·RSS",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 0,
+    "items_matched": 1,
     "error": null,
-    "duration_ms": 46
+    "duration_ms": 52
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0003",
     "source_name": "人民網·財經",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 1575
+    "duration_ms": 329
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0004",
     "source_name": "人民網·時政",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1550
+    "duration_ms": 323
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0005",
     "source_name": "新華網·財經",
     "status": "ok",
     "items_fetched": 300,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2708
+    "duration_ms": 1516
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0006",
     "source_name": "BBC中文",
     "status": "ok",
     "items_fetched": 38,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2033
+    "duration_ms": 935
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0007",
     "source_name": "BBC Business",
     "status": "ok",
-    "items_fetched": 52,
+    "items_fetched": 54,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1576
+    "duration_ms": 512
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0008",
     "source_name": "CNBC",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1688
+    "duration_ms": 472
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0009",
     "source_name": "MarketWatch",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1926
+    "duration_ms": 764
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0010",
     "source_name": "FT中文网",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2402
+    "duration_ms": 723
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0011",
     "source_name": "彭博·中文",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2106
+    "duration_ms": 836
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0012",
     "source_name": "WSJ",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1818
+    "duration_ms": 821
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0013",
     "source_name": "CNN Business",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2163
+    "duration_ms": 816
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0014",
     "source_name": "Google News·CHB",
     "status": "ok",
     "items_fetched": 50,
-    "items_matched": 12,
+    "items_matched": 13,
     "error": null,
-    "duration_ms": 2254
+    "duration_ms": 1098
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0015",
     "source_name": "Google News·創興銀行",
     "status": "ok",
-    "items_fetched": 36,
-    "items_matched": 36,
+    "items_fetched": 100,
+    "items_matched": 97,
     "error": null,
-    "duration_ms": 2333
+    "duration_ms": 1218
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0016",
     "source_name": "Google News·定存香港",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 90,
+    "items_matched": 91,
     "error": null,
-    "duration_ms": 2455
+    "duration_ms": 1224
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0017",
     "source_name": "GNews-創興銀行繁中",
     "status": "ok",
-    "items_fetched": 36,
-    "items_matched": 36,
+    "items_fetched": 100,
+    "items_matched": 97,
     "error": null,
-    "duration_ms": 2337
+    "duration_ms": 1211
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0018",
     "source_name": "GNews-创兴银行简中",
     "status": "ok",
-    "items_fetched": 31,
-    "items_matched": 29,
+    "items_fetched": 60,
+    "items_matched": 45,
     "error": null,
-    "duration_ms": 2218
+    "duration_ms": 1053
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0019",
     "source_name": "GNews-ChongHingBank",
     "status": "ok",
-    "items_fetched": 32,
-    "items_matched": 12,
+    "items_fetched": 31,
+    "items_matched": 13,
     "error": null,
-    "duration_ms": 2201
+    "duration_ms": 991
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0020",
     "source_name": "GNews-廖創興",
     "status": "ok",
     "items_fetched": 57,
-    "items_matched": 29,
+    "items_matched": 28,
     "error": null,
-    "duration_ms": 2341
+    "duration_ms": 1152
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0021",
     "source_name": "GNews-創興銀行定存",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 99,
+    "items_matched": 98,
     "error": null,
-    "duration_ms": 502
+    "duration_ms": 550
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0022",
     "source_name": "GNews-創興銀行定期",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 98,
     "error": null,
-    "duration_ms": 442
+    "duration_ms": 544
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0023",
     "source_name": "GNews-創興银行利率",
     "status": "ok",
-    "items_fetched": 93,
-    "items_matched": 92,
+    "items_fetched": 92,
+    "items_matched": 91,
     "error": null,
-    "duration_ms": 477
+    "duration_ms": 554
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0024",
     "source_name": "GNews-創興銀行港元",
-    "status": "http_429",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "HTTP 429",
-    "duration_ms": 451
+    "status": "ok",
+    "items_fetched": 92,
+    "items_matched": 89,
+    "error": null,
+    "duration_ms": 519
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0025",
     "source_name": "GNews-創興銀行美元",
     "status": "ok",
-    "items_fetched": 71,
-    "items_matched": 66,
+    "items_fetched": 57,
+    "items_matched": 53,
+    "error": null,
+    "duration_ms": 398
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "x0026",
+    "source_name": "GNews-創興銀行按揭",
+    "status": "ok",
+    "items_fetched": 48,
+    "items_matched": 45,
     "error": null,
     "duration_ms": 423
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "x0026",
-    "source_name": "GNews-創興銀行按揭",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 30,
-    "error": null,
-    "duration_ms": 293
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0027",
     "source_name": "GNews-創興銀行理財",
     "status": "ok",
-    "items_fetched": 71,
-    "items_matched": 61,
+    "items_fetched": 57,
+    "items_matched": 50,
     "error": null,
-    "duration_ms": 413
+    "duration_ms": 453
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0028",
     "source_name": "GNews-創興銀行評級",
     "status": "ok",
     "items_fetched": 10,
-    "items_matched": 5,
+    "items_matched": 6,
     "error": null,
-    "duration_ms": 353
+    "duration_ms": 352
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0029",
     "source_name": "GNews-創興銀行越秀",
     "status": "ok",
-    "items_fetched": 26,
-    "items_matched": 22,
+    "items_fetched": 36,
+    "items_matched": 24,
     "error": null,
-    "duration_ms": 321
+    "duration_ms": 325
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0030",
     "source_name": "GNews-CHB-HK",
     "status": "ok",
     "items_fetched": 5,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 216
+    "duration_ms": 319
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0031",
     "source_name": "GNews-ChongHing定存",
     "status": "ok",
-    "items_fetched": 4,
+    "items_fetched": 5,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 256
+    "duration_ms": 271
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0032",
     "source_name": "GNews-香港定存",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 98,
     "error": null,
-    "duration_ms": 454
+    "duration_ms": 467
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0033",
     "source_name": "GNews-港元定期比較",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 92,
     "error": null,
-    "duration_ms": 481
+    "duration_ms": 489
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0034",
     "source_name": "GNews-美元定存香港",
     "status": "ok",
-    "items_fetched": 50,
-    "items_matched": 49,
+    "items_fetched": 100,
+    "items_matched": 89,
     "error": null,
-    "duration_ms": 396
+    "duration_ms": 528
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0035",
     "source_name": "GNews-稅貸",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 98,
     "error": null,
-    "duration_ms": 503
+    "duration_ms": 567
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0036",
     "source_name": "GNews-香港加息",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 88,
+    "items_matched": 89,
     "error": null,
-    "duration_ms": 496
+    "duration_ms": 498
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0037",
     "source_name": "GNews-越秀集團",
     "status": "ok",
-    "items_fetched": 64,
+    "items_fetched": 63,
     "items_matched": 8,
     "error": null,
-    "duration_ms": 458
+    "duration_ms": 451
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0038",
     "source_name": "GNews-香港人壽",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 418
+    "duration_ms": 520
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0039",
     "source_name": "GNews-創興證券",
     "status": "ok",
-    "items_fetched": 18,
+    "items_fetched": 19,
     "items_matched": 7,
     "error": null,
-    "duration_ms": 360
+    "duration_ms": 376
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0040",
     "source_name": "GNews-創興保險",
-    "status": "http_429",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "HTTP 429",
-    "duration_ms": 293
+    "status": "ok",
+    "items_fetched": 33,
+    "items_matched": 9,
+    "error": null,
+    "duration_ms": 402
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0041",
     "source_name": "GNews-横琴創興",
     "status": "ok",
-    "items_fetched": 5,
+    "items_fetched": 6,
     "items_matched": 2,
-    "error": null,
-    "duration_ms": 262
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "x0042",
-    "source_name": "GNews-深圳創興",
-    "status": "ok",
-    "items_fetched": 17,
-    "items_matched": 13,
     "error": null,
     "duration_ms": 310
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "x0042",
+    "source_name": "GNews-深圳創興",
+    "status": "ok",
+    "items_fetched": 33,
+    "items_matched": 16,
+    "error": null,
+    "duration_ms": 372
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0043",
     "source_name": "GNews-广州創興",
     "status": "ok",
-    "items_fetched": 16,
-    "items_matched": 15,
+    "items_fetched": 47,
+    "items_matched": 18,
     "error": null,
-    "duration_ms": 325
+    "duration_ms": 314
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0044",
     "source_name": "GNews-創興銀行債券",
     "status": "ok",
     "items_fetched": 77,
-    "items_matched": 42,
+    "items_matched": 41,
     "error": null,
-    "duration_ms": 437
+    "duration_ms": 404
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0045",
     "source_name": "GNews-創興銀行訴訟",
     "status": "ok",
     "items_fetched": 5,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 346
+    "duration_ms": 470
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "x0046",
     "source_name": "GNews-創興銀行收購",
     "status": "ok",
-    "items_fetched": 43,
-    "items_matched": 11,
+    "items_fetched": 41,
+    "items_matched": 12,
     "error": null,
-    "duration_ms": 321
+    "duration_ms": 410
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "r2001",
     "source_name": "中國新聞網-財經",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 794
+    "duration_ms": 31
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "r2002",
     "source_name": "MarketWatch",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 18
+    "duration_ms": 43
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2003",
     "source_name": "GNews-創興銀行派息",
     "status": "ok",
-    "items_fetched": 15,
-    "items_matched": 14,
+    "items_fetched": 56,
+    "items_matched": 39,
     "error": null,
-    "duration_ms": 249
+    "duration_ms": 323
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2004",
     "source_name": "GNews-創興銀行業績",
     "status": "ok",
-    "items_fetched": 14,
-    "items_matched": 10,
+    "items_fetched": 11,
+    "items_matched": 8,
     "error": null,
-    "duration_ms": 263
+    "duration_ms": 284
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2005",
     "source_name": "GNews-創興銀行人事",
     "status": "ok",
     "items_fetched": 3,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 227
+    "duration_ms": 267
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2006",
     "source_name": "GNews-創興銀行分行",
     "status": "ok",
-    "items_fetched": 22,
+    "items_fetched": 20,
     "items_matched": 12,
     "error": null,
-    "duration_ms": 411
+    "duration_ms": 286
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2007",
     "source_name": "GNews-創興銀行數字銀行",
     "status": "ok",
-    "items_fetched": 66,
-    "items_matched": 57,
+    "items_fetched": 54,
+    "items_matched": 41,
     "error": null,
-    "duration_ms": 416
+    "duration_ms": 421
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2008",
     "source_name": "GNews-創興銀行信用卡",
     "status": "ok",
-    "items_fetched": 31,
-    "items_matched": 14,
+    "items_fetched": 75,
+    "items_matched": 46,
     "error": null,
-    "duration_ms": 332
+    "duration_ms": 485
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2009",
     "source_name": "GNews-創興銀行中小企",
     "status": "ok",
-    "items_fetched": 10,
+    "items_fetched": 6,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 225
+    "duration_ms": 281
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2010",
     "source_name": "GNews-創興銀行人民幣",
     "status": "ok",
-    "items_fetched": 19,
-    "items_matched": 19,
+    "items_fetched": 55,
+    "items_matched": 54,
     "error": null,
-    "duration_ms": 247
+    "duration_ms": 360
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2011",
     "source_name": "GNews-廖創興銀行",
     "status": "ok",
-    "items_fetched": 60,
-    "items_matched": 46,
+    "items_fetched": 59,
+    "items_matched": 45,
     "error": null,
-    "duration_ms": 338
+    "duration_ms": 350
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2012",
     "source_name": "GNews-ChongHing定存利率",
     "status": "ok",
     "items_fetched": 3,
     "items_matched": 3,
     "error": null,
-    "duration_ms": 263
+    "duration_ms": 234
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2013",
     "source_name": "GNews-創興銀行獎項",
     "status": "ok",
-    "items_fetched": 1,
-    "items_matched": 0,
+    "items_fetched": 7,
+    "items_matched": 5,
     "error": null,
-    "duration_ms": 299
+    "duration_ms": 271
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2014",
     "source_name": "GNews-越秀地產創興",
     "status": "ok",
-    "items_fetched": 10,
+    "items_fetched": 13,
     "items_matched": 5,
     "error": null,
-    "duration_ms": 228
+    "duration_ms": 245
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2015",
     "source_name": "GNews-創興銀行跨境理財",
     "status": "ok",
     "items_fetched": 28,
     "items_matched": 2,
     "error": null,
-    "duration_ms": 330
+    "duration_ms": 317
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2016",
     "source_name": "GNews-創興銀行債券發行",
     "status": "ok",
-    "items_fetched": 25,
-    "items_matched": 10,
+    "items_fetched": 60,
+    "items_matched": 24,
     "error": null,
-    "duration_ms": 264
+    "duration_ms": 449
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g2017",
     "source_name": "GNews-創興銀行保安",
     "status": "ok",
-    "items_fetched": 1,
+    "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 243
+    "duration_ms": 259
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3001",
     "source_name": "GNewsSite-信報-定存",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 4,
     "error": null,
-    "duration_ms": 388
+    "duration_ms": 403
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3002",
     "source_name": "GNewsSite-信報-港元",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 5,
+    "items_matched": 4,
     "error": null,
-    "duration_ms": 406
+    "duration_ms": 460
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3003",
     "source_name": "GNewsSite-明報-定存",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 14,
+    "items_matched": 12,
     "error": null,
-    "duration_ms": 449
+    "duration_ms": 467
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3004",
     "source_name": "GNewsSite-明報-財經",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 16,
+    "items_matched": 15,
     "error": null,
-    "duration_ms": 427
+    "duration_ms": 431
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3005",
     "source_name": "GNewsSite-星島頭條-定存",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 5,
+    "items_matched": 6,
     "error": null,
-    "duration_ms": 412
+    "duration_ms": 515
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3006",
     "source_name": "GNewsSite-Ulife-匯率",
     "status": "ok",
-    "items_fetched": 54,
-    "items_matched": 17,
+    "items_fetched": 100,
+    "items_matched": 6,
     "error": null,
-    "duration_ms": 367
+    "duration_ms": 386
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3007",
     "source_name": "GNewsSite-Ulife-定存",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 1,
+    "items_matched": 3,
     "error": null,
-    "duration_ms": 527
+    "duration_ms": 439
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3008",
     "source_name": "GNewsSite-HKET-定存",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 24,
+    "items_matched": 28,
     "error": null,
-    "duration_ms": 393
+    "duration_ms": 470
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "g3009",
     "source_name": "GNewsSite-HKET-英鎊",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 48,
+    "items_matched": 36,
     "error": null,
-    "duration_ms": 315
+    "duration_ms": 543
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4190",
     "source_name": "Wiser-hongkongmaritimehub.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2626
+    "duration_ms": 2948
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4191",
     "source_name": "Wiser-vmagazine.hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2361
+    "duration_ms": 2446
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4192",
     "source_name": "Wiser-flyformiles.hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 2,
     "error": null,
-    "duration_ms": 1498
+    "duration_ms": 1528
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4193",
     "source_name": "Wiser-dimsumdaily.hk",
     "status": "ok",
     "items_fetched": 6,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2433
+    "duration_ms": 2216
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4194",
     "source_name": "Wiser-bschool.cuhk.edu.hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3202
+    "duration_ms": 3289
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4195",
     "source_name": "Wiser-jetsotoday.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 157
+    "duration_ms": 314
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4196",
     "source_name": "Wiser-car1.hk",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2565
+    "duration_ms": 2637
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4197",
     "source_name": "Wiser-unwire.pro",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 712
+    "duration_ms": 875
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4198",
     "source_name": "Wiser-She.com",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 959
+    "duration_ms": 810
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4199",
     "source_name": "Wiser-afoodieworld.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2072
+    "duration_ms": 2139
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4200",
     "source_name": "Wiser-Style-Wish.com",
     "status": "ok",
     "items_fetched": 6,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2117
+    "duration_ms": 2094
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4201",
     "source_name": "Wiser-fochk.org",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1739
+    "duration_ms": 1147
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4202",
     "source_name": "Wiser-yd-new.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3224
+    "duration_ms": 3223
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4203",
     "source_name": "Wiser-hashtags.hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1570
+    "duration_ms": 1368
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4204",
     "source_name": "Wiser-hkinsu.com",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
-    "error": "request to https://hkinsu.com/rss failed, reason: write EPROTO 80EC91D2C1730000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s",
-    "duration_ms": 306
+    "error": "request to https://hkinsu.com/rss failed, reason: write EPROTO 80EC93977B760000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s",
+    "duration_ms": 294
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4205",
     "source_name": "Wiser-invest360.net",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 4909
+    "duration_ms": 5185
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4206",
     "source_name": "Wiser-hkmoneyclub.com",
     "status": "ok",
     "items_fetched": 16,
-    "items_matched": 2,
+    "items_matched": 1,
     "error": null,
-    "duration_ms": 3263
+    "duration_ms": 3173
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4207",
     "source_name": "Wiser-bossmindmedia.com/",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2870
+    "duration_ms": 13490
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4208",
     "source_name": "Wiser-aseantrend.com",
     "status": "ok",
     "items_fetched": 12,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2388
+    "duration_ms": 2313
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4209",
     "source_name": "Wiser-asiafinancial.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 563
+    "duration_ms": 448
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4210",
     "source_name": "Wiser-lioncitylife.com",
     "status": "ok",
     "items_fetched": 12,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2442
+    "duration_ms": 2345
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4211",
     "source_name": "Wiser-reinasia.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2542
+    "duration_ms": 2410
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4212",
     "source_name": "Wiser-homebloggerhk.com",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 5941
+    "duration_ms": 8007
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4213",
     "source_name": "Wiser-hongkong-invest.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1311
+    "duration_ms": 1116
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4214",
     "source_name": "Wiser-points852.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1997
+    "duration_ms": 1262
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4215",
     "source_name": "Wiser-motifxhk.hkdi.edu.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2519
+    "duration_ms": 2545
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4216",
     "source_name": "Wiser-homejournal.com/en",
     "status": "ok",
     "items_fetched": 15,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3163
+    "duration_ms": 3042
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4217",
     "source_name": "Wiser-acoo.hk",
-    "status": "ok",
-    "items_fetched": 10,
+    "status": "error",
+    "items_fetched": 0,
     "items_matched": 0,
-    "error": null,
-    "duration_ms": 2923
+    "error": "timeout",
+    "duration_ms": 15000
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4218",
     "source_name": "Wiser-wetoasthk.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2864
+    "duration_ms": 5755
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4219",
     "source_name": "Wiser-asbaa.org",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1877
+    "duration_ms": 342
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4220",
     "source_name": "Wiser-hktoycar.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2091
+    "duration_ms": 2271
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4221",
     "source_name": "Wiser-businessdigest.io",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3359
+    "duration_ms": 3931
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4222",
     "source_name": "Wiser-pr1media.net",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3655
+    "duration_ms": 2814
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4223",
     "source_name": "Wiser-siamnews.net",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 477
+    "duration_ms": 279
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4224",
     "source_name": "Wiser-hkpswta.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3856
+    "duration_ms": 4231
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4225",
     "source_name": "Wiser-taghobby.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 624
+    "duration_ms": 573
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4226",
     "source_name": "Wiser-mythfocus.com",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2825
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4227",
+    "source_name": "Wiser-hkubs.hku.hk",
+    "status": "ok",
+    "items_fetched": 50,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 8618
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4228",
+    "source_name": "Wiser-onethinghk.com",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2408
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4229",
+    "source_name": "Wiser-capcl.edu.hk",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 5256
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4230",
+    "source_name": "Wiser-good2share.app",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4207
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4231",
+    "source_name": "Wiser-biz-innovator.com",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4270
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4232",
+    "source_name": "Wiser-chinapulse.com",
+    "status": "ok",
+    "items_fetched": 30,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4358
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4233",
+    "source_name": "Wiser-hkfeature.com/",
+    "status": "http_403",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": "HTTP 403",
+    "duration_ms": 1346
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4234",
+    "source_name": "Wiser-ombudsman.hk",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4020
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4235",
+    "source_name": "Wiser-examiner.org.hk",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4992
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4236",
+    "source_name": "Wiser-hkmo33.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3989
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4237",
+    "source_name": "Wiser-asiaexcite.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4415
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4238",
+    "source_name": "Wiser-chinausfocus.com",
+    "status": "ok",
+    "items_fetched": 50,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2008
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4239",
+    "source_name": "Wiser-cihs.edu.hk",
+    "status": "ok",
+    "items_fetched": 50,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3549
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4240",
+    "source_name": "Wiser-dirhongkong.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2158
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4241",
+    "source_name": "Wiser-esgn.asia",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 6948
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4242",
+    "source_name": "Wiser-hkchacha.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2123
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4243",
+    "source_name": "Wiser-hkcrunch.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2233
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4244",
+    "source_name": "Wiser-hkesgawards.com",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 4000
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4245",
+    "source_name": "Wiser-hongkongpr.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2344
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4246",
+    "source_name": "Wiser-netdace.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2413
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4247",
+    "source_name": "Wiser-seachronicle.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2295
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4248",
+    "source_name": "Wiser-singdaopr.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2382
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4249",
+    "source_name": "Wiser-sunwebhk.com",
+    "status": "error",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": "request to https://sunwebhk.com/rss.xml failed, reason: certificate has expired",
+    "duration_ms": 533
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4250",
+    "source_name": "Wiser-tihongkong.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2498
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4251",
+    "source_name": "Wiser-thechasernews.co.uk/",
+    "status": "http_429",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": "HTTP 429",
+    "duration_ms": 826
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4252",
+    "source_name": "Wiser-thecollectivehk.com",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3068
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4253",
+    "source_name": "Wiser-fsica.org.hk",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 7545
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4254",
+    "source_name": "Wiser-techwhale.net",
+    "status": "ok",
+    "items_fetched": 8,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3415
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4255",
+    "source_name": "Wiser-jumpstartmag.com",
+    "status": "ok",
+    "items_fetched": 9,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 1855
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4256",
+    "source_name": "Wiser-wepro180.com",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3502
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4257",
+    "source_name": "Wiser-greenqueen.com.hk",
+    "status": "ok",
+    "items_fetched": 20,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2150
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4258",
+    "source_name": "Wiser-medicalinspire.com/web",
+    "status": "http_403",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": "HTTP 403",
+    "duration_ms": 118
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4259",
+    "source_name": "Wiser-thewitnesshk.com",
+    "status": "http_403",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": "HTTP 403",
+    "duration_ms": 81
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4260",
+    "source_name": "Wiser-hkcourtnews.com",
+    "status": "ok",
+    "items_fetched": 12,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 2322
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4261",
+    "source_name": "Wiser-oln-law.com",
+    "status": "ok",
+    "items_fetched": 20,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 1228
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4262",
+    "source_name": "Wiser-news.post76.hk",
+    "status": "http_403",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": "HTTP 403",
+    "duration_ms": 141
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4263",
+    "source_name": "Wiser-heatalk.com",
+    "status": "ok",
+    "items_fetched": 40,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3044
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4264",
+    "source_name": "Wiser-hongkonglei.com",
+    "status": "ok",
+    "items_fetched": 6,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 3162
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4265",
+    "source_name": "Wiser-fridayclubmag.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
@@ -1790,1579 +2180,1079 @@
     "duration_ms": 2570
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4227",
-    "source_name": "Wiser-hkubs.hku.hk",
-    "status": "ok",
-    "items_fetched": 50,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 6793
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4228",
-    "source_name": "Wiser-onethinghk.com",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2175
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4229",
-    "source_name": "Wiser-capcl.edu.hk",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 4119
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4230",
-    "source_name": "Wiser-good2share.app",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2989
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4231",
-    "source_name": "Wiser-biz-innovator.com",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 3217
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4232",
-    "source_name": "Wiser-chinapulse.com",
-    "status": "ok",
-    "items_fetched": 30,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2995
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4233",
-    "source_name": "Wiser-hkfeature.com/",
-    "status": "http_403",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "HTTP 403",
-    "duration_ms": 1044
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4234",
-    "source_name": "Wiser-ombudsman.hk",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2854
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4235",
-    "source_name": "Wiser-examiner.org.hk",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 4397
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4236",
-    "source_name": "Wiser-hkmo33.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3001
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4237",
-    "source_name": "Wiser-asiaexcite.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3337
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4238",
-    "source_name": "Wiser-chinausfocus.com",
-    "status": "ok",
-    "items_fetched": 50,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 1970
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4239",
-    "source_name": "Wiser-cihs.edu.hk",
-    "status": "ok",
-    "items_fetched": 50,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3147
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4240",
-    "source_name": "Wiser-dirhongkong.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2071
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4241",
-    "source_name": "Wiser-esgn.asia",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2118
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4242",
-    "source_name": "Wiser-hkchacha.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2075
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4243",
-    "source_name": "Wiser-hkcrunch.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2553
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4244",
-    "source_name": "Wiser-hkesgawards.com",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2552
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4245",
-    "source_name": "Wiser-hongkongpr.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2272
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4246",
-    "source_name": "Wiser-netdace.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2193
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4247",
-    "source_name": "Wiser-seachronicle.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2577
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4248",
-    "source_name": "Wiser-singdaopr.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2480
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4249",
-    "source_name": "Wiser-sunwebhk.com",
-    "status": "error",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "request to https://sunwebhk.com/rss.xml failed, reason: certificate has expired",
-    "duration_ms": 431
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4250",
-    "source_name": "Wiser-tihongkong.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2496
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4251",
-    "source_name": "Wiser-thechasernews.co.uk/",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 5591
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4252",
-    "source_name": "Wiser-thecollectivehk.com",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3414
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4253",
-    "source_name": "Wiser-fsica.org.hk",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 8652
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4254",
-    "source_name": "Wiser-techwhale.net",
-    "status": "ok",
-    "items_fetched": 8,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3102
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4255",
-    "source_name": "Wiser-jumpstartmag.com",
-    "status": "ok",
-    "items_fetched": 9,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 1880
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4256",
-    "source_name": "Wiser-wepro180.com",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3963
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4257",
-    "source_name": "Wiser-greenqueen.com.hk",
-    "status": "ok",
-    "items_fetched": 20,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 1711
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4258",
-    "source_name": "Wiser-medicalinspire.com/web",
-    "status": "http_403",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "HTTP 403",
-    "duration_ms": 115
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4259",
-    "source_name": "Wiser-thewitnesshk.com",
-    "status": "http_403",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "HTTP 403",
-    "duration_ms": 117
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4260",
-    "source_name": "Wiser-hkcourtnews.com",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3321
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4261",
-    "source_name": "Wiser-oln-law.com",
-    "status": "ok",
-    "items_fetched": 20,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 2128
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4262",
-    "source_name": "Wiser-news.post76.hk",
-    "status": "http_403",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": "HTTP 403",
-    "duration_ms": 159
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4263",
-    "source_name": "Wiser-heatalk.com",
-    "status": "ok",
-    "items_fetched": 40,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3825
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4264",
-    "source_name": "Wiser-hongkonglei.com",
-    "status": "ok",
-    "items_fetched": 6,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3000
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4265",
-    "source_name": "Wiser-fridayclubmag.com",
-    "status": "ok",
-    "items_fetched": 10,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 3639
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4266",
     "source_name": "Wiser-gqhongkong.com",
     "status": "ok",
     "items_fetched": 11,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3295
+    "duration_ms": 2680
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4267",
     "source_name": "Wiser-classique.life",
     "status": "ok",
     "items_fetched": 12,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3356
+    "duration_ms": 2433
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4268",
     "source_name": "Wiser-lifetimestuff.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 529
+    "duration_ms": 310
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4269",
     "source_name": "Wiser-nipponsensor.net",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 4385
+    "duration_ms": 4643
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4270",
     "source_name": "Wiser-woltimes.com",
-    "status": "error",
-    "items_fetched": 0,
+    "status": "ok",
+    "items_fetched": 10,
     "items_matched": 0,
-    "error": "request to https://woltimes.com/rss failed, reason: getaddrinfo EAI_AGAIN woltimes.com",
-    "duration_ms": 10607
+    "error": null,
+    "duration_ms": 2728
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4271",
     "source_name": "Wiser-ztylezman.com",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 4866
+    "duration_ms": 3633
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4272",
     "source_name": "Wiser-thefemin.com/hk",
     "status": "ok",
     "items_fetched": 12,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2786
+    "duration_ms": 1522
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4273",
     "source_name": "Wiser-hkinsider.com.hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 9211
+    "duration_ms": 5742
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4274",
     "source_name": "Wiser-shesters.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 9106
+    "duration_ms": 10044
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4275",
     "source_name": "Wiser-hauntavengers.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2773
+    "duration_ms": 1275
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4276",
     "source_name": "Wiser-anotherwatchmagazine.com",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://anotherwatchmagazine.com/rss failed, reason: Hostname/IP does not match certificate's altnames: Host: anotherwatchmagazine.com. is not in the cert's altnames: DNS:www.juicyconcepts.",
-    "duration_ms": 2423
+    "duration_ms": 1793
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4277",
     "source_name": "Wiser-konggokhk.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 1873
+    "duration_ms": 1197
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4278",
     "source_name": "Wiser-stadiumbusinessasia.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 6500
+    "duration_ms": 5702
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4279",
     "source_name": "Wiser-jetsostation.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 60
+    "duration_ms": 98
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4280",
     "source_name": "Wiser-ritzyhongkong.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 6560
+    "duration_ms": 5265
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4281",
     "source_name": "Wiser-personalaudio.hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 7602
+    "duration_ms": 8464
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4282",
     "source_name": "Wiser-health.gig.hk",
-    "status": "ok",
-    "items_fetched": 10,
+    "status": "error",
+    "items_fetched": 0,
     "items_matched": 0,
-    "error": null,
-    "duration_ms": 7440
+    "error": "timeout",
+    "duration_ms": 15003
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4283",
     "source_name": "Wiser-apostlesmedia.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 6977
+    "duration_ms": 5257
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4284",
     "source_name": "Wiser-clb.org.hk/zh-hans#zh-hant",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 6137
+    "duration_ms": 4858
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4285",
     "source_name": "Wiser-smartcardmacao.com",
     "status": "ok",
-    "items_fetched": 376,
+    "items_fetched": 377,
     "items_matched": 10,
     "error": null,
-    "duration_ms": 9252
+    "duration_ms": 7987
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4286",
     "source_name": "Wiser-businessintelligence.mo",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 6208
+    "duration_ms": 5124
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4287",
     "source_name": "Wiser-macaushimbun.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 7214
+    "duration_ms": 6262
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4288",
     "source_name": "Wiser-macaonews.org",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 6203
+    "duration_ms": 5130
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4289",
     "source_name": "Wiser-pontofinal-macau.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 1000
+    "duration_ms": 1077
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4290",
     "source_name": "Wiser-weblz.com.cn",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://weblz.com.cn/rss.xml failed, reason: socket hang up",
-    "duration_ms": 1789
+    "duration_ms": 1743
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4291",
     "source_name": "Wiser-xdf.cn",
     "status": "ok",
     "items_fetched": 200,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 13171
+    "duration_ms": 10300
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4292",
     "source_name": "Wiser-eol.cn",
     "status": "ok",
     "items_fetched": 130,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 12020
+    "duration_ms": 8282
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4293",
     "source_name": "Wiser-chinaacc.com",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 10741
+    "duration_ms": 8821
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4294",
     "source_name": "Wiser-chinaicnet.com.cn",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://chinaicnet.com.cn/rss.xml failed, reason: socket hang up",
-    "duration_ms": 5357
+    "duration_ms": 3693
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4295",
     "source_name": "Wiser-https://jisilu.cn",
-    "status": "ok",
-    "items_fetched": 20,
+    "status": "error",
+    "items_fetched": 0,
     "items_matched": 0,
-    "error": null,
-    "duration_ms": 8872
+    "error": "timeout",
+    "duration_ms": 15001
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4296",
     "source_name": "Wiser-geekpark.net",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 14941
+    "duration_ms": 9332
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4297",
     "source_name": "Wiser-toplicai.cn",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://toplicai.cn/rss.xml failed, reason: socket hang up",
-    "duration_ms": 6383
+    "duration_ms": 5001
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4298",
     "source_name": "Wiser-chinavalue.net",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 34
+    "duration_ms": 88
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4299",
     "source_name": "Wiser-blog.enjoymovie.net",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 40
+    "duration_ms": 75
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4300",
     "source_name": "Wiser-yswong2709.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 267
+    "duration_ms": 323
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4301",
     "source_name": "Wiser-francis-lui.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 303
+    "duration_ms": 471
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4302",
     "source_name": "Wiser-blog.carjaswong.com",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 84
+    "duration_ms": 177
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4303",
     "source_name": "Wiser-lovelovelings.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 361
+    "duration_ms": 378
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4304",
     "source_name": "Wiser-uwants.com",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1004
+    "duration_ms": 1698
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4305",
     "source_name": "Wiser-www.vjmedia.com.hk",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 239
+    "duration_ms": 404
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4306",
     "source_name": "Wiser-sammy.hk",
     "status": "ok",
     "items_fetched": 8,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1511
+    "duration_ms": 1869
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4307",
     "source_name": "Wiser-chinanewsdailyonline.blogspo",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 632
+    "duration_ms": 673
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4308",
     "source_name": "Wiser-bbg1668.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 366
+    "duration_ms": 413
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4309",
     "source_name": "Wiser-kenshin.hk",
     "status": "ok",
     "items_fetched": 15,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 789
+    "duration_ms": 935
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4310",
     "source_name": "Wiser-hkfilmblog.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2735
+    "duration_ms": 3083
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4311",
     "source_name": "Wiser-foodiephilip.com",
-    "status": "error",
-    "items_fetched": 0,
+    "status": "ok",
+    "items_fetched": 10,
     "items_matched": 0,
-    "error": "request to https://foodiephilip.com/rss failed, reason: getaddrinfo EAI_AGAIN foodiephilip.com",
-    "duration_ms": 10141
+    "error": null,
+    "duration_ms": 2005
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4312",
     "source_name": "Wiser-kkoko0620.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 661
+    "duration_ms": 655
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4313",
     "source_name": "Wiser-sweetheartkitchen.com",
     "status": "ok",
     "items_fetched": 20,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 669
+    "duration_ms": 727
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4314",
     "source_name": "Wiser-gourmetyan.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 710
+    "duration_ms": 854
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4315",
     "source_name": "Wiser-ja20121111.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 715
+    "duration_ms": 722
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4316",
     "source_name": "Wiser-blog.pinkoi.com/hk",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2543
+    "duration_ms": 2490
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4317",
     "source_name": "Wiser-www.stoneip.info",
     "status": "http_403",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "HTTP 403",
-    "duration_ms": 518
+    "duration_ms": 546
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4318",
     "source_name": "Wiser-aandmdiary.com",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3512
+    "duration_ms": 2864
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4319",
     "source_name": "Wiser-huileehui.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 364
+    "duration_ms": 289
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4320",
     "source_name": "Wiser-bonniechu.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 418
+    "duration_ms": 315
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4321",
     "source_name": "Wiser-katerinalin.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 474
+    "duration_ms": 466
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4322",
     "source_name": "Wiser-june-leung.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 527
+    "duration_ms": 419
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4323",
     "source_name": "Wiser-yuking1314.blogspot.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 633
+    "duration_ms": 446
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4324",
     "source_name": "Wiser-oceanictime.blogspot.tw",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 599
+    "duration_ms": 458
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4325",
     "source_name": "Wiser-lifemag.cyberctm.com/zh_TW/",
     "status": "ok",
     "items_fetched": 1207,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3963
+    "duration_ms": 3806
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4326",
     "source_name": "Wiser-blog.netlab.360.com",
     "status": "ok",
     "items_fetched": 15,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 4399
+    "duration_ms": 3508
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4327",
     "source_name": "Wiser-swothouse.com",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://swothouse.com/rss.xml failed, reason: socket hang up",
-    "duration_ms": 1382
+    "duration_ms": 1386
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4328",
     "source_name": "Wiser-xjjbbs.com",
     "status": "ok",
     "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 1729
+    "duration_ms": 1401
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4329",
     "source_name": "Wiser-chengshiluntan.com",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://chengshiluntan.com/rss.xml failed, reason: socket hang up",
-    "duration_ms": 1626
+    "duration_ms": 1803
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4330",
     "source_name": "Wiser-wjnin.cn/forum.php",
     "status": "error",
     "items_fetched": 0,
     "items_matched": 0,
     "error": "request to https://wjnin.cn/rss.xml failed, reason: socket hang up",
-    "duration_ms": 2266
+    "duration_ms": 1700
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4331",
     "source_name": "Wiser-feng.com",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 7404
+    "duration_ms": 5111
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4332",
     "source_name": "WG-Recruit.com.hk",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2431
+    "duration_ms": 2012
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4333",
     "source_name": "WG-prc-magazine.com",
     "status": "ok",
     "items_fetched": 6,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2266
+    "duration_ms": 1752
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4334",
     "source_name": "WG-fortuneinsight.com",
     "status": "ok",
-    "items_fetched": 43,
+    "items_fetched": 39,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 2270
+    "duration_ms": 1797
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4335",
     "source_name": "WG-review33.com",
     "status": "ok",
-    "items_fetched": 58,
-    "items_matched": 3,
+    "items_fetched": 100,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 2277
+    "duration_ms": 1930
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4336",
     "source_name": "WG-hkgpao.com",
     "status": "ok",
-    "items_fetched": 65,
+    "items_fetched": 70,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 2326
+    "duration_ms": 1817
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4337",
     "source_name": "WG-LiteNews.HK",
     "status": "ok",
-    "items_fetched": 80,
-    "items_matched": 2,
+    "items_fetched": 100,
+    "items_matched": 4,
     "error": null,
-    "duration_ms": 2263
+    "duration_ms": 1908
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4338",
     "source_name": "WG-speakout.hk",
     "status": "ok",
-    "items_fetched": 64,
-    "items_matched": 3,
+    "items_fetched": 100,
+    "items_matched": 1,
     "error": null,
-    "duration_ms": 299
+    "duration_ms": 510
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4339",
     "source_name": "WG-jobmarket.com.hk",
     "status": "ok",
-    "items_fetched": 46,
+    "items_fetched": 58,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 430
+    "duration_ms": 357
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4340",
     "source_name": "WG-hongkongdisneyland.com",
     "status": "ok",
-    "items_fetched": 31,
+    "items_fetched": 38,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 310
+    "duration_ms": 350
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4341",
     "source_name": "WG-Plem.com",
     "status": "ok",
     "items_fetched": 8,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 341
+    "duration_ms": 342
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4342",
     "source_name": "WG-weshare.hk",
     "status": "ok",
     "items_fetched": 2,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 315
+    "duration_ms": 326
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4343",
     "source_name": "WG-ezone.hk",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 16,
+    "items_matched": 27,
     "error": null,
-    "duration_ms": 432
+    "duration_ms": 481
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4344",
     "source_name": "WG-Elle.com.hk",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 418
+    "duration_ms": 499
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4345",
     "source_name": "WG-MRRM.com.hk",
     "status": "ok",
-    "items_fetched": 20,
+    "items_fetched": 18,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 307
+    "duration_ms": 325
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4346",
     "source_name": "WG-topbeautyhk.com",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 412
+    "duration_ms": 397
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4347",
     "source_name": "WG-chronomen.com",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 258
+    "duration_ms": 329
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4348",
     "source_name": "WG-cmport.com.hk",
     "status": "ok",
-    "items_fetched": 15,
+    "items_fetched": 14,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 323
+    "duration_ms": 339
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4349",
     "source_name": "WG-ird.gov.hk/eng/welcome.htm",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 443
+    "duration_ms": 466
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4350",
     "source_name": "WG-investhk.gov.hk/zh-hk/inde",
     "status": "ok",
-    "items_fetched": 54,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 386
+    "duration_ms": 480
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4351",
     "source_name": "WG-fstb.gov.hk/tc/",
     "status": "ok",
-    "items_fetched": 60,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 382
+    "duration_ms": 490
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4352",
     "source_name": "WG-td.gov.hk/en/home/index.ht",
     "status": "ok",
-    "items_fetched": 42,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 355
+    "duration_ms": 469
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4353",
     "source_name": "WG-cedb.gov.hk/about/index.ht",
     "status": "ok",
-    "items_fetched": 45,
+    "items_fetched": 44,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 416
+    "duration_ms": 317
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4354",
     "source_name": "WG-housingauthority.gov.hk/tc",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 8,
     "error": null,
-    "duration_ms": 519
+    "duration_ms": 505
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4355",
     "source_name": "WG-rvd.gov.hk/en/index.html",
     "status": "ok",
-    "items_fetched": 38,
+    "items_fetched": 56,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 355
+    "duration_ms": 400
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4356",
     "source_name": "WG-landreg.gov.hk/en/home/ind",
     "status": "ok",
-    "items_fetched": 54,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 330
+    "duration_ms": 481
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4357",
     "source_name": "WG-pland.gov.hk/pland_en/inde",
     "status": "ok",
     "items_fetched": 13,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 292
+    "duration_ms": 261
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4358",
     "source_name": "WG-News.gov.hk",
     "status": "ok",
-    "items_fetched": 55,
-    "items_matched": 0,
+    "items_fetched": 100,
+    "items_matched": 3,
     "error": null,
-    "duration_ms": 244
+    "duration_ms": 405
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4359",
     "source_name": "WG-icac.org.hk/tc/home/index.",
     "status": "ok",
-    "items_fetched": 61,
-    "items_matched": 3,
+    "items_fetched": 100,
+    "items_matched": 5,
     "error": null,
-    "duration_ms": 336
+    "duration_ms": 529
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4360",
     "source_name": "WG-ipd.gov.hk/chi/home.htm",
     "status": "ok",
-    "items_fetched": 48,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 352
+    "duration_ms": 461
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4361",
     "source_name": "WG-dh.gov.hk/eindex.html",
     "status": "ok",
     "items_fetched": 15,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 220
+    "duration_ms": 273
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4362",
     "source_name": "WG-doj.gov.hk",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 392
+    "duration_ms": 435
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4363",
     "source_name": "WG-hongkongpost.hk/chi/index.",
     "status": "ok",
-    "items_fetched": 57,
+    "items_fetched": 56,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 403
+    "duration_ms": 333
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4364",
     "source_name": "WG-csd.gov.hk/english/home/ho",
     "status": "ok",
     "items_fetched": 10,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 300
+    "duration_ms": 335
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4365",
     "source_name": "WG-Youth.gov.hk",
     "status": "ok",
     "items_fetched": 15,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 301
+    "duration_ms": 294
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4366",
     "source_name": "WG-reo.gov.hk/ch/about/ceo_ms",
     "status": "ok",
-    "items_fetched": 34,
+    "items_fetched": 31,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 349
+    "duration_ms": 342
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4367",
     "source_name": "WG-sb.gov.hk/eng/about/welcom",
     "status": "ok",
     "items_fetched": 21,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 295
+    "duration_ms": 276
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4368",
     "source_name": "WG-admwing.gov.hk/chi/home/ho",
     "status": "ok",
     "items_fetched": 35,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 332
+    "duration_ms": 276
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4369",
     "source_name": "WG-wwf.org.hk/en/",
     "status": "ok",
-    "items_fetched": 49,
+    "items_fetched": 50,
     "items_matched": 0,
     "error": null,
     "duration_ms": 352
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4370",
     "source_name": "WG-hkbcf.org/index.php?lang=c",
     "status": "ok",
-    "items_fetched": 51,
+    "items_fetched": 75,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 321
+    "duration_ms": 354
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4371",
     "source_name": "WG-unicef.org.hk/en",
     "status": "ok",
     "items_fetched": 37,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 325
+    "duration_ms": 386
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4372",
     "source_name": "WG-salvationarmy.org.hk/hk",
     "status": "ok",
-    "items_fetched": 53,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 347
+    "duration_ms": 398
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4373",
     "source_name": "WG-oxfam.org.hk/tc/default.as",
-    "status": "ok",
-    "items_fetched": 49,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 337
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4374",
-    "source_name": "WG-silentmajority.hk",
-    "status": "ok",
-    "items_fetched": 36,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 292
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4375",
-    "source_name": "WG-28car.com",
-    "status": "ok",
-    "items_fetched": 27,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 309
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4376",
-    "source_name": "WG-DCFever.com",
-    "status": "ok",
-    "items_fetched": 56,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 260
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4377",
-    "source_name": "WG-MeetHK.com",
-    "status": "ok",
-    "items_fetched": 32,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 231
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4378",
-    "source_name": "WG-csopasset.com/tc/home",
-    "status": "ok",
-    "items_fetched": 36,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 319
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4379",
-    "source_name": "WG-wuchatprop.com.hk",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 26,
-    "error": null,
-    "duration_ms": 450
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4380",
-    "source_name": "WG-edr.hk",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 385
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4381",
-    "source_name": "WG-pm-news.hk",
-    "status": "ok",
-    "items_fetched": 59,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 297
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4382",
-    "source_name": "WG-hkcitizenmedia.com",
-    "status": "ok",
-    "items_fetched": 6,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 324
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4383",
-    "source_name": "WG-homemory.hk",
-    "status": "ok",
-    "items_fetched": 73,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 363
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4384",
-    "source_name": "WG-art-mate.net",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
@@ -3370,969 +3260,869 @@
     "duration_ms": 459
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4374",
+    "source_name": "WG-silentmajority.hk",
+    "status": "ok",
+    "items_fetched": 33,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 304
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4375",
+    "source_name": "WG-28car.com",
+    "status": "ok",
+    "items_fetched": 86,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 399
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4376",
+    "source_name": "WG-DCFever.com",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 469
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4377",
+    "source_name": "WG-MeetHK.com",
+    "status": "ok",
+    "items_fetched": 33,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 333
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4378",
+    "source_name": "WG-csopasset.com/tc/home",
+    "status": "ok",
+    "items_fetched": 36,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 297
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4379",
+    "source_name": "WG-wuchatprop.com.hk",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 28,
+    "error": null,
+    "duration_ms": 483
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4380",
+    "source_name": "WG-edr.hk",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 393
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4381",
+    "source_name": "WG-pm-news.hk",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 435
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4382",
+    "source_name": "WG-hkcitizenmedia.com",
+    "status": "ok",
+    "items_fetched": 6,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 301
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4383",
+    "source_name": "WG-homemory.hk",
+    "status": "ok",
+    "items_fetched": 73,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 374
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4384",
+    "source_name": "WG-art-mate.net",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 493
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4385",
     "source_name": "WG-jewellerynet.com/sc/home",
     "status": "ok",
     "items_fetched": 6,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 323
+    "duration_ms": 344
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4386",
     "source_name": "WG-hk.investing.com",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 6,
+    "items_matched": 8,
     "error": null,
-    "duration_ms": 417
+    "duration_ms": 453
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4387",
     "source_name": "WG-luabobo.com",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 286
+    "duration_ms": 261
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4388",
     "source_name": "WG-hktop100rc.org/zh-cn",
     "status": "ok",
-    "items_fetched": 61,
+    "items_fetched": 64,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 325
+    "duration_ms": 351
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4389",
     "source_name": "WG-syfe.com/hk/magazine/zh-ha",
     "status": "ok",
-    "items_fetched": 59,
-    "items_matched": 9,
+    "items_fetched": 100,
+    "items_matched": 12,
     "error": null,
-    "duration_ms": 369
+    "duration_ms": 500
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4390",
     "source_name": "WG-tastymoney.hk",
     "status": "ok",
-    "items_fetched": 39,
+    "items_fetched": 37,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 348
+    "duration_ms": 307
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4391",
     "source_name": "WG-hkmc.com.hk/eng",
     "status": "ok",
-    "items_fetched": 60,
-    "items_matched": 27,
+    "items_fetched": 100,
+    "items_matched": 37,
     "error": null,
-    "duration_ms": 332
+    "duration_ms": 373
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4392",
     "source_name": "WG-hkira.com/en/global/index.",
     "status": "ok",
     "items_fetched": 8,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 288
+    "duration_ms": 312
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4393",
     "source_name": "WG-stockfisher.com.hk/news",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 28,
     "error": null,
-    "duration_ms": 371
+    "duration_ms": 443
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4394",
     "source_name": "WG-zombit.info",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 380
+    "duration_ms": 375
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4395",
     "source_name": "WG-dbpower.com.hk/en",
     "status": "ok",
     "items_fetched": 31,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 357
+    "duration_ms": 377
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4396",
     "source_name": "WG-quanzheng.com.hk",
     "status": "ok",
     "items_fetched": 17,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 272
+    "duration_ms": 306
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4397",
     "source_name": "WG-88iv.com/en/new.html",
     "status": "ok",
     "items_fetched": 7,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 283
+    "duration_ms": 281
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4398",
     "source_name": "WG-01icon.hk",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 214
+    "duration_ms": 209
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4399",
     "source_name": "WG-gumhk.com/en-HK",
     "status": "ok",
-    "items_fetched": 29,
+    "items_fetched": 28,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 307
+    "duration_ms": 351
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4400",
     "source_name": "WG-finance730.com.hk",
     "status": "ok",
-    "items_fetched": 78,
-    "items_matched": 14,
+    "items_fetched": 100,
+    "items_matched": 15,
     "error": null,
-    "duration_ms": 304
+    "duration_ms": 456
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4401",
     "source_name": "WG-hkwisdom.net",
     "status": "ok",
-    "items_fetched": 75,
+    "items_fetched": 71,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 368
+    "duration_ms": 382
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4402",
     "source_name": "WG-hkadc.org.hk/tc",
     "status": "ok",
     "items_fetched": 44,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 295
+    "duration_ms": 326
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4403",
     "source_name": "WG-artomity.art",
     "status": "ok",
     "items_fetched": 7,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 429
+    "duration_ms": 298
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4404",
     "source_name": "WG-theculturist.hk",
     "status": "ok",
-    "items_fetched": 98,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 323
+    "duration_ms": 367
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4405",
     "source_name": "WG-oocl.com/eng/Pages/default",
     "status": "ok",
     "items_fetched": 24,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 303
+    "duration_ms": 331
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4406",
     "source_name": "WG-flamingwheels.online/index",
     "status": "ok",
-    "items_fetched": 83,
-    "items_matched": 3,
+    "items_fetched": 100,
+    "items_matched": 6,
     "error": null,
-    "duration_ms": 262
+    "duration_ms": 426
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4407",
     "source_name": "WG-bbd.com.hk",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 360
+    "duration_ms": 438
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4408",
     "source_name": "WG-sgs.com/zh-hk",
     "status": "ok",
     "items_fetched": 25,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 308
+    "duration_ms": 380
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4409",
     "source_name": "WG-research.hktdc.com/en",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 2,
     "error": null,
-    "duration_ms": 382
+    "duration_ms": 383
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4410",
     "source_name": "WG-smartcity.org.hk/index.php",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 291
+    "duration_ms": 293
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4411",
     "source_name": "WG-businessfocus.io",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 18,
     "error": null,
-    "duration_ms": 510
+    "duration_ms": 554
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4412",
     "source_name": "WG-bd.gov.hk/chineseT/index.h",
     "status": "ok",
-    "items_fetched": 35,
+    "items_fetched": 36,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 332
+    "duration_ms": 353
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4413",
     "source_name": "WG-gba.cic.hk/en-hk/newslette",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 159
+    "duration_ms": 183
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4414",
     "source_name": "WG-thehksa.com",
     "status": "ok",
     "items_fetched": 2,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 319
+    "duration_ms": 290
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4415",
     "source_name": "WG-hkis.org.hk/en/index.html",
     "status": "ok",
-    "items_fetched": 54,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 328
+    "duration_ms": 473
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4416",
     "source_name": "WG-yaulee.com",
     "status": "ok",
     "items_fetched": 11,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 324
+    "duration_ms": 289
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4417",
     "source_name": "WG-bastillepost.com/global",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 3,
+    "items_matched": 4,
     "error": null,
-    "duration_ms": 365
+    "duration_ms": 507
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4418",
     "source_name": "WG-mytvsuper.com/tc/scoopplus",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 18,
+    "items_matched": 21,
     "error": null,
-    "duration_ms": 468
+    "duration_ms": 456
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4419",
     "source_name": "WG-tkww.hk",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 8,
+    "items_matched": 7,
     "error": null,
-    "duration_ms": 327
+    "duration_ms": 468
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4420",
     "source_name": "WG-eventbrite.hk",
     "status": "ok",
-    "items_fetched": 16,
+    "items_fetched": 15,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 334
+    "duration_ms": 336
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4421",
     "source_name": "WG-eczone.com.hk",
     "status": "ok",
-    "items_fetched": 50,
+    "items_fetched": 52,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 485
+    "duration_ms": 323
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4422",
     "source_name": "WG-harbourcity.com.hk/en",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 471
+    "duration_ms": 548
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4423",
     "source_name": "WG-breezy.today/hk",
+    "status": "ok",
+    "items_fetched": 66,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 327
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4424",
+    "source_name": "WG-guandian.hk",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 3,
+    "error": null,
+    "duration_ms": 392
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "w4425",
+    "source_name": "WG-lad.gov.hk/chi/home/home.h",
     "status": "ok",
     "items_fetched": 59,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 362
+    "duration_ms": 335
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4424",
-    "source_name": "WG-guandian.hk",
-    "status": "ok",
-    "items_fetched": 60,
-    "items_matched": 1,
-    "error": null,
-    "duration_ms": 256
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "w4425",
-    "source_name": "WG-lad.gov.hk/chi/home/home.h",
-    "status": "ok",
-    "items_fetched": 58,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 384
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4426",
     "source_name": "WG-cdeto.gov.hk/tc/home/index",
     "status": "ok",
     "items_fetched": 17,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 296
+    "duration_ms": 288
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4427",
     "source_name": "WG-cstb.gov.hk/tc",
     "status": "ok",
-    "items_fetched": 51,
+    "items_fetched": 77,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 327
+    "duration_ms": 347
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4428",
     "source_name": "WG-digitalpolicy.gov.hk/tc",
     "status": "ok",
-    "items_fetched": 58,
+    "items_fetched": 64,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 332
+    "duration_ms": 336
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4429",
     "source_name": "WG-elderlycommission.gov.hk/t",
     "status": "ok",
     "items_fetched": 4,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 340
+    "duration_ms": 308
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4430",
     "source_name": "WG-erb.org/tc/home",
     "status": "ok",
-    "items_fetched": 57,
+    "items_fetched": 84,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 328
+    "duration_ms": 419
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4431",
     "source_name": "WG-gdeto.gov.hk/tc",
     "status": "ok",
     "items_fetched": 28,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 248
+    "duration_ms": 326
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4432",
     "source_name": "WG-hkcitycreation.com",
     "status": "ok",
     "items_fetched": 5,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 292
+    "duration_ms": 291
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4433",
     "source_name": "WG-jsscs.gov.hk/ch/home",
     "status": "ok",
     "items_fetched": 34,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 297
+    "duration_ms": 305
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4434",
     "source_name": "WG-livesmarthk.com",
     "status": "ok",
     "items_fetched": 2,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 252
+    "duration_ms": 286
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4435",
     "source_name": "WG-meeeep.com/index.asp",
     "status": "ok",
     "items_fetched": 7,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 289
+    "duration_ms": 315
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4436",
     "source_name": "WG-sheto.gov.hk/tc/home/index",
     "status": "ok",
     "items_fetched": 26,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 279
+    "duration_ms": 337
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4437",
     "source_name": "WG-thevoicehk.com",
     "status": "ok",
     "items_fetched": 25,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 301
+    "duration_ms": 322
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4438",
     "source_name": "WG-tpb.gov.hk/tc/index.html",
     "status": "ok",
-    "items_fetched": 94,
+    "items_fetched": 95,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 404
+    "duration_ms": 488
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4439",
     "source_name": "WG-westk.hk/tc/home",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 467
+    "duration_ms": 449
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4440",
     "source_name": "WG-wheto.gov.hk/tc",
     "status": "ok",
-    "items_fetched": 55,
+    "items_fetched": 98,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 356
+    "duration_ms": 383
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4441",
     "source_name": "WG-headline4hk.com",
     "status": "ok",
-    "items_fetched": 58,
+    "items_fetched": 48,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 320
+    "duration_ms": 355
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4442",
     "source_name": "WG-alibabacloud.com/en?_p_lc=",
     "status": "ok",
-    "items_fetched": 58,
+    "items_fetched": 91,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 360
+    "duration_ms": 419
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4443",
     "source_name": "WG-mpgba.com",
     "status": "ok",
-    "items_fetched": 55,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 322
+    "duration_ms": 505
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4444",
     "source_name": "WG-thekwun.com",
     "status": "ok",
     "items_fetched": 26,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 314
+    "duration_ms": 297
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4445",
     "source_name": "WG-parkbin.hk",
     "status": "ok",
-    "items_fetched": 45,
+    "items_fetched": 47,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 325
+    "duration_ms": 357
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4446",
     "source_name": "WG-kongsolo.com",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 498
+    "duration_ms": 494
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4447",
     "source_name": "WG-upbeatmediahk.com",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 2,
+    "items_matched": 0,
     "error": null,
-    "duration_ms": 435
+    "duration_ms": 455
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "w4448",
     "source_name": "WG-academy.isf.edu.hk",
     "status": "ok",
     "items_fetched": 12,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 309
+    "duration_ms": 379
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "nr4449",
     "source_name": "GN-ipcf.org.tw/Alian963 原住民族廣",
     "status": "ok",
-    "items_fetched": 12,
+    "items_fetched": 62,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 233
+    "duration_ms": 341
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "nr4450",
     "source_name": "GN-ikh.tw/0972 高培德｜採訪作品集·高雄",
     "status": "ok",
-    "items_fetched": 79,
+    "items_fetched": 100,
     "items_matched": 2,
     "error": null,
-    "duration_ms": 421
+    "duration_ms": 565
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "nr4451",
     "source_name": "GN-popa.hk/co POPA Channel",
     "status": "ok",
     "items_fetched": 5,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 281
+    "duration_ms": 304
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "nr4452",
     "source_name": "GN-hkirc.hk/zh 香港互聯網交易管理有限公司",
     "status": "ok",
-    "items_fetched": 47,
+    "items_fetched": 50,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 297
+    "duration_ms": 341
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "nr4453",
     "source_name": "GN-hkstp.org/hk 香港科技園公司",
     "status": "ok",
-    "items_fetched": 58,
+    "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 336
+    "duration_ms": 394
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "nr4454",
     "source_name": "GN-eac.hk/c 遺產管理委員會",
     "status": "ok",
     "items_fetched": 43,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 352
+    "duration_ms": 312
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_9c5b8a",
     "source_name": "目标媒体-香港經濟日報",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 25,
+    "items_matched": 29,
     "error": null,
-    "duration_ms": 378
+    "duration_ms": 444
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_b455bb",
     "source_name": "目标媒体-信報",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 3,
+    "items_matched": 4,
     "error": null,
-    "duration_ms": 383
+    "duration_ms": 548
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_e607af",
     "source_name": "目标媒体-U Lifestyle",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 1,
+    "items_matched": 3,
     "error": null,
-    "duration_ms": 368
+    "duration_ms": 467
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_e1cf4f",
     "source_name": "目标媒体-明報",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 14,
+    "items_matched": 15,
     "error": null,
-    "duration_ms": 426
+    "duration_ms": 466
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_53410b",
     "source_name": "目标媒体-星島",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 3,
+    "items_matched": 4,
     "error": null,
-    "duration_ms": 513
+    "duration_ms": 493
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_2b6383",
     "source_name": "目标媒体-港生活",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 239
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_02d592",
-    "source_name": "目标媒体-eZone",
-    "status": "ok",
-    "items_fetched": 70,
-    "items_matched": 44,
-    "error": null,
-    "duration_ms": 327
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_59825f",
-    "source_name": "目标媒体-香港01",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 6,
-    "error": null,
-    "duration_ms": 407
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_84ce15",
-    "source_name": "目标媒体-匯港通訊",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 199
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_30b30b",
-    "source_name": "目标媒体-搜狐新聞",
-    "status": "ok",
-    "items_fetched": 43,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 340
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_dce7a8",
-    "source_name": "目标媒体-經濟通",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 11,
-    "error": null,
-    "duration_ms": 370
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_754f98",
-    "source_name": "目标媒体-東網",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 19,
-    "error": null,
-    "duration_ms": 333
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_958b2d",
-    "source_name": "目标媒体-文匯報",
-    "status": "ok",
-    "items_fetched": 73,
-    "items_matched": 26,
-    "error": null,
-    "duration_ms": 263
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_6eca4c",
-    "source_name": "目标媒体-新浪財經",
-    "status": "ok",
-    "items_fetched": 6,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 325
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_ea3ad2",
-    "source_name": "目标媒体-新假期",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 168
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_323417",
-    "source_name": "目标媒体-香港商報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 193
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_5bbf78",
-    "source_name": "目标媒体-The Standard",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 207
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_a9ec81",
-    "source_name": "目标媒体-澳門日報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 227
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_70977f",
-    "source_name": "目标媒体-am730網",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 2,
-    "error": null,
-    "duration_ms": 385
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_56a9fa",
-    "source_name": "目标媒体-大公報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 436
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_57ad8c",
-    "source_name": "目标媒体-讀特新聞",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 146
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_05bec0",
-    "source_name": "目标媒体-證券日報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 173
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_9a4c10",
-    "source_name": "目标媒体-中財網",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 199
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_ddbff1",
-    "source_name": "目标媒体-華富財經",
-    "status": "ok",
-    "items_fetched": 60,
-    "items_matched": 11,
-    "error": null,
-    "duration_ms": 227
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_25ea46",
-    "source_name": "目标媒体-南方Plus App",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 177
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_c64af0",
-    "source_name": "目标媒体-市民日報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 262
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_cbe956",
-    "source_name": "目标媒体-今日頭條",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
@@ -4340,109 +4130,149 @@
     "duration_ms": 215
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_c94704",
-    "source_name": "目标媒体-同花順財經",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_02d592",
+    "source_name": "目标媒体-eZone",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 35,
+    "error": null,
+    "duration_ms": 484
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_59825f",
+    "source_name": "目标媒体-香港01",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 6,
+    "error": null,
+    "duration_ms": 572
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_84ce15",
+    "source_name": "目标媒体-匯港通訊",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 280
+    "duration_ms": 214
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_832fee",
-    "source_name": "目标媒体-金融界",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_30b30b",
+    "source_name": "目标媒体-搜狐新聞",
+    "status": "ok",
+    "items_fetched": 42,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 305
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_dce7a8",
+    "source_name": "目标媒体-經濟通",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 24,
+    "error": null,
+    "duration_ms": 469
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_754f98",
+    "source_name": "目标媒体-東網",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 17,
+    "error": null,
+    "duration_ms": 451
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_958b2d",
+    "source_name": "目标媒体-文匯報",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 41,
+    "error": null,
+    "duration_ms": 422
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_6eca4c",
+    "source_name": "目标媒体-新浪財經",
+    "status": "ok",
+    "items_fetched": 7,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 273
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_ea3ad2",
+    "source_name": "目标媒体-新假期",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 209
+    "duration_ms": 200
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_13a9aa",
-    "source_name": "目标媒体-智通財經",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_323417",
+    "source_name": "目标媒体-香港商報",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 197
+    "duration_ms": 187
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_76b736",
-    "source_name": "目标媒体-證券之星",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_5bbf78",
+    "source_name": "目标媒体-The Standard",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 214
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_a9ec81",
+    "source_name": "目标媒体-澳門日報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 185
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_70977f",
+    "source_name": "目标媒体-am730網",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 2,
+    "error": null,
+    "duration_ms": 435
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_56a9fa",
+    "source_name": "目标媒体-大公報",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 308
+    "duration_ms": 240
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_ab2376",
-    "source_name": "目标媒体-格隆匯",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 203
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_5e7c33",
-    "source_name": "目标媒体-南方日報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 164
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_c3cd15",
-    "source_name": "目标媒体-東方日報",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 29,
-    "error": null,
-    "duration_ms": 373
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_8d2ca9",
-    "source_name": "目标媒体-久期財經",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 180
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_7865d5",
-    "source_name": "目标媒体-大河財立方",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 173
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_138eab",
-    "source_name": "目标媒体-南方財經網",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 220
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_68cbdd",
-    "source_name": "目标媒体-中國網",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_57ad8c",
+    "source_name": "目标媒体-讀特新聞",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
@@ -4450,79 +4280,9 @@
     "duration_ms": 186
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_ab4b57",
-    "source_name": "目标媒体-雅虎(香港)",
-    "status": "ok",
-    "items_fetched": 41,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 299
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_df4885",
-    "source_name": "目标媒体-深圳特區報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 196
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_d079e2",
-    "source_name": "目标媒体-成報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 219
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_061fe6",
-    "source_name": "目标媒体-上海證券報",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 204
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_adcaaf",
-    "source_name": "目标媒体-東方財經雜誌",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 156
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_172193",
-    "source_name": "目标媒体-實況網",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 179
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_e2bb5f",
-    "source_name": "目标媒体-新財網",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 189
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_869c1c",
-    "source_name": "目标媒体-21世紀經濟報道",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_05bec0",
+    "source_name": "目标媒体-證券日報",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
@@ -4530,69 +4290,9 @@
     "duration_ms": 209
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_4fb41a",
-    "source_name": "目标媒体-紅商網",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 165
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_c1e720",
-    "source_name": "目标媒体-大智慧資訊",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 222
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_c48ff8",
-    "source_name": "目标媒体-新城廣播有限公司",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 169
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_4572aa",
-    "source_name": "目标媒体-美通社",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 168
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_310f0e",
-    "source_name": "目标媒体-阿思達克財經網",
-    "status": "ok",
-    "items_fetched": 100,
-    "items_matched": 17,
-    "error": null,
-    "duration_ms": 439
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_3f0c5f",
-    "source_name": "目标媒体-橙新聞",
-    "status": "ok",
-    "items_fetched": 0,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 166
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_0bee4f",
-    "source_name": "目标媒体-南方都市報",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_9a4c10",
+    "source_name": "目标媒体-中財網",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
@@ -4600,79 +4300,259 @@
     "duration_ms": 172
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_11acc3",
-    "source_name": "目标媒体-廣州日報新花城",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_ddbff1",
+    "source_name": "目标媒体-華富財經",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 15,
+    "error": null,
+    "duration_ms": 461
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_25ea46",
+    "source_name": "目标媒体-南方Plus App",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 179
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_c64af0",
+    "source_name": "目标媒体-市民日報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 205
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_cbe956",
+    "source_name": "目标媒体-今日頭條",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 211
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_c94704",
+    "source_name": "目标媒体-同花順財經",
+    "status": "ok",
+    "items_fetched": 7,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 317
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_832fee",
+    "source_name": "目标媒体-金融界",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 237
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_13a9aa",
+    "source_name": "目标媒体-智通財經",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 182
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_76b736",
+    "source_name": "目标媒体-證券之星",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 270
+    "duration_ms": 252
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_60d2f4",
-    "source_name": "目标媒体-百度APP",
-    "status": "ok",
-    "items_fetched": 12,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 275
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_a3daa0",
-    "source_name": "目标媒体-快資訊",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_ab2376",
+    "source_name": "目标媒体-格隆匯",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 203
+    "duration_ms": 221
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_a35637",
-    "source_name": "目标媒体-智富雜誌(電子版)",
-    "status": "ok",
-    "items_fetched": 5,
-    "items_matched": 0,
-    "error": null,
-    "duration_ms": 387
-  },
-  {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_bd033d",
-    "source_name": "目标媒体-濠江日報",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_5e7c33",
+    "source_name": "目标媒体-南方日報",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 227
+    "duration_ms": 235
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_1a4563",
-    "source_name": "目标媒体-微信公眾號 | JRRS",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_c3cd15",
+    "source_name": "目标媒体-東方日報",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 24,
+    "error": null,
+    "duration_ms": 418
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_8d2ca9",
+    "source_name": "目标媒体-久期財經",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 213
+    "duration_ms": 201
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_eaeedd",
-    "source_name": "目标媒体-經濟一週",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_7865d5",
+    "source_name": "目标媒体-大河財立方",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 248
+    "duration_ms": 217
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
-    "source_id": "tmedia_a07e83",
-    "source_name": "目标媒体-ZAKER新闻",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_138eab",
+    "source_name": "目标媒体-南方財經網",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 186
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_68cbdd",
+    "source_name": "目标媒体-中國網",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 187
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_ab4b57",
+    "source_name": "目标媒体-雅虎(香港)",
+    "status": "ok",
+    "items_fetched": 55,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 401
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_df4885",
+    "source_name": "目标媒体-深圳特區報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 167
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_d079e2",
+    "source_name": "目标媒体-成報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 195
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_061fe6",
+    "source_name": "目标媒体-上海證券報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 182
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_adcaaf",
+    "source_name": "目标媒体-東方財經雜誌",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 176
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_172193",
+    "source_name": "目标媒体-實況網",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 255
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_e2bb5f",
+    "source_name": "目标媒体-新財網",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 211
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_869c1c",
+    "source_name": "目标媒体-21世紀經濟報道",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 179
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_4fb41a",
+    "source_name": "目标媒体-紅商網",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 211
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_c1e720",
+    "source_name": "目标媒体-大智慧資訊",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 224
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_c48ff8",
+    "source_name": "目标媒体-新城廣播有限公司",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
@@ -4680,323 +4560,443 @@
     "duration_ms": 181
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_4572aa",
+    "source_name": "目标媒体-美通社",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 219
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_310f0e",
+    "source_name": "目标媒体-阿思達克財經網",
+    "status": "ok",
+    "items_fetched": 100,
+    "items_matched": 12,
+    "error": null,
+    "duration_ms": 455
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_3f0c5f",
+    "source_name": "目标媒体-橙新聞",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 168
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_0bee4f",
+    "source_name": "目标媒体-南方都市報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 197
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_11acc3",
+    "source_name": "目标媒体-廣州日報新花城",
+    "status": "ok",
+    "items_fetched": 1,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 336
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_60d2f4",
+    "source_name": "目标媒体-百度APP",
+    "status": "ok",
+    "items_fetched": 10,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 308
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_a3daa0",
+    "source_name": "目标媒体-快資訊",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 179
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_a35637",
+    "source_name": "目标媒体-智富雜誌(電子版)",
+    "status": "ok",
+    "items_fetched": 4,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 276
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_bd033d",
+    "source_name": "目标媒体-濠江日報",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 224
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_1a4563",
+    "source_name": "目标媒体-微信公眾號 | JRRS",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 256
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_eaeedd",
+    "source_name": "目标媒体-經濟一週",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 219
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
+    "source_id": "tmedia_a07e83",
+    "source_name": "目标媒体-ZAKER新闻",
+    "status": "ok",
+    "items_fetched": 0,
+    "items_matched": 0,
+    "error": null,
+    "duration_ms": 227
+  },
+  {
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_a4d3cb",
     "source_name": "目标媒体-NOW免費即時資訊網站",
     "status": "ok",
-    "items_fetched": 82,
-    "items_matched": 15,
+    "items_fetched": 100,
+    "items_matched": 16,
     "error": null,
-    "duration_ms": 261
+    "duration_ms": 383
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_a51423",
     "source_name": "目标媒体-網易",
     "status": "ok",
     "items_fetched": 18,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 320
+    "duration_ms": 301
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_d7b434",
     "source_name": "目标媒体-港人講地",
     "status": "ok",
-    "items_fetched": 60,
+    "items_fetched": 63,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 338
+    "duration_ms": 339
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_15b7da",
     "source_name": "目标媒体-CT GoodJobs",
     "status": "ok",
-    "items_fetched": 60,
-    "items_matched": 14,
+    "items_fetched": 100,
+    "items_matched": 7,
     "error": null,
-    "duration_ms": 352
+    "duration_ms": 435
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_4a7be5",
     "source_name": "目标媒体-香港金融管理局",
     "status": "ok",
     "items_fetched": 18,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 355
+    "duration_ms": 370
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_812771",
     "source_name": "目标媒体-巴士的報",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 165
+    "duration_ms": 218
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_6dfd5f",
     "source_name": "目标媒体-中國證券報",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 279
+    "duration_ms": 194
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_b6b592",
     "source_name": "目标媒体-10Life",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 189
+    "duration_ms": 202
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_98115a",
     "source_name": "目标媒体-看点时报",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 163
+    "duration_ms": 178
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_fb8faf",
     "source_name": "目标媒体-觀點網",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 255
+    "duration_ms": 296
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "tmedia_3ec579",
     "source_name": "目标媒体-BusinessFocus",
     "status": "ok",
-    "items_fetched": 89,
-    "items_matched": 29,
+    "items_fetched": 100,
+    "items_matched": 38,
     "error": null,
-    "duration_ms": 325
+    "duration_ms": 477
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_5b281f33",
     "source_name": "Wisers外-财联社",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 4,
     "error": null,
-    "duration_ms": 404
+    "duration_ms": 458
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_853b6b45",
     "source_name": "Wisers外-经济观察网",
     "status": "ok",
-    "items_fetched": 5,
+    "items_fetched": 8,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 3037
+    "duration_ms": 1956
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_89269342",
     "source_name": "Wisers外-财新网",
     "status": "ok",
-    "items_fetched": 61,
-    "items_matched": 2,
+    "items_fetched": 100,
+    "items_matched": 1,
     "error": null,
-    "duration_ms": 364
+    "duration_ms": 564
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_1fbce007",
     "source_name": "Wisers外-第一财经",
     "status": "ok",
-    "items_fetched": 55,
-    "items_matched": 2,
+    "items_fetched": 100,
+    "items_matched": 3,
     "error": null,
-    "duration_ms": 309
+    "duration_ms": 470
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_978a9de8",
     "source_name": "Wisers外-东方财富",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 8,
+    "items_matched": 7,
     "error": null,
-    "duration_ms": 367
+    "duration_ms": 534
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_a20d82d8",
     "source_name": "Wisers外-凤凰网财经",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 435
+    "duration_ms": 464
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_472cc0ca",
     "source_name": "Wisers外-腾讯新闻",
     "status": "ok",
-    "items_fetched": 50,
-    "items_matched": 7,
+    "items_fetched": 100,
+    "items_matched": 3,
     "error": null,
-    "duration_ms": 367
+    "duration_ms": 512
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_bf268236",
     "source_name": "Wisers外-上海证券报·中国证券网",
     "status": "ok",
-    "items_fetched": 32,
+    "items_fetched": 38,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 266
+    "duration_ms": 333
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_7b6696aa",
     "source_name": "Wisers外-同花顺财经",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 418
+    "duration_ms": 449
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_c890edc9",
     "source_name": "Wisers外-界面新闻",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 2,
     "error": null,
-    "duration_ms": 422
+    "duration_ms": 457
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_7d602e39",
     "source_name": "Wisers外-每日经济新闻",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 2,
     "error": null,
-    "duration_ms": 473
+    "duration_ms": 533
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_365484ad",
     "source_name": "Wisers外-澎湃新闻",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 377
+    "duration_ms": 440
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_590a3ba5",
     "source_name": "Wisers外-证券时报",
     "status": "ok",
     "items_fetched": 100,
-    "items_matched": 0,
+    "items_matched": 1,
     "error": null,
-    "duration_ms": 299
+    "duration_ms": 398
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_d195f1c3",
     "source_name": "Wisers外-中国经济网",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 322
+    "duration_ms": 561
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_b7b0e0f6",
     "source_name": "Wisers外-新华网",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 353
+    "duration_ms": 421
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_0a243470",
     "source_name": "Wisers外-人民网",
     "status": "ok",
     "items_fetched": 100,
     "items_matched": 1,
     "error": null,
-    "duration_ms": 272
+    "duration_ms": 57
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_8f47ca8d",
     "source_name": "Wisers外-中国新闻网",
     "status": "ok",
     "items_fetched": 30,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 810
+    "duration_ms": 500
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_6508a754",
     "source_name": "Wisers外-澳门日报",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 418
+    "duration_ms": 224
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_d2c35209",
     "source_name": "Wisers外-香港商报",
     "status": "ok",
     "items_fetched": 1,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 521
+    "duration_ms": 336
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_2d1c493a",
     "source_name": "Wisers外-橙新闻",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 422
+    "duration_ms": 223
   },
   {
-    "run_date": "2026-12-04T11:51:34.942Z",
+    "run_date": "2026-12-05T04:57:11.582Z",
     "source_id": "ext_b7880f73",
     "source_name": "Wisers外-点新闻",
     "status": "ok",
     "items_fetched": 0,
     "items_matched": 0,
     "error": null,
-    "duration_ms": 443
+    "duration_ms": 233
   }
 ]
