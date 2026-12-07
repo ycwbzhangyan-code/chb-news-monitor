@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-07T01:59:08.553Z",
+  "run_at": "2026-12-07T04:48:14.015Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "612/710源正常，98源失败，命中2404"
+      "detail": "619/710源正常，91源失败，命中2472"
     },
     {
       "name": "site_crawlers",
@@ -24,7 +24,7 @@
     {
       "name": "hket_search_scan",
       "ok": true,
-      "detail": "新增3条/回填0条"
+      "detail": "新增0条/回填0条"
     },
     {
       "name": "external_media_scan",
@@ -34,5 +34,5 @@
   ],
   "status": "ok_no_hits",
   "failed_steps": [],
-  "note": "今日(12/07)无新增；hket搜索补录12/05-12/06历史3条，另补录etnet 12/04一条"
+  "note": "各采集环节正常完成，今日未发现正文含创兴银行的新闻"
 }

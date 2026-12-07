@@ -1,7 +1,7 @@
 [
   {
     "report_date": "2026-12-07",
-    "generated_at": "2026-12-07T02:09:53.632Z",
+    "generated_at": "2026-12-07T04:54:09.332Z",
     "stats": {
       "total": 0,
       "A": 0,
@@ -17,12 +17,12 @@
     },
     "by_category": {},
     "run_health": {
-      "run_at": "2026-12-07T01:59:08.553Z",
+      "run_at": "2026-12-07T04:48:14.015Z",
       "steps": [
         {
           "name": "rss_fetch",
           "ok": true,
-          "detail": "612/710源正常，98源失败，命中2404"
+          "detail": "619/710源正常，91源失败，命中2472"
         },
         {
           "name": "site_crawlers",
@@ -42,7 +42,7 @@
         {
           "name": "hket_search_scan",
           "ok": true,
-          "detail": "新增3条/回填0条"
+          "detail": "新增0条/回填0条"
         },
         {
           "name": "external_media_scan",
@@ -50,14 +50,14 @@
           "detail": "核验0条/入库0条"
         }
       ],
-      "status": "ok_no_hits",
+      "status": "ok",
       "failed_steps": [],
-      "note": "今日(12/07)无新增；hket搜索补录12/05-12/06历史3条，另补录etnet 12/04一条"
+      "note": ""
     }
   },
   {
     "report_date": "2026-12-06",
-    "generated_at": "2026-12-07T02:11:01.319Z",
+    "generated_at": "2026-12-07T04:54:09.365Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -123,7 +123,7 @@
   },
   {
     "report_date": "2026-12-05",
-    "generated_at": "2026-12-07T02:11:01.298Z",
+    "generated_at": "2026-12-07T04:54:09.389Z",
     "stats": {
       "total": 2,
       "A": 0,
@@ -233,7 +233,7 @@
   },
   {
     "report_date": "2026-12-04",
-    "generated_at": "2026-12-07T02:11:17.041Z",
+    "generated_at": "2026-12-07T04:54:09.413Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -299,7 +299,7 @@
   },
   {
     "report_date": "2026-12-03",
-    "generated_at": "2026-12-07T02:11:01.278Z",
+    "generated_at": "2026-12-07T04:54:09.435Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -456,7 +456,7 @@
   },
   {
     "report_date": "2026-12-02",
-    "generated_at": "2026-12-07T02:11:01.259Z",
+    "generated_at": "2026-12-07T04:54:09.456Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -524,7 +524,7 @@
   },
   {
     "report_date": "2026-12-01",
-    "generated_at": "2026-12-07T02:11:01.239Z",
+    "generated_at": "2026-12-07T04:54:09.475Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -678,7 +678,7 @@
   },
   {
     "report_date": "2026-11-30",
-    "generated_at": "2026-12-07T02:11:01.219Z",
+    "generated_at": "2026-12-07T04:54:09.496Z",
     "stats": {
       "total": 3,
       "A": 0,
