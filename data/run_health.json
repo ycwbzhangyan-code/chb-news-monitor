@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-07T04:48:14.015Z",
+  "run_at": "2026-12-08T08:45:17.487Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "619/710源正常，91源失败，命中2472"
+      "detail": "617/710源正常，93源失败，命中2418"
     },
     {
       "name": "site_crawlers",
@@ -14,7 +14,7 @@
     {
       "name": "body_verification",
       "ok": true,
-      "detail": "入库0条"
+      "detail": "入库1条"
     },
     {
       "name": "broad_scan",
@@ -32,7 +32,7 @@
       "detail": "核验0条/入库0条"
     }
   ],
-  "status": "ok_no_hits",
+  "status": "ok",
   "failed_steps": [],
-  "note": "各采集环节正常完成，今日未发现正文含创兴银行的新闻"
+  "note": "采集正常，今日新增 1 条"
 }
