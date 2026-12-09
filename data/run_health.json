@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-09T02:55:48.937Z",
+  "run_at": "2026-12-09T08:07:15.691Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "657/710源正常，53源失败，命中2544"
+      "detail": "612/710源正常，98源失败，命中2521"
     },
     {
       "name": "site_crawlers",
@@ -14,17 +14,17 @@
     {
       "name": "body_verification",
       "ok": true,
-      "detail": "入库0条"
+      "detail": "入库1条"
     },
     {
       "name": "broad_scan",
       "ok": true,
-      "detail": "新增2条/回填0条"
+      "detail": "新增0条/回填0条"
     },
     {
       "name": "hket_search_scan",
       "ok": true,
-      "detail": "新增3条/回填0条"
+      "detail": "新增0条/回填0条"
     },
     {
       "name": "external_media_scan",
@@ -32,9 +32,7 @@
       "detail": "核验0条/入库0条"
     }
   ],
-  "status": "ok_no_hits",
+  "status": "ok",
   "failed_steps": [],
-  "note": "今日(12/09)无新增；补录12/05、12/07、12/08历史5条（hket 3 + broad_scan 2）",
-  "today_new": 0,
-  "backfilled": 5
+  "note": "采集正常，今日新增 1 条"
 }

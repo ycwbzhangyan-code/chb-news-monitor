@@ -1,28 +1,74 @@
 [
   {
     "report_date": "2026-12-09",
-    "generated_at": "2026-12-09T03:05:40.915Z",
+    "generated_at": "2026-12-09T08:13:14.742Z",
     "stats": {
-      "total": 0,
+      "total": 1,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 1,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 1 条",
     "tiers": {
       "B": [],
-      "C": [],
+      "C": [
+        {
+          "id": 1,
+          "hash": "b77a8c14d47bc872",
+          "title": " 定存攻略｜聯儲局加息在即 美元定期存款大比拼 ",
+          "link": "https://www.stheadline.com/investment/3623151/定存攻略聯儲局加息在即-美元定期存款大比拼",
+          "description": "正文核验：賣美元時的差價，會否大幅蠶食收息回報。 現時多間銀行美元定存都有提供超過4厘息，5間銀行近日加息： 創興銀行雲利率1萬至600萬美元1個月、3個月、6個月及12個月分別加至4.1厘、4.35厘、4.35厘及4.35厘； 匯立銀行3個月及12個月期分別加至4厘及4.3厘； 建行亞洲以1萬至10萬美元以（点名创兴）",
+          "source_id": "x0002",
+          "source_name": "星島頭條·RSS",
+          "source_cat": "hk_print",
+          "lang": "CH",
+          "pub_date": "Wed, 09 Dec 2026 13:54:35 +0800",
+          "fetch_date": "2026-12-09T08:11:31.937Z",
+          "tier": "C",
+          "tier_reason": "正文核验含创兴银行",
+          "status": "active",
+          "ai_researched": 0,
+          "discovery": "body_verified",
+          "body_verified": true,
+          "body_scope": "<article\\b[^>]*>([\\s\\S]*?)<\\/article>",
+          "body_verified_at": "2026-12-09T08:11:31.937Z"
+        }
+      ],
       "X": []
     },
-    "by_category": {},
+    "by_category": {
+      "hk_print": [
+        {
+          "id": 1,
+          "hash": "b77a8c14d47bc872",
+          "title": " 定存攻略｜聯儲局加息在即 美元定期存款大比拼 ",
+          "link": "https://www.stheadline.com/investment/3623151/定存攻略聯儲局加息在即-美元定期存款大比拼",
+          "description": "正文核验：賣美元時的差價，會否大幅蠶食收息回報。 現時多間銀行美元定存都有提供超過4厘息，5間銀行近日加息： 創興銀行雲利率1萬至600萬美元1個月、3個月、6個月及12個月分別加至4.1厘、4.35厘、4.35厘及4.35厘； 匯立銀行3個月及12個月期分別加至4厘及4.3厘； 建行亞洲以1萬至10萬美元以（点名创兴）",
+          "source_id": "x0002",
+          "source_name": "星島頭條·RSS",
+          "source_cat": "hk_print",
+          "lang": "CH",
+          "pub_date": "Wed, 09 Dec 2026 13:54:35 +0800",
+          "fetch_date": "2026-12-09T08:11:31.937Z",
+          "tier": "C",
+          "tier_reason": "正文核验含创兴银行",
+          "status": "active",
+          "ai_researched": 0,
+          "discovery": "body_verified",
+          "body_verified": true,
+          "body_scope": "<article\\b[^>]*>([\\s\\S]*?)<\\/article>",
+          "body_verified_at": "2026-12-09T08:11:31.937Z"
+        }
+      ]
+    },
     "run_health": {
-      "run_at": "2026-12-09T02:55:48.937Z",
+      "run_at": "2026-12-09T08:07:15.691Z",
       "steps": [
         {
           "name": "rss_fetch",
           "ok": true,
-          "detail": "657/710源正常，53源失败，命中2544"
+          "detail": "612/710源正常，98源失败，命中2521"
         },
         {
           "name": "site_crawlers",
@@ -32,17 +78,17 @@
         {
           "name": "body_verification",
           "ok": true,
-          "detail": "入库0条"
+          "detail": "入库1条"
         },
         {
           "name": "broad_scan",
           "ok": true,
-          "detail": "新增2条/回填0条"
+          "detail": "新增0条/回填0条"
         },
         {
           "name": "hket_search_scan",
           "ok": true,
-          "detail": "新增3条/回填0条"
+          "detail": "新增0条/回填0条"
         },
         {
           "name": "external_media_scan",
@@ -50,16 +96,14 @@
           "detail": "核验0条/入库0条"
         }
       ],
-      "status": "ok_no_hits",
+      "status": "ok",
       "failed_steps": [],
-      "note": "今日(12/09)无新增；补录12/05、12/07、12/08历史5条（hket 3 + broad_scan 2）",
-      "today_new": 0,
-      "backfilled": 5
+      "note": "采集正常，今日新增 1 条"
     }
   },
   {
     "report_date": "2026-12-08",
-    "generated_at": "2026-12-09T03:09:51.572Z",
+    "generated_at": "2026-12-09T08:13:14.533Z",
     "stats": {
       "total": 4,
       "A": 0,
@@ -72,7 +116,7 @@
       "B": [],
       "C": [
         {
-          "id": 1,
+          "id": 2,
           "hash": "f052c85bfb9e85c7",
           "title": " 定存攻略｜​港元定期存款大比拼 小額亦高達3.5厘 ",
           "link": "https://www.stheadline.com/investment/3402209/定存攻略港元定期存款大比拼-小額亦高達35厘",
@@ -93,7 +137,7 @@
           "body_verified_at": "2026-12-08T08:49:18.082Z"
         },
         {
-          "id": 2,
+          "id": 3,
           "hash": "a1d923cb6c59fffcb1b63ecebb4f7a22899c4aa8",
           "title": "定存攻略｜6個月加息戰升級　港元美元都有4厘　三銀行3.5厘連環加",
           "link": "https://wealth.hket.com/article/4237385/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -115,7 +159,7 @@
           "created_at": "2026-12-09T03:05:30.235Z"
         },
         {
-          "id": 3,
+          "id": 4,
           "hash": "979fb5f0ac98e982565c2d0a7eb0817f9f604496",
           "title": "【加元定存】加元定存息最高15.8厘 花旗唱反調料加拿大央行明天忍手",
           "link": "https://inews.hket.com/article/4237012/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -137,7 +181,7 @@
           "created_at": "2026-12-09T03:05:30.235Z"
         },
         {
-          "id": 4,
+          "id": 5,
           "hash": "69699a05a52898021439c62d6f1cf10b89f01ba4",
           "title": "【港元定存】港元定存差異化息最多24.5厘  同一銀行相同存期採不同息率",
           "link": "https://inews.hket.com/article/4237567/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -164,7 +208,7 @@
     "by_category": {
       "hk_print": [
         {
-          "id": 1,
+          "id": 2,
           "hash": "f052c85bfb9e85c7",
           "title": " 定存攻略｜​港元定期存款大比拼 小額亦高達3.5厘 ",
           "link": "https://www.stheadline.com/investment/3402209/定存攻略港元定期存款大比拼-小額亦高達35厘",
@@ -187,7 +231,7 @@
       ],
       "hk_business": [
         {
-          "id": 2,
+          "id": 3,
           "hash": "a1d923cb6c59fffcb1b63ecebb4f7a22899c4aa8",
           "title": "定存攻略｜6個月加息戰升級　港元美元都有4厘　三銀行3.5厘連環加",
           "link": "https://wealth.hket.com/article/4237385/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -209,7 +253,7 @@
           "created_at": "2026-12-09T03:05:30.235Z"
         },
         {
-          "id": 3,
+          "id": 4,
           "hash": "979fb5f0ac98e982565c2d0a7eb0817f9f604496",
           "title": "【加元定存】加元定存息最高15.8厘 花旗唱反調料加拿大央行明天忍手",
           "link": "https://inews.hket.com/article/4237012/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -231,7 +275,7 @@
           "created_at": "2026-12-09T03:05:30.235Z"
         },
         {
-          "id": 4,
+          "id": 5,
           "hash": "69699a05a52898021439c62d6f1cf10b89f01ba4",
           "title": "【港元定存】港元定存差異化息最多24.5厘  同一銀行相同存期採不同息率",
           "link": "https://inews.hket.com/article/4237567/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -257,7 +301,7 @@
   },
   {
     "report_date": "2026-12-07",
-    "generated_at": "2026-12-09T03:05:41.034Z",
+    "generated_at": "2026-12-09T08:13:14.567Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -270,7 +314,7 @@
       "B": [],
       "C": [
         {
-          "id": 5,
+          "id": 6,
           "hash": "2e2b6e64dd8c7b05e82a05b860045e442852e7fa",
           "title": "港元定存｜一年期十大高息3.4厘至3.68厘 美國本周勢加息！美元利率4.5厘",
           "link": "https://wealth.hket.com/article/4236713/?mtc=40001&amp;srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -294,7 +338,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 5,
+          "id": 6,
           "hash": "2e2b6e64dd8c7b05e82a05b860045e442852e7fa",
           "title": "港元定存｜一年期十大高息3.4厘至3.68厘 美國本周勢加息！美元利率4.5厘",
           "link": "https://wealth.hket.com/article/4236713/?mtc=40001&amp;srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -317,7 +361,7 @@
   },
   {
     "report_date": "2026-12-06",
-    "generated_at": "2026-12-09T03:05:41.094Z",
+    "generated_at": "2026-12-09T08:13:14.600Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -330,7 +374,7 @@
       "B": [],
       "C": [
         {
-          "id": 6,
+          "id": 7,
           "hash": "c4a65aed80af338178d0d04b8bb9476cc5069699",
           "title": "港元定存｜3個月超低門檻3.4厘　10銀行勁加舊客息　新資金3.68厘",
           "link": "https://wealth.hket.com/article/4235899/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -357,7 +401,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 6,
+          "id": 7,
           "hash": "c4a65aed80af338178d0d04b8bb9476cc5069699",
           "title": "港元定存｜3個月超低門檻3.4厘　10銀行勁加舊客息　新資金3.68厘",
           "link": "https://wealth.hket.com/article/4235899/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -383,7 +427,7 @@
   },
   {
     "report_date": "2026-12-05",
-    "generated_at": "2026-12-09T03:05:41.135Z",
+    "generated_at": "2026-12-09T08:13:14.630Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -396,7 +440,7 @@
       "B": [],
       "C": [
         {
-          "id": 7,
+          "id": 8,
           "hash": "2c9b2b24e16245b2bce4e523a691a84b57536db5",
           "title": "港元定存12月排行榜出爐！長息3.6厘、短息25厘　追蹤本周逾10銀行加息",
           "link": "https://wealth.hket.com/article/4235860/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -418,7 +462,7 @@
           "created_at": "2026-12-07T02:09:41.020Z"
         },
         {
-          "id": 8,
+          "id": 9,
           "hash": "4bf7840a4ee4f88809500c2567441235d4f12dff",
           "title": "【港元定存2026】12月年結搶存戰：1年期定存最高3.68厘 一文看清大小行及數銀最新息率",
           "link": "https://inews.hket.com/article/4235833/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -440,7 +484,7 @@
           "created_at": "2026-12-07T02:09:41.020Z"
         },
         {
-          "id": 9,
+          "id": 10,
           "hash": "dbab01c285cc28d8d653ad082368232e11554f7b",
           "title": "港元定存2026｜12月最新利率比較：1年最高3.68厘、1個月25厘",
           "link": "https://inews.hket.com/article/4235833/?mtc=40001&amp;srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -464,7 +508,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 7,
+          "id": 8,
           "hash": "2c9b2b24e16245b2bce4e523a691a84b57536db5",
           "title": "港元定存12月排行榜出爐！長息3.6厘、短息25厘　追蹤本周逾10銀行加息",
           "link": "https://wealth.hket.com/article/4235860/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -486,7 +530,7 @@
           "created_at": "2026-12-07T02:09:41.020Z"
         },
         {
-          "id": 8,
+          "id": 9,
           "hash": "4bf7840a4ee4f88809500c2567441235d4f12dff",
           "title": "【港元定存2026】12月年結搶存戰：1年期定存最高3.68厘 一文看清大小行及數銀最新息率",
           "link": "https://inews.hket.com/article/4235833/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -508,7 +552,7 @@
           "created_at": "2026-12-07T02:09:41.020Z"
         },
         {
-          "id": 9,
+          "id": 10,
           "hash": "dbab01c285cc28d8d653ad082368232e11554f7b",
           "title": "港元定存2026｜12月最新利率比較：1年最高3.68厘、1個月25厘",
           "link": "https://inews.hket.com/article/4235833/?mtc=40001&amp;srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -531,7 +575,7 @@
   },
   {
     "report_date": "2026-12-04",
-    "generated_at": "2026-12-09T03:05:41.184Z",
+    "generated_at": "2026-12-09T08:13:14.658Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -544,7 +588,7 @@
       "B": [],
       "C": [
         {
-          "id": 10,
+          "id": 11,
           "hash": "aa763cfe35bc1e0e88d94f4da14e99ff324d3032",
           "title": "港元定存大比拼！富邦連環加息12月高達3.65厘，創興全線上調最高3個月3.45厘（有片）",
           "link": "https://www.etnet.com.hk/www/tc/wealth/feature_detail.php?source=news&id=419310&tagid=9823",
@@ -571,7 +615,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 10,
+          "id": 11,
           "hash": "aa763cfe35bc1e0e88d94f4da14e99ff324d3032",
           "title": "港元定存大比拼！富邦連環加息12月高達3.65厘，創興全線上調最高3個月3.45厘（有片）",
           "link": "https://www.etnet.com.hk/www/tc/wealth/feature_detail.php?source=news&id=419310&tagid=9823",
@@ -597,7 +641,7 @@
   },
   {
     "report_date": "2026-12-03",
-    "generated_at": "2026-12-09T03:05:41.227Z",
+    "generated_at": "2026-12-09T08:13:14.685Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -609,7 +653,7 @@
     "tiers": {
       "B": [
         {
-          "id": 13,
+          "id": 14,
           "hash": "f3689c2f8eaf6f326a01e2dbaf72d2676806b15c",
           "title": "創興銀行港元定存最高10厘！2026年12月最新利率",
           "link": "https://wealth.hket.com/article/4228217/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -634,7 +678,7 @@
       ],
       "C": [
         {
-          "id": 11,
+          "id": 12,
           "hash": "2af76870ddfb790be1fbf02361f0d5f64988366d",
           "title": "港元定存新開戶優惠合集　12月最高25厘！一個月速賺千元",
           "link": "https://wealth.hket.com/article/4235067/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -656,7 +700,7 @@
           "created_at": "2026-12-03T07:47:16.959Z"
         },
         {
-          "id": 12,
+          "id": 13,
           "hash": "92d5f78f905f7b9ac630336055379c3cfe502fac",
           "title": "【港元定存】12月港元高息排行榜最激18厘　2027搶存戰提早開打",
           "link": "https://inews.hket.com/article/4235098/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -683,7 +727,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 13,
+          "id": 14,
           "hash": "f3689c2f8eaf6f326a01e2dbaf72d2676806b15c",
           "title": "創興銀行港元定存最高10厘！2026年12月最新利率",
           "link": "https://wealth.hket.com/article/4228217/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -706,7 +750,7 @@
           "created_at": "2026-12-03T07:48:02.536Z"
         },
         {
-          "id": 11,
+          "id": 12,
           "hash": "2af76870ddfb790be1fbf02361f0d5f64988366d",
           "title": "港元定存新開戶優惠合集　12月最高25厘！一個月速賺千元",
           "link": "https://wealth.hket.com/article/4235067/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -728,7 +772,7 @@
           "created_at": "2026-12-03T07:47:16.959Z"
         },
         {
-          "id": 12,
+          "id": 13,
           "hash": "92d5f78f905f7b9ac630336055379c3cfe502fac",
           "title": "【港元定存】12月港元高息排行榜最激18厘　2027搶存戰提早開打",
           "link": "https://inews.hket.com/article/4235098/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -754,7 +798,7 @@
   },
   {
     "report_date": "2026-12-02",
-    "generated_at": "2026-12-09T03:05:41.274Z",
+    "generated_at": "2026-12-09T08:13:14.713Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -767,7 +811,7 @@
       "B": [],
       "C": [
         {
-          "id": 14,
+          "id": 15,
           "hash": "269bd9ccd987e7ed17e10c7d38a16f79d0fec2c9",
           "title": "港元定期存款利率比較2026年12月│銀行最高25厘利息優惠/存款門檻",
           "link": "https://www.hk01.com/研數所/60417429/港元定期存款利率比較2026年12月-銀行最高25厘利息優惠-存款門檻",
@@ -795,7 +839,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 14,
+          "id": 15,
           "hash": "269bd9ccd987e7ed17e10c7d38a16f79d0fec2c9",
           "title": "港元定期存款利率比較2026年12月│銀行最高25厘利息優惠/存款門檻",
           "link": "https://www.hk01.com/研數所/60417429/港元定期存款利率比較2026年12月-銀行最高25厘利息優惠-存款門檻",
