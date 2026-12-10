@@ -1,7 +1,63 @@
 [
   {
+    "report_date": "2026-12-10",
+    "generated_at": "2026-12-10T11:48:32.180Z",
+    "stats": {
+      "total": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "tiers": {
+      "B": [],
+      "C": [],
+      "X": []
+    },
+    "by_category": {},
+    "run_health": {
+      "run_at": "2026-12-10T11:42:27.319Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "613/710源正常，97源失败，命中2613"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "hket_search_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "external_media_scan",
+          "ok": true,
+          "detail": "核验0条/入库0条"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [],
+      "note": ""
+    }
+  },
+  {
     "report_date": "2026-12-09",
-    "generated_at": "2026-12-09T08:13:14.742Z",
+    "generated_at": "2026-12-10T11:48:32.220Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -61,49 +117,11 @@
           "body_verified_at": "2026-12-09T08:11:31.937Z"
         }
       ]
-    },
-    "run_health": {
-      "run_at": "2026-12-09T08:07:15.691Z",
-      "steps": [
-        {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "612/710源正常，98源失败，命中2521"
-        },
-        {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库1条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
-        }
-      ],
-      "status": "ok",
-      "failed_steps": [],
-      "note": "采集正常，今日新增 1 条"
     }
   },
   {
     "report_date": "2026-12-08",
-    "generated_at": "2026-12-09T08:13:14.533Z",
+    "generated_at": "2026-12-10T11:48:32.258Z",
     "stats": {
       "total": 4,
       "A": 0,
@@ -301,7 +319,7 @@
   },
   {
     "report_date": "2026-12-07",
-    "generated_at": "2026-12-09T08:13:14.567Z",
+    "generated_at": "2026-12-10T11:48:32.288Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -361,7 +379,7 @@
   },
   {
     "report_date": "2026-12-06",
-    "generated_at": "2026-12-09T08:13:14.600Z",
+    "generated_at": "2026-12-10T11:48:32.316Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -427,7 +445,7 @@
   },
   {
     "report_date": "2026-12-05",
-    "generated_at": "2026-12-09T08:13:14.630Z",
+    "generated_at": "2026-12-10T11:48:32.343Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -575,7 +593,7 @@
   },
   {
     "report_date": "2026-12-04",
-    "generated_at": "2026-12-09T08:13:14.658Z",
+    "generated_at": "2026-12-10T11:48:32.369Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -641,7 +659,7 @@
   },
   {
     "report_date": "2026-12-03",
-    "generated_at": "2026-12-09T08:13:14.685Z",
+    "generated_at": "2026-12-10T11:48:32.397Z",
     "stats": {
       "total": 3,
       "A": 0,
