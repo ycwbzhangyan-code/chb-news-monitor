@@ -1,5 +1,61 @@
 [
   {
+    "report_date": "2026-12-13",
+    "generated_at": "2026-12-13T10:31:52.606Z",
+    "stats": {
+      "total": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "tiers": {
+      "B": [],
+      "C": [],
+      "X": []
+    },
+    "by_category": {},
+    "run_health": {
+      "run_at": "2026-12-13T10:25:49.518Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "614/710源正常，96源失败，命中2529"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "hket_search_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "external_media_scan",
+          "ok": true,
+          "detail": "核验0条/入库0条"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [],
+      "note": ""
+    }
+  },
+  {
     "report_date": "2026-12-12",
     "generated_at": "2026-12-12T12:41:30.224Z",
     "stats": {
@@ -57,7 +113,7 @@
   },
   {
     "report_date": "2026-12-11",
-    "generated_at": "2026-12-12T12:41:30.272Z",
+    "generated_at": "2026-12-13T10:31:52.655Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -173,7 +229,7 @@
   },
   {
     "report_date": "2026-12-09",
-    "generated_at": "2026-12-12T12:41:30.311Z",
+    "generated_at": "2026-12-13T10:31:52.688Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -237,7 +293,7 @@
   },
   {
     "report_date": "2026-12-08",
-    "generated_at": "2026-12-12T12:41:30.346Z",
+    "generated_at": "2026-12-13T10:31:52.713Z",
     "stats": {
       "total": 4,
       "A": 0,
@@ -435,7 +491,7 @@
   },
   {
     "report_date": "2026-12-07",
-    "generated_at": "2026-12-12T12:41:30.373Z",
+    "generated_at": "2026-12-13T10:31:52.740Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -495,7 +551,7 @@
   },
   {
     "report_date": "2026-12-06",
-    "generated_at": "2026-12-12T12:41:30.402Z",
+    "generated_at": "2026-12-13T10:31:52.767Z",
     "stats": {
       "total": 1,
       "A": 0,
