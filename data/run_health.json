@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-14T01:22:30.449Z",
+  "run_at": "2026-12-14T11:09:33.291Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "651/710源正常，59源失败，命中2492"
+      "detail": "611/710源正常，99源失败，命中2541"
     },
     {
       "name": "site_crawlers",
@@ -19,12 +19,12 @@
     {
       "name": "broad_scan",
       "ok": true,
-      "detail": "新增1条/回填0条"
+      "detail": "新增0条/回填0条"
     },
     {
       "name": "hket_search_scan",
-      "ok": true,
-      "detail": "新增1条/回填0条"
+      "ok": false,
+      "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
     },
     {
       "name": "external_media_scan",
@@ -32,9 +32,9 @@
       "detail": "核验0条/入库0条"
     }
   ],
-  "status": "ok_no_hits",
-  "failed_steps": [],
-  "note": "今日(12/14)无新增；补录 12/09–12/13 历史 7 条（自动 2 + hket搜索补录 4 + hket图片OCR 1），并修正 1 条 RFC 格式日期",
-  "today_new": 0,
-  "backfilled": 7
+  "status": "partial_failure",
+  "failed_steps": [
+    "hket_search_scan"
+  ],
+  "note": "部分采集环节失败：hket_search_scan"
 }
