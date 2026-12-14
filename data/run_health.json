@@ -34,7 +34,7 @@
   ],
   "status": "ok_no_hits",
   "failed_steps": [],
-  "note": "今日(12/14)无新增；补录 12/09–12/12 历史 6 条（自动 2 + hket搜索补录 4），并修正 1 条 RFC 格式日期",
+  "note": "今日(12/14)无新增；补录 12/09–12/13 历史 7 条（自动 2 + hket搜索补录 4 + hket图片OCR 1），并修正 1 条 RFC 格式日期",
   "today_new": 0,
-  "backfilled": 6
+  "backfilled": 7
 }

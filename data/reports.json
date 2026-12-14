@@ -1,7 +1,7 @@
 [
   {
     "report_date": "2026-12-14",
-    "generated_at": "2026-12-14T01:36:12.347Z",
+    "generated_at": "2026-12-14T01:39:06.873Z",
     "stats": {
       "total": 0,
       "A": 0,
@@ -52,28 +52,76 @@
       ],
       "status": "ok_no_hits",
       "failed_steps": [],
-      "note": "今日(12/14)无新增；补录 12/09–12/12 历史 6 条（自动 2 + hket搜索补录 4），并修正 1 条 RFC 格式日期",
+      "note": "今日(12/14)无新增；补录 12/09–12/13 历史 7 条（自动 2 + hket搜索补录 4 + hket图片OCR 1），并修正 1 条 RFC 格式日期",
       "today_new": 0,
-      "backfilled": 6
+      "backfilled": 7
     }
   },
   {
     "report_date": "2026-12-13",
-    "generated_at": "2026-12-14T01:36:12.296Z",
+    "generated_at": "2026-12-14T01:39:06.840Z",
     "stats": {
-      "total": 0,
+      "total": 1,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 1,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 1 条",
     "tiers": {
       "B": [],
-      "C": [],
+      "C": [
+        {
+          "id": 1,
+          "hash": "001cf4c50b05fde8ff6c01acd2ef33a123ed4f6c",
+          "title": "港元定存｜12個月高達3.75厘　兩年期3.6厘！美國連環加息　港銀爭長期存款",
+          "link": "https://wealth.hket.com/article/4239583/",
+          "description": "hket图片OCR核验：文章内「創興銀行」专属利率卡片图（第13张）：12個月港元定存 3.3厘，起存50萬元，網上或手機銀行開立",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·圖片OCR",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-13",
+          "fetch_date": "2026-12-14T01:39:06.706Z",
+          "tier": "C",
+          "tier_reason": "正文无创兴，图片表格含創興銀行·OCR+目视复核",
+          "body_verified": true,
+          "body_scope": "image",
+          "body_verified_at": "2026-12-14T01:39:06.706Z",
+          "verified_by": "ocr",
+          "status": "active",
+          "provenance": "hket_ocr_catchup_1214",
+          "created_at": "2026-12-14T01:39:06.706Z"
+        }
+      ],
       "X": []
     },
-    "by_category": {}
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 1,
+          "hash": "001cf4c50b05fde8ff6c01acd2ef33a123ed4f6c",
+          "title": "港元定存｜12個月高達3.75厘　兩年期3.6厘！美國連環加息　港銀爭長期存款",
+          "link": "https://wealth.hket.com/article/4239583/",
+          "description": "hket图片OCR核验：文章内「創興銀行」专属利率卡片图（第13张）：12個月港元定存 3.3厘，起存50萬元，網上或手機銀行開立",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·圖片OCR",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-13",
+          "fetch_date": "2026-12-14T01:39:06.706Z",
+          "tier": "C",
+          "tier_reason": "正文无创兴，图片表格含創興銀行·OCR+目视复核",
+          "body_verified": true,
+          "body_scope": "image",
+          "body_verified_at": "2026-12-14T01:39:06.706Z",
+          "verified_by": "ocr",
+          "status": "active",
+          "provenance": "hket_ocr_catchup_1214",
+          "created_at": "2026-12-14T01:39:06.706Z"
+        }
+      ]
+    }
   },
   {
     "report_date": "2026-12-12",
