@@ -13,6 +13,14 @@
  *   5. 图片 OCR 兜底（繁体简称「創興」表格）
  *   6. 按 URL hash / 精确标题 / 链接去重后入库
  *
+ * 2026-12-14 加固：
+ *   - 页深默认 4（原 2）。搜索按相关度排序而非时间，近期稿常被压在 3–4 页，
+ *     只翻 2 页会漏掉 3–5 天前的文章（12/11–12/12 的 4 条即如此漏检）。
+ *   - 搜索全空 / 正文全抓不到时不再静默按「新增 0 条」记账，改为写日志
+ *     status=search_empty|fetch_empty 并以退出码 2/3 失败退出，让上游健康状态可见。
+ *     背景：12/11、12/12、12/13 三次自动跑 scanned 均为 0（通道被拦），
+ *     但 daily_collect 记成 ok，导致连续三日「看起来正常」的漏检。
+ *
  * 用法：node scripts/hket_search_scan.js --days 10 --pages 4 --import
  *       node scripts/hket_search_scan.js --days 10 --pages 4 --dry-run
  */
@@ -121,23 +129,43 @@ async function main() {
   console.log('=== hket 站内搜索主动监测 ===');
   console.log('模式: ' + (DRY ? 'DRY-RUN' : '入库') + ' | 近 ' + DAYS + ' 天 | 每关键词 ' + PAGES + ' 页 | 截止 ' + CUTOFF);
   const candidates = [];
-  for (const kw of KEYWORDS) {
-    let got = 0;
-    for (let p = 1; p <= PAGES; p++) {
-      const url = 'https://service.hket.com/search/result?dis=basic&keyword=' + encodeURIComponent(kw) + '&p=' + p;
-      const html = curlPost(url);
-      if (!html) { console.log('  [搜索失败] ' + kw + ' p' + p); continue; }
-      const rs = parseResults(html);
-      got += rs.length;
-      candidates.push(...rs.map(x => ({ ...x, source: '香港經濟日報·搜尋·' + kw, kw })));
-      await sleep(500);
+  // 整轮零候选说明通道被拦/返回空壳，不是「没有新闻」——重试一次再判定失败。
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    if (attempt > 1) {
+      console.log('  [重试] 上一轮零候选，' + (attempt === 2 ? '等待 8 秒后重扫全部关键词' : ''));
+      await sleep(8000);
     }
-    console.log('  [搜索] ' + kw + ': ' + got + ' 篇');
+    for (const kw of KEYWORDS) {
+      let got = 0;
+      for (let p = 1; p <= PAGES; p++) {
+        const url = 'https://service.hket.com/search/result?dis=basic&keyword=' + encodeURIComponent(kw) + '&p=' + p;
+        const html = curlPost(url);
+        if (!html) { console.log('  [搜索失败] ' + kw + ' p' + p); continue; }
+        const rs = parseResults(html);
+        got += rs.length;
+        candidates.push(...rs.map(x => ({ ...x, source: '香港經濟日報·搜尋·' + kw, kw })));
+        await sleep(500);
+      }
+      console.log('  [搜索] ' + kw + ': ' + got + ' 篇');
+    }
+    if (candidates.length) break;
   }
   // 同一篇文章会因不同关键词带上不同 srkw 查询串，必须按文章 ID 去重，不能按完整 URL。
   const seenId = new Set();
   const uniq = candidates.filter(x => { if (seenId.has(x.id)) return false; seenId.add(x.id); return true; });
   console.log('\n候选合计 ' + candidates.length + ' → 按文章ID去重后 ' + uniq.length);
+
+  // 通道失败必须显式失败：零候选 ≠ 没有新闻。否则会被上游记成「ok / 新增0条」，
+  // 连续多日静默漏检（12/11–12/13 实际发生过）。
+  if (!candidates.length) {
+    fs.writeFileSync(LOG_FILE, JSON.stringify({
+      run: new Date().toISOString(), days: DAYS, pages: PAGES, dry: DRY,
+      keywords: KEYWORDS, status: 'search_empty', scanned: 0, found: 0,
+      ocrHit: 0, skippedDate: 0, skippedDup: 0, items: [],
+    }, null, 2));
+    console.log('[通道失败] 搜索全部关键词返回 0 篇（重试后仍为空），判定通道被拦截或返回空壳，按失败退出。');
+    process.exit(2);
+  }
 
   const news = JSON.parse(fs.readFileSync(NEWS_FILE, 'utf-8'));
   const existHashes = new Set(news.map(n => n.hash));
@@ -200,8 +228,14 @@ async function main() {
 
   console.log('\n=== 结果 ===');
   console.log('抓取正文 ' + scanned + ' | 正文含创兴 ' + found.length + '（图片OCR ' + ocrHit + '）| 日期过旧 ' + skippedDate + ' | 重复 ' + skippedDup);
-  const log = { run: new Date().toISOString(), days: DAYS, pages: PAGES, dry: DRY, keywords: KEYWORDS, scanned, found: found.length, ocrHit, skippedDate, skippedDup, items: found };
+  const log = { run: new Date().toISOString(), days: DAYS, pages: PAGES, dry: DRY, keywords: KEYWORDS, status: scanned ? 'ok' : 'fetch_empty', scanned, found: found.length, ocrHit, skippedDate, skippedDup, items: found };
   fs.writeFileSync(LOG_FILE, JSON.stringify(log, null, 2));
+
+  // 有候选却一篇正文都没抓到：同样是通道问题，不能记成「0 命中」。
+  if (!scanned) {
+    console.log('[通道失败] 候选 ' + uniq.length + ' 篇但正文全部抓取失败，按失败退出。');
+    process.exit(3);
+  }
   if (DRY) { console.log('DRY-RUN 完成，未入库。日志: data/hket_search_scan_log.json'); return; }
 
   // 兜底：同一文章 ID 只保留一条（不同关键词的 srkw 参数会生成不同 URL）

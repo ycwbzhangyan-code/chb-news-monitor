@@ -212,12 +212,15 @@ async function runCloudDailyJob() {
     // 2026-12-03 hket 站内搜索主动监测：broad_scan 的 hket sitemap 通道已失效
     // （*.xml 返回频道壳页），搜索页才是当前唯一稳定的历史/当日原文入口。
     // 带重试退避，一次 Cloudflare 抖动不会让整条通道归零，避免再次出现「连续多日 0 入库」。
+    // 2026-12-14 加固：页深 2→4（搜索按相关度排序，近期稿常被压到 3–4 页，
+    // 只翻 2 页会漏掉 3–5 天前的稿，12/11–12/12 的 4 条即如此漏检）；
+    // 超时同步放宽到 15 分钟；通道返回空时脚本以非零码退出，这里记为失败步骤而非「新增0条」。
     console.log('  -> hket 站内搜索正文核验（当日新增/历史回填）...');
     try {
       const hout = execFileSync(process.execPath,
         [path.join(__dirname, '..', '..', 'scripts', 'hket_search_scan.js'),
-         '--days', '7', '--pages', '2', '--keywords', '創興銀行,創興', '--import'],
-        { encoding: 'utf-8', timeout: 420000 });
+         '--days', '7', '--pages', '4', '--keywords', '創興銀行,創興', '--import'],
+        { encoding: 'utf-8', timeout: 900000 });
       const hm = hout.match(/入库新增 (\d+) 条/);
       const hu = hout.match(/归档回填 (\d+) 条/);
       if (hm) totalNewNews += parseInt(hm[1]);
@@ -225,8 +228,13 @@ async function runCloudDailyJob() {
       recordStep('hket_search_scan', true, `新增${hm ? hm[1] : '?'}条/回填${hu ? hu[1] : '0'}条`);
       console.log(`     hket站内搜索入库: ${hm ? hm[1] : '见日志'} 条，回填 ${hu ? hu[1] : '0'} 条`);
     } catch (e) {
-      recordStep('hket_search_scan', false, e.message);
-      console.log(`  -> hket站内搜索出错（非致命）: ${e.message}`);
+      const out = String(e.stdout || '') + String(e.stderr || '');
+      const channelDown = /\[通道失败\]/.test(out);
+      const detail = channelDown
+        ? '搜索通道返回空（已重试），本轮未覆盖，需人工补扫'
+        : (e.message || '执行失败');
+      recordStep('hket_search_scan', false, detail);
+      console.log(`  -> hket站内搜索出错（非致命）: ${detail}`);
     }
 
     // 2026-12-03 Wisers 外媒体扩容源主动扫描（内地 + 港澳，含真实 RSS 与 GNews 发现源）

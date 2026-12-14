@@ -9,7 +9,7 @@ on:
 jobs:
   collect-and-report:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     permissions:
       contents: write # 允许 git push 回仓库
     
