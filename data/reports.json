@@ -1,5 +1,109 @@
 [
   {
+    "report_date": "2026-12-16",
+    "generated_at": "2026-12-16T10:30:11.641Z",
+    "stats": {
+      "total": 1,
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "X": 0
+    },
+    "summary": "C类·例行提及 1 条",
+    "tiers": {
+      "B": [],
+      "C": [
+        {
+          "id": 1,
+          "hash": "b9363c874339b291",
+          "title": " 定存攻略｜美元定期存款大比拼 10間銀行3個月逾4厘息 ",
+          "link": "https://www.stheadline.com/investment/3623151/定存攻略美元定期存款大比拼-10間銀行3個月逾4厘息",
+          "description": "正文核验：有關詳情可查閱 銀行官網 。 另外以下10間銀行毋須做任務，1個月或3個月存款期亦提供高逾4厘息： 創興銀行雲利率定存1萬至600萬美元1個月4.1厘、3個月4.35厘； 華僑銀行宏富理財私人客戶經分行以10萬港元或以上等值新資金敍做美元定期存款3個月可享特惠年利率4.3厘； 建行亞洲客戶以合資格新（Wiser宽口径）",
+          "source_id": "x0002",
+          "source_name": "星島頭條·RSS",
+          "source_cat": "hk_print",
+          "lang": "CH",
+          "pub_date": "Wed, 16 Dec 2026 13:31:42 +0800",
+          "fetch_date": "2026-12-16T10:27:36.010Z",
+          "tier": "C",
+          "tier_reason": "Wiser宽口径：正文含创兴银行（邻近窗口）",
+          "status": "active",
+          "ai_researched": 0,
+          "discovery": "body_verified",
+          "body_verified": true,
+          "body_scope": "<article\\b[^>]*>([\\s\\S]*?)<\\/article>",
+          "body_verified_at": "2026-12-16T10:27:36.010Z"
+        }
+      ],
+      "X": []
+    },
+    "by_category": {
+      "hk_print": [
+        {
+          "id": 1,
+          "hash": "b9363c874339b291",
+          "title": " 定存攻略｜美元定期存款大比拼 10間銀行3個月逾4厘息 ",
+          "link": "https://www.stheadline.com/investment/3623151/定存攻略美元定期存款大比拼-10間銀行3個月逾4厘息",
+          "description": "正文核验：有關詳情可查閱 銀行官網 。 另外以下10間銀行毋須做任務，1個月或3個月存款期亦提供高逾4厘息： 創興銀行雲利率定存1萬至600萬美元1個月4.1厘、3個月4.35厘； 華僑銀行宏富理財私人客戶經分行以10萬港元或以上等值新資金敍做美元定期存款3個月可享特惠年利率4.3厘； 建行亞洲客戶以合資格新（Wiser宽口径）",
+          "source_id": "x0002",
+          "source_name": "星島頭條·RSS",
+          "source_cat": "hk_print",
+          "lang": "CH",
+          "pub_date": "Wed, 16 Dec 2026 13:31:42 +0800",
+          "fetch_date": "2026-12-16T10:27:36.010Z",
+          "tier": "C",
+          "tier_reason": "Wiser宽口径：正文含创兴银行（邻近窗口）",
+          "status": "active",
+          "ai_researched": 0,
+          "discovery": "body_verified",
+          "body_verified": true,
+          "body_scope": "<article\\b[^>]*>([\\s\\S]*?)<\\/article>",
+          "body_verified_at": "2026-12-16T10:27:36.010Z"
+        }
+      ]
+    },
+    "run_health": {
+      "run_at": "2026-12-16T10:24:06.676Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "603/710源正常，107源失败，命中2425"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库1条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "hket_search_scan",
+          "ok": false,
+          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
+        },
+        {
+          "name": "external_media_scan",
+          "ok": true,
+          "detail": "核验0条/入库0条"
+        }
+      ],
+      "status": "partial_failure",
+      "failed_steps": [
+        "hket_search_scan"
+      ],
+      "note": "部分采集环节失败：hket_search_scan"
+    }
+  },
+  {
     "report_date": "2026-12-15",
     "generated_at": "2026-12-15T17:19:26.539Z",
     "stats": {
@@ -117,7 +221,7 @@
   },
   {
     "report_date": "2026-12-13",
-    "generated_at": "2026-12-15T17:19:26.573Z",
+    "generated_at": "2026-12-16T10:30:11.521Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -130,7 +234,7 @@
       "B": [],
       "C": [
         {
-          "id": 1,
+          "id": 2,
           "hash": "001cf4c50b05fde8ff6c01acd2ef33a123ed4f6c",
           "title": "港元定存｜12個月高達3.75厘　兩年期3.6厘！美國連環加息　港銀爭長期存款",
           "link": "https://wealth.hket.com/article/4239583/",
@@ -157,7 +261,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 1,
+          "id": 2,
           "hash": "001cf4c50b05fde8ff6c01acd2ef33a123ed4f6c",
           "title": "港元定存｜12個月高達3.75厘　兩年期3.6厘！美國連環加息　港銀爭長期存款",
           "link": "https://wealth.hket.com/article/4239583/",
@@ -183,7 +287,7 @@
   },
   {
     "report_date": "2026-12-12",
-    "generated_at": "2026-12-15T17:19:26.600Z",
+    "generated_at": "2026-12-16T10:30:11.545Z",
     "stats": {
       "total": 2,
       "A": 0,
@@ -196,7 +300,7 @@
       "B": [],
       "C": [
         {
-          "id": 2,
+          "id": 3,
           "hash": "68886e2789f1cb6c1f3e388251fbd13d38a558c8",
           "title": "港元定存3個月排行榜　前十大3.3厘起　超低門檻3.5厘　現有資金3.4厘",
           "link": "https://wealth.hket.com/article/4239551/",
@@ -218,7 +322,7 @@
           "created_at": "2026-12-14T01:36:07.269Z"
         },
         {
-          "id": 3,
+          "id": 4,
           "hash": "b3b42e6b33cd583fba6fd004a1b40a52bd2a832b",
           "title": "【港元定存2026】12月最新高息比較：富邦1年3.75厘稱冠 12間銀行加息、4大行及數字銀行利率一覽",
           "link": "https://inews.hket.com/article/4239446/",
@@ -245,7 +349,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 2,
+          "id": 3,
           "hash": "68886e2789f1cb6c1f3e388251fbd13d38a558c8",
           "title": "港元定存3個月排行榜　前十大3.3厘起　超低門檻3.5厘　現有資金3.4厘",
           "link": "https://wealth.hket.com/article/4239551/",
@@ -267,7 +371,7 @@
           "created_at": "2026-12-14T01:36:07.269Z"
         },
         {
-          "id": 3,
+          "id": 4,
           "hash": "b3b42e6b33cd583fba6fd004a1b40a52bd2a832b",
           "title": "【港元定存2026】12月最新高息比較：富邦1年3.75厘稱冠 12間銀行加息、4大行及數字銀行利率一覽",
           "link": "https://inews.hket.com/article/4239446/",
@@ -293,7 +397,7 @@
   },
   {
     "report_date": "2026-12-11",
-    "generated_at": "2026-12-15T17:19:26.620Z",
+    "generated_at": "2026-12-16T10:30:11.572Z",
     "stats": {
       "total": 3,
       "A": 0,
@@ -306,7 +410,7 @@
       "B": [],
       "C": [
         {
-          "id": 4,
+          "id": 5,
           "hash": "eb424276b118fd3b1625be43450052cb211a9b18",
           "title": "信報即時新聞 - 香港財經 - 澳元定期2026丨澳洲加息周期見頂？澳元走勢及定存攻略一文看清 - 信報網站 hkej.com",
           "link": "https://www.hkej.com/instantnews/hongkong/article/4589346/%E6%BE%B3%E5%85%83%E5%AE%9A%E6%9C%9F2026%E4%B8%A8%E6%BE%B3%E6%B4%B2%E5%8A%A0%E6%81%AF%E5%91%A8%E6%9C%9F%E8%A6%8B%E9%A0%82%EF%BC%9F%E6%BE%B3%E5%85%83%E8%B5%B0%E5%8B%A2%E5%8F%8A%E5%AE%9A%E5%AD%98%E6%94%BB%E7%95%A5%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85",
@@ -325,7 +429,7 @@
           "created_at": "2026-12-11T12:32:10.835Z"
         },
         {
-          "id": 5,
+          "id": 6,
           "hash": "8612dba148a9619fc1c50c11b863f7e6ed6316e7",
           "title": "【信用卡交稅】14銀行推信用卡交稅簽帳優惠　最高賺34萬積分或回贈4988元",
           "link": "https://inews.hket.com/article/4238877/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -347,7 +451,7 @@
           "created_at": "2026-12-14T01:35:19.524Z"
         },
         {
-          "id": 6,
+          "id": 7,
           "hash": "1c524db449d6c68608dd3f788f5198f4daa8115c",
           "title": "港元定存高息排行榜｜長息3.75厘　短息最高25厘　現有資金3.65厘",
           "link": "https://wealth.hket.com/article/4239257/",
@@ -374,7 +478,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 4,
+          "id": 5,
           "hash": "eb424276b118fd3b1625be43450052cb211a9b18",
           "title": "信報即時新聞 - 香港財經 - 澳元定期2026丨澳洲加息周期見頂？澳元走勢及定存攻略一文看清 - 信報網站 hkej.com",
           "link": "https://www.hkej.com/instantnews/hongkong/article/4589346/%E6%BE%B3%E5%85%83%E5%AE%9A%E6%9C%9F2026%E4%B8%A8%E6%BE%B3%E6%B4%B2%E5%8A%A0%E6%81%AF%E5%91%A8%E6%9C%9F%E8%A6%8B%E9%A0%82%EF%BC%9F%E6%BE%B3%E5%85%83%E8%B5%B0%E5%8B%A2%E5%8F%8A%E5%AE%9A%E5%AD%98%E6%94%BB%E7%95%A5%E4%B8%80%E6%96%87%E7%9C%8B%E6%B8%85",
@@ -393,7 +497,7 @@
           "created_at": "2026-12-11T12:32:10.835Z"
         },
         {
-          "id": 5,
+          "id": 6,
           "hash": "8612dba148a9619fc1c50c11b863f7e6ed6316e7",
           "title": "【信用卡交稅】14銀行推信用卡交稅簽帳優惠　最高賺34萬積分或回贈4988元",
           "link": "https://inews.hket.com/article/4238877/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -415,7 +519,7 @@
           "created_at": "2026-12-14T01:35:19.524Z"
         },
         {
-          "id": 6,
+          "id": 7,
           "hash": "1c524db449d6c68608dd3f788f5198f4daa8115c",
           "title": "港元定存高息排行榜｜長息3.75厘　短息最高25厘　現有資金3.65厘",
           "link": "https://wealth.hket.com/article/4239257/",
@@ -441,7 +545,7 @@
   },
   {
     "report_date": "2026-12-10",
-    "generated_at": "2026-12-15T17:19:26.639Z",
+    "generated_at": "2026-12-16T10:30:11.597Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -454,7 +558,7 @@
       "B": [],
       "C": [
         {
-          "id": 7,
+          "id": 8,
           "hash": "bc5922110c1c41997fb17edf1b7933d64db961c6",
           "title": "港元定存｜兩個月速賺$5,500 多款逾3厘短息 對沖加息風險、自製新年禮物",
           "link": "https://wealth.hket.com/article/4238665/?mtc=40001&amp;srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -478,7 +582,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 7,
+          "id": 8,
           "hash": "bc5922110c1c41997fb17edf1b7933d64db961c6",
           "title": "港元定存｜兩個月速賺$5,500 多款逾3厘短息 對沖加息風險、自製新年禮物",
           "link": "https://wealth.hket.com/article/4238665/?mtc=40001&amp;srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
@@ -501,7 +605,7 @@
   },
   {
     "report_date": "2026-12-09",
-    "generated_at": "2026-12-15T17:19:26.657Z",
+    "generated_at": "2026-12-16T10:30:11.619Z",
     "stats": {
       "total": 2,
       "A": 0,
@@ -514,7 +618,7 @@
       "B": [],
       "C": [
         {
-          "id": 8,
+          "id": 9,
           "hash": "b77a8c14d47bc872",
           "title": " 定存攻略｜聯儲局加息在即 美元定期存款大比拼 ",
           "link": "https://www.stheadline.com/investment/3623151/定存攻略聯儲局加息在即-美元定期存款大比拼",
@@ -535,7 +639,7 @@
           "body_verified_at": "2026-12-09T08:11:31.937Z"
         },
         {
-          "id": 9,
+          "id": 10,
           "hash": "d794b44514f3ae9f8174616197f7a02d03f17e11",
           "title": "【英鎊定存】外資「搶尾彩」壓軸加英鎊定存息至18厘 花旗料英倫銀行延至幾時再加息？",
           "link": "https://inews.hket.com/article/4238177/",
@@ -562,7 +666,7 @@
     "by_category": {
       "hk_print": [
         {
-          "id": 8,
+          "id": 9,
           "hash": "b77a8c14d47bc872",
           "title": " 定存攻略｜聯儲局加息在即 美元定期存款大比拼 ",
           "link": "https://www.stheadline.com/investment/3623151/定存攻略聯儲局加息在即-美元定期存款大比拼",
@@ -585,7 +689,7 @@
       ],
       "hk_business": [
         {
-          "id": 9,
+          "id": 10,
           "hash": "d794b44514f3ae9f8174616197f7a02d03f17e11",
           "title": "【英鎊定存】外資「搶尾彩」壓軸加英鎊定存息至18厘 花旗料英倫銀行延至幾時再加息？",
           "link": "https://inews.hket.com/article/4238177/",

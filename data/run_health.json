@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-15T17:11:52.272Z",
+  "run_at": "2026-12-16T10:24:06.676Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "608/710源正常，102源失败，命中2333"
+      "detail": "603/710源正常，107源失败，命中2425"
     },
     {
       "name": "site_crawlers",
@@ -14,7 +14,7 @@
     {
       "name": "body_verification",
       "ok": true,
-      "detail": "入库0条"
+      "detail": "入库1条"
     },
     {
       "name": "broad_scan",
