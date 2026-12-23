@@ -1,21 +1,69 @@
 [
   {
     "report_date": "2026-12-23",
-    "generated_at": "2026-12-23T03:52:57.166Z",
+    "generated_at": "2026-12-23T07:11:04.340Z",
     "stats": {
-      "total": 0,
+      "total": 1,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 1,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 1 条",
     "tiers": {
       "B": [],
-      "C": [],
+      "C": [
+        {
+          "id": 1,
+          "hash": "cf5927e54ec7413eda3996d0f38fb4167d209c0c",
+          "title": "港元定存｜6個月排行榜3.5厘起　4厘高息最後召集",
+          "link": "https://wealth.hket.com/article/4245435/",
+          "description": "原文正文核验：1萬元起存---6個月港元定存：創興銀行 3.4厘 ✓（現有資金），與信銀國際、匯立、大眾同列3.4厘",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-23",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "6個月定存排行榜正文含創興銀行",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ],
       "X": []
     },
-    "by_category": {},
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 1,
+          "hash": "cf5927e54ec7413eda3996d0f38fb4167d209c0c",
+          "title": "港元定存｜6個月排行榜3.5厘起　4厘高息最後召集",
+          "link": "https://wealth.hket.com/article/4245435/",
+          "description": "原文正文核验：1萬元起存---6個月港元定存：創興銀行 3.4厘 ✓（現有資金），與信銀國際、匯立、大眾同列3.4厘",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-23",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "6個月定存排行榜正文含創興銀行",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ]
+    },
     "run_health": {
       "run_at": "2026-12-23T03:45:32.652Z",
       "steps": [
@@ -54,360 +102,498 @@
       "failed_steps": [
         "hket_search_scan"
       ],
-      "note": ""
+      "note": "今日(12/23)新增 1 条；自动任务 hket 通道被拦截（partial_failure），已用本地 IP 补扫 12/14–12/23 共 19 条并回填；修复 1 条 RFC 格式日期",
+      "today_new": 1,
+      "backfilled": 19
     }
   },
   {
     "report_date": "2026-12-22",
-    "generated_at": "2026-12-22T04:37:34.627Z",
+    "generated_at": "2026-12-23T07:11:04.316Z",
     "stats": {
-      "total": 0,
+      "total": 2,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 2,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 2 条",
     "tiers": {
       "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-22T04:31:24.033Z",
-      "steps": [
+      "C": [
         {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "614/710源正常，96源失败，命中2386"
+          "id": 2,
+          "hash": "4a0ad6f8ac4234f6735098471e0205550b9a3062",
+          "title": "【港元定存】港元4個月「新高息」3.75厘　盤點2026定存市況十大驚奇",
+          "link": "https://inews.hket.com/article/4244876/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：【港元定存】港元4個月「新高息」3.75厘 盤點2026定存市況十大驚奇 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/22 13:00 最後更新： 6 小時前 分享： 分享： 摘要 港滙罕有升穿7.83高見7.8293，凸顯游資泊港 跨年兩周拆息突破5厘，創3年新高 迎2027息魔續來襲，中小行鬥搶短錢   ▼ 點擊圖片放大 +11 +10 時值農曆冬至，假期氣氛甚濃，",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-22",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
+          "id": 3,
+          "hash": "a62be4f7b7d90653b1c09b81a913f46650766da9",
+          "title": "港元定存｜HIBOR升穿5厘！滙豐加至3.6厘搶新資金　中資行4個月3.45厘再破頂",
+          "link": "https://wealth.hket.com/article/4244874/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：00元 新資金 富邦銀行 3.45厘 100萬元 手機銀行新資金 集友銀行 3.45厘 100萬元 新資金 交銀香港 3.4厘 100萬元 理財客戶網上新資金 創興銀行 3.4厘 50萬元 現有客戶網上開立 信銀國際 3.4厘 1萬元 手機銀行開立 集友銀行︰4個月港元定存3.45厘 集友銀行今日加存息，3個月及4個月港元定存由3.4厘微升至3.45厘，當中4個月存期升至全城最高息。以上為100萬元新資金，需在分行開立。 在集友加息之前，它與信",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-22",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         }
       ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 2,
+          "hash": "4a0ad6f8ac4234f6735098471e0205550b9a3062",
+          "title": "【港元定存】港元4個月「新高息」3.75厘　盤點2026定存市況十大驚奇",
+          "link": "https://inews.hket.com/article/4244876/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：【港元定存】港元4個月「新高息」3.75厘 盤點2026定存市況十大驚奇 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/22 13:00 最後更新： 6 小時前 分享： 分享： 摘要 港滙罕有升穿7.83高見7.8293，凸顯游資泊港 跨年兩周拆息突破5厘，創3年新高 迎2027息魔續來襲，中小行鬥搶短錢   ▼ 點擊圖片放大 +11 +10 時值農曆冬至，假期氣氛甚濃，",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-22",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 3,
+          "hash": "a62be4f7b7d90653b1c09b81a913f46650766da9",
+          "title": "港元定存｜HIBOR升穿5厘！滙豐加至3.6厘搶新資金　中資行4個月3.45厘再破頂",
+          "link": "https://wealth.hket.com/article/4244874/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：00元 新資金 富邦銀行 3.45厘 100萬元 手機銀行新資金 集友銀行 3.45厘 100萬元 新資金 交銀香港 3.4厘 100萬元 理財客戶網上新資金 創興銀行 3.4厘 50萬元 現有客戶網上開立 信銀國際 3.4厘 1萬元 手機銀行開立 集友銀行︰4個月港元定存3.45厘 集友銀行今日加存息，3個月及4個月港元定存由3.4厘微升至3.45厘，當中4個月存期升至全城最高息。以上為100萬元新資金，需在分行開立。 在集友加息之前，它與信",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-22",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        }
+      ]
     }
   },
   {
     "report_date": "2026-12-21",
-    "generated_at": "2026-12-21T02:56:28.410Z",
+    "generated_at": "2026-12-23T07:11:04.292Z",
     "stats": {
-      "total": 0,
+      "total": 3,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 3,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 3 条",
     "tiers": {
       "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-21T02:49:41.197Z",
-      "steps": [
+      "C": [
         {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "612/710源正常，98源失败，命中2414"
+          "id": 4,
+          "hash": "8dae75522d280b876f815f955ec95ed47c23a272",
+          "title": "【港元定存】港元定存期間限定激賞25厘倒數 16港銀逾40個快閃超高息逐個睇",
+          "link": "https://inews.hket.com/article/4244433/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：【港元定存】港元定存期間限定激賞25厘倒數 16港銀逾40個快閃超高息逐個睇 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/21 17:09 最後更新： 2026/12/21 17:09 分享： 分享： ▲ 不少特惠息下周四屆滿 查看本文摘要 文內導航 - 點擊跳至： 按圖👇👇👇👇即睇港元定存息率比較 今天出招港銀 16間港銀至少40個超高息最後衝刺 下周四屆滿 ",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
+          "id": 5,
+          "hash": "26621ddd8db4638374199126664a1fe01afea9b4",
+          "title": "港元定存12個月3.78厘　十大排行榜3.45厘起　三年期3.65厘再破頂",
+          "link": "https://wealth.hket.com/article/4244202/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：起存---12個月港元定存 銀行 年利率 現有資金 平安數字銀行 3.7厘 3.4厘 信銀國際 3.5厘 ✓ 大象銀行 3.5厘 ✓ 匯立銀行 3.47厘 ✓ 創興銀行 3.4厘 ✓ 上海商業銀行 3.38厘 ✓ 大眾銀行 3.35厘 ✓ 南洋商業銀行 3.35厘 3.25厘 螞蟻銀行 3.35厘 X 東亞銀行 3.3厘 3.2厘 如上表所見，1萬元低門檻定存（12個月存期）以平安的3.7厘最高，以上10間銀行提供最少3.3厘年利率。 多間銀行",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
+          "id": 6,
+          "hash": "cb9cb9b2ef1129840311d469408a8fc8bf5f6c90",
+          "title": "美元定存高息榜｜3個月新資金4.6厘、長息4.5厘　短存高達20.6厘",
+          "link": "https://wealth.hket.com/article/4244413/",
+          "description": "原文正文核验：美元定存高息榜：9個月 4.45厘（創興）、6個月 4.45厘（創興），為該期限最高息之一",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "美元定存高息榜含創興兩個期限最高息",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
         }
       ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 4,
+          "hash": "8dae75522d280b876f815f955ec95ed47c23a272",
+          "title": "【港元定存】港元定存期間限定激賞25厘倒數 16港銀逾40個快閃超高息逐個睇",
+          "link": "https://inews.hket.com/article/4244433/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：【港元定存】港元定存期間限定激賞25厘倒數 16港銀逾40個快閃超高息逐個睇 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/21 17:09 最後更新： 2026/12/21 17:09 分享： 分享： ▲ 不少特惠息下周四屆滿 查看本文摘要 文內導航 - 點擊跳至： 按圖👇👇👇👇即睇港元定存息率比較 今天出招港銀 16間港銀至少40個超高息最後衝刺 下周四屆滿 ",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 5,
+          "hash": "26621ddd8db4638374199126664a1fe01afea9b4",
+          "title": "港元定存12個月3.78厘　十大排行榜3.45厘起　三年期3.65厘再破頂",
+          "link": "https://wealth.hket.com/article/4244202/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：起存---12個月港元定存 銀行 年利率 現有資金 平安數字銀行 3.7厘 3.4厘 信銀國際 3.5厘 ✓ 大象銀行 3.5厘 ✓ 匯立銀行 3.47厘 ✓ 創興銀行 3.4厘 ✓ 上海商業銀行 3.38厘 ✓ 大眾銀行 3.35厘 ✓ 南洋商業銀行 3.35厘 3.25厘 螞蟻銀行 3.35厘 X 東亞銀行 3.3厘 3.2厘 如上表所見，1萬元低門檻定存（12個月存期）以平安的3.7厘最高，以上10間銀行提供最少3.3厘年利率。 多間銀行",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 6,
+          "hash": "cb9cb9b2ef1129840311d469408a8fc8bf5f6c90",
+          "title": "美元定存高息榜｜3個月新資金4.6厘、長息4.5厘　短存高達20.6厘",
+          "link": "https://wealth.hket.com/article/4244413/",
+          "description": "原文正文核验：美元定存高息榜：9個月 4.45厘（創興）、6個月 4.45厘（創興），為該期限最高息之一",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "美元定存高息榜含創興兩個期限最高息",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ]
     }
   },
   {
     "report_date": "2026-12-20",
-    "generated_at": "2026-12-20T02:36:20.386Z",
+    "generated_at": "2026-12-23T07:11:04.269Z",
     "stats": {
-      "total": 0,
+      "total": 2,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 2,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 2 条",
     "tiers": {
       "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-20T02:30:28.759Z",
-      "steps": [
+      "C": [
         {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "592/710源正常，118源失败，命中1715"
+          "id": 7,
+          "hash": "0b87d41d42141b1f2db3d8586bde94f0b1ec2811",
+          "title": "80萬港元定存比較　一年勁收息3萬元！3個月速賺逾$7,000",
+          "link": "https://wealth.hket.com/article/4243520/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：。 信銀國際的3.4厘則毋需理財戶口，亦不限新舊資金。 ▼ 點擊圖片放大 3個月3.6厘速賺$7,000 3個月港元定存有許多新開戶優惠，例如花旗高達4.3厘、創興銀行3.6厘、工銀亞洲3.45厘等等。 現有客戶方面，平安數字銀行的3.6厘最高，只要是新資金，80萬元本金可帶來約7,100元利息。 該行的現有資金最新加息後，高達3.5厘，可說是全城最高。 ▼ 點擊圖片放大 1個月5.5厘逾$3,600利息 若有意開立1個月短期存款，華僑銀行的5",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-20",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
+          "id": 8,
+          "hash": "578f81723048214e488bdf9cd5eb7d72b046a978",
+          "title": "【2026稅貸戰】滙豐稅貸息「加時作賽」跟中銀齊於明年初到期　另邊間行回贈最多10萬元",
+          "link": "https://inews.hket.com/article/4243105/",
+          "description": "原文正文核验：稅貸現金獎賞：創興、AEON信貸財務2萬元（與恒生、信銀國際同列2萬元檔）",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-20",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "稅貸現金獎賞名單含創興",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
         }
       ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 7,
+          "hash": "0b87d41d42141b1f2db3d8586bde94f0b1ec2811",
+          "title": "80萬港元定存比較　一年勁收息3萬元！3個月速賺逾$7,000",
+          "link": "https://wealth.hket.com/article/4243520/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：。 信銀國際的3.4厘則毋需理財戶口，亦不限新舊資金。 ▼ 點擊圖片放大 3個月3.6厘速賺$7,000 3個月港元定存有許多新開戶優惠，例如花旗高達4.3厘、創興銀行3.6厘、工銀亞洲3.45厘等等。 現有客戶方面，平安數字銀行的3.6厘最高，只要是新資金，80萬元本金可帶來約7,100元利息。 該行的現有資金最新加息後，高達3.5厘，可說是全城最高。 ▼ 點擊圖片放大 1個月5.5厘逾$3,600利息 若有意開立1個月短期存款，華僑銀行的5",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-20",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 8,
+          "hash": "578f81723048214e488bdf9cd5eb7d72b046a978",
+          "title": "【2026稅貸戰】滙豐稅貸息「加時作賽」跟中銀齊於明年初到期　另邊間行回贈最多10萬元",
+          "link": "https://inews.hket.com/article/4243105/",
+          "description": "原文正文核验：稅貸現金獎賞：創興、AEON信貸財務2萬元（與恒生、信銀國際同列2萬元檔）",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-20",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "稅貸現金獎賞名單含創興",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ]
     }
   },
   {
     "report_date": "2026-12-19",
-    "generated_at": "2026-12-19T02:55:03.567Z",
+    "generated_at": "2026-12-23T07:11:04.245Z",
     "stats": {
-      "total": 0,
+      "total": 2,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 2,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 2 条",
     "tiers": {
       "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-19T02:48:49.328Z",
-      "steps": [
+      "C": [
         {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "610/710源正常，100源失败，命中2411"
+          "id": 9,
+          "hash": "9644a9d18845d8da50156dd0b3f38eaca21816d7",
+          "title": "港元定存3個月排行榜　前十大3.35厘起　滙豐驚現3.6厘",
+          "link": "https://wealth.hket.com/article/4239551/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：100元 新資金 富邦銀行 3.45厘 100萬元 手機銀行新資金 交銀香港 3.4厘 100萬元 理財客戶網上新資金 集友銀行 3.4厘 100萬元 新資金 創興銀行 3.4厘 50萬元 現有客戶網上開立 信銀國際 3.4厘 1萬元 手機銀行開立 工銀亞洲 3.365厘 300萬元 工銀財富客戶電子渠道開立 大眾銀行 3.35厘 50萬元 手機銀行開立有額外0.15厘 滙豐銀行︰特選客戶3.6厘、「獎賞錢定存」3.295厘 滙豐銀行近期提供最",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
+          "id": 10,
+          "hash": "feaa744347220cc087377c60a66a0006b9401366",
+          "title": "【港元定存】港元1年定存再爆頂3.78厘　滙豐突擊全周17銀行加息",
+          "link": "https://wealth.hket.com/article/4243338/",
+          "description": "原文正文核验：一周加息榜：創興 3.6厘（+0.1），與東亞、匯立、工銀亞洲同列3.5–3.6厘檔",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "全周17銀行加息榜含創興加0.1厘",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
         }
       ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 9,
+          "hash": "9644a9d18845d8da50156dd0b3f38eaca21816d7",
+          "title": "港元定存3個月排行榜　前十大3.35厘起　滙豐驚現3.6厘",
+          "link": "https://wealth.hket.com/article/4239551/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：100元 新資金 富邦銀行 3.45厘 100萬元 手機銀行新資金 交銀香港 3.4厘 100萬元 理財客戶網上新資金 集友銀行 3.4厘 100萬元 新資金 創興銀行 3.4厘 50萬元 現有客戶網上開立 信銀國際 3.4厘 1萬元 手機銀行開立 工銀亞洲 3.365厘 300萬元 工銀財富客戶電子渠道開立 大眾銀行 3.35厘 50萬元 手機銀行開立有額外0.15厘 滙豐銀行︰特選客戶3.6厘、「獎賞錢定存」3.295厘 滙豐銀行近期提供最",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 10,
+          "hash": "feaa744347220cc087377c60a66a0006b9401366",
+          "title": "【港元定存】港元1年定存再爆頂3.78厘　滙豐突擊全周17銀行加息",
+          "link": "https://wealth.hket.com/article/4243338/",
+          "description": "原文正文核验：一周加息榜：創興 3.6厘（+0.1），與東亞、匯立、工銀亞洲同列3.5–3.6厘檔",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "全周17銀行加息榜含創興加0.1厘",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ]
     }
   },
   {
     "report_date": "2026-12-18",
-    "generated_at": "2026-12-18T02:58:48.107Z",
-    "stats": {
-      "total": 0,
-      "A": 0,
-      "B": 0,
-      "C": 0,
-      "X": 0
-    },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
-    "tiers": {
-      "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-18T02:52:12.033Z",
-      "steps": [
-        {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "611/710源正常，99源失败，命中2369"
-        },
-        {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
-        }
-      ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
-    }
-  },
-  {
-    "report_date": "2026-12-17",
-    "generated_at": "2026-12-17T03:45:29.348Z",
-    "stats": {
-      "total": 0,
-      "A": 0,
-      "B": 0,
-      "C": 0,
-      "X": 0
-    },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
-    "tiers": {
-      "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-17T03:38:49.650Z",
-      "steps": [
-        {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "572/710源正常，138源失败，命中2293"
-        },
-        {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
-        }
-      ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
-    }
-  },
-  {
-    "report_date": "2026-12-16",
-    "generated_at": "2026-12-23T03:52:57.225Z",
+    "generated_at": "2026-12-23T07:11:04.219Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -420,7 +606,206 @@
       "B": [],
       "C": [
         {
-          "id": 1,
+          "id": 11,
+          "hash": "3339b5402037167c7f137c409d431a26ea12b6c7",
+          "title": "港元定存一周排行榜｜長息3.78厘、短息25厘！8大期限3.5厘以上",
+          "link": "https://wealth.hket.com/article/4243301/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：3.4厘 4個月港元定存競爭激烈，集友銀行與信銀國際本周先後加息至3.4厘，連同富邦銀行及星展銀行，目前有多達4間銀行高達3.4厘。 若計及128天特存期，則以創興銀行的3.45厘最高息。 ▼ 點擊圖片放大 3個月︰建行亞洲7.88厘、南商3.68厘 建行亞洲的3個月港元定存最高7.88厘，屬新開戶優惠；舊客以南洋商業銀行的3.68厘最高息，若沒有任務要求，則以平安數字銀行的3.6厘及富邦銀行的3.45厘最高。 ▼ 點擊圖片放大 2個月︰南洋商",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-18",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        }
+      ],
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 11,
+          "hash": "3339b5402037167c7f137c409d431a26ea12b6c7",
+          "title": "港元定存一周排行榜｜長息3.78厘、短息25厘！8大期限3.5厘以上",
+          "link": "https://wealth.hket.com/article/4243301/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：3.4厘 4個月港元定存競爭激烈，集友銀行與信銀國際本周先後加息至3.4厘，連同富邦銀行及星展銀行，目前有多達4間銀行高達3.4厘。 若計及128天特存期，則以創興銀行的3.45厘最高息。 ▼ 點擊圖片放大 3個月︰建行亞洲7.88厘、南商3.68厘 建行亞洲的3個月港元定存最高7.88厘，屬新開戶優惠；舊客以南洋商業銀行的3.68厘最高息，若沒有任務要求，則以平安數字銀行的3.6厘及富邦銀行的3.45厘最高。 ▼ 點擊圖片放大 2個月︰南洋商",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-18",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        }
+      ]
+    }
+  },
+  {
+    "report_date": "2026-12-17",
+    "generated_at": "2026-12-23T07:11:04.192Z",
+    "stats": {
+      "total": 2,
+      "A": 0,
+      "B": 0,
+      "C": 2,
+      "X": 0
+    },
+    "summary": "C类·例行提及 2 条",
+    "tiers": {
+      "B": [],
+      "C": [
+        {
+          "id": 12,
+          "hash": "1649f410cb64c705a47f1b55b5a860ce64d31b3d",
+          "title": "港元定存加息潮｜一周逾15銀行加息　3銀行衝上3.7厘或以上　最高3.78厘",
+          "link": "https://wealth.hket.com/article/4242063/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：行本周沒有變動，但仍然值得介紹，因為它穩守長期存款最高息之選，2年期港元定存3.6厘，18個月及3年期亦有3.55厘，而且起存額只1000元，亦不分新舊資金。 創興銀行︰新客戶高達3.6厘 創興銀行港元定存 存期 年利率變化 3個月（新客戶） 3.25&gt;3.6厘 2個月 2.9&gt;3.0厘 3個月、6個月、9個月、12個月 3.1&gt;3.4厘 起存額 50萬元 條件 電子渠道開立 創興銀行新舊客戶都加息，新客戶完成指定項目後再開立",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-17",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 13,
+          "hash": "618f03338aad2713a59d0b4cbff57c4c0a6fae1f",
+          "title": "港元定存｜兩個月速賺$5,500　多款逾3厘短息　對沖加息風險、自製新年禮物",
+          "link": "https://wealth.hket.com/article/4238665/",
+          "description": "原文正文核验：本文更新於2026年12月17日，新增建行亞洲、大眾銀行、創興銀行、南商等最新利率（同一URL已于12/10入库（id 19），本篇为12/17更新版本）",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-17",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "12/17原地更新稿新增創興銀行最新利率",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ],
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 12,
+          "hash": "1649f410cb64c705a47f1b55b5a860ce64d31b3d",
+          "title": "港元定存加息潮｜一周逾15銀行加息　3銀行衝上3.7厘或以上　最高3.78厘",
+          "link": "https://wealth.hket.com/article/4242063/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：行本周沒有變動，但仍然值得介紹，因為它穩守長期存款最高息之選，2年期港元定存3.6厘，18個月及3年期亦有3.55厘，而且起存額只1000元，亦不分新舊資金。 創興銀行︰新客戶高達3.6厘 創興銀行港元定存 存期 年利率變化 3個月（新客戶） 3.25&gt;3.6厘 2個月 2.9&gt;3.0厘 3個月、6個月、9個月、12個月 3.1&gt;3.4厘 起存額 50萬元 條件 電子渠道開立 創興銀行新舊客戶都加息，新客戶完成指定項目後再開立",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-17",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 13,
+          "hash": "618f03338aad2713a59d0b4cbff57c4c0a6fae1f",
+          "title": "港元定存｜兩個月速賺$5,500　多款逾3厘短息　對沖加息風險、自製新年禮物",
+          "link": "https://wealth.hket.com/article/4238665/",
+          "description": "原文正文核验：本文更新於2026年12月17日，新增建行亞洲、大眾銀行、創興銀行、南商等最新利率（同一URL已于12/10入库（id 19），本篇为12/17更新版本）",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-17",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "12/17原地更新稿新增創興銀行最新利率",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ]
+    }
+  },
+  {
+    "report_date": "2026-12-16",
+    "generated_at": "2026-12-23T07:11:04.170Z",
+    "stats": {
+      "total": 4,
+      "A": 0,
+      "B": 1,
+      "C": 3,
+      "X": 0
+    },
+    "summary": "B类·重要新闻 1 条\n  - 創興銀行港元定存最高10厘、現有客戶3.4厘！2026年12月最新利率\nC类·例行提及 3 条",
+    "tiers": {
+      "B": [
+        {
+          "id": 15,
+          "hash": "69e41d995e049ff81ec28918ed346f892e5a3d0b",
+          "title": "創興銀行港元定存最高10厘、現有客戶3.4厘！2026年12月最新利率",
+          "link": "https://wealth.hket.com/article/4228217/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：創興銀行港元定存最高10厘、現有客戶3.4厘！2026年12月最新利率 每日定存 撰文： 廖毅然 欄名： 存款收息 發布時間： 2026/12/16 07:00 最後更新： 2026/12/16 11:43 分享： 分享： ▲ 創興銀行港元定存最高10厘！2026年12月最新利率 摘要 ",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-16",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "B",
+          "tier_reason": "hket站内搜索正文核验·标题点名创兴",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        }
+      ],
+      "C": [
+        {
+          "id": 14,
           "hash": "b9363c874339b291",
           "title": " 定存攻略｜美元定期存款大比拼 10間銀行3個月逾4厘息 ",
           "link": "https://www.stheadline.com/investment/3623151/定存攻略美元定期存款大比拼-10間銀行3個月逾4厘息",
@@ -429,7 +814,7 @@
           "source_name": "星島頭條·RSS",
           "source_cat": "hk_print",
           "lang": "CH",
-          "pub_date": "Wed, 16 Dec 2026 13:31:42 +0800",
+          "pub_date": "2026-12-16",
           "fetch_date": "2026-12-16T10:27:36.010Z",
           "tier": "C",
           "tier_reason": "Wiser宽口径：正文含创兴银行（邻近窗口）",
@@ -439,14 +824,126 @@
           "body_verified": true,
           "body_scope": "<article\\b[^>]*>([\\s\\S]*?)<\\/article>",
           "body_verified_at": "2026-12-16T10:27:36.010Z"
+        },
+        {
+          "id": 16,
+          "hash": "1110f4955697dcb04e1fbf1b7811a936fe58ff3b",
+          "title": "【港元定存】港元特別定存最高息11.2厘 另大行加128天年息兼送千元",
+          "link": "https://inews.hket.com/article/4242210/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：【港元定存】港元特別定存最高息11.2厘 另大行加128天年息兼送千元 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/16 17:01 最後更新： 2026/12/17 16:17 分享： 分享： ▲ 定存有3大新玩法 摘要 港銀年結前搶存，定存息率持續向上 港股表現疲弱，投資者傾向選擇定期存款 聯儲局官員鷹派言論，預期美國通脹持續 文內導航 - 點擊跳至： 按圖👇👇",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-16",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 17,
+          "hash": "9a6d664c0465c72b52723c551f8d141dde3b2cee",
+          "title": "日圓創近4個月低位　找換店最低見4.84算　分析：2027年美元兌日圓維持160水平",
+          "link": "https://wealth.hket.com/article/4241272/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：每百日圓兌港元匯率銀行比較 銀行 每百日圓兌換港元（電匯賣出價） 南洋商業銀行 4.853 工銀亞洲 4.859 招商永隆銀行 4.859 華僑銀行 4.86 創興銀行 4.862 建行亞洲 4.865 交銀香港 4.866 上海商業銀行 4.868 信銀國際 4.869 中銀香港 4.872 東亞銀行 4.873 星展銀行 4.874 恒生銀行 4.876 大新銀行 4.877 截至2026年12月16日上午10時46分 找換店日圓兌換價 每",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-16",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
         }
       ],
       "X": []
     },
     "by_category": {
+      "hk_business": [
+        {
+          "id": 15,
+          "hash": "69e41d995e049ff81ec28918ed346f892e5a3d0b",
+          "title": "創興銀行港元定存最高10厘、現有客戶3.4厘！2026年12月最新利率",
+          "link": "https://wealth.hket.com/article/4228217/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：創興銀行港元定存最高10厘、現有客戶3.4厘！2026年12月最新利率 每日定存 撰文： 廖毅然 欄名： 存款收息 發布時間： 2026/12/16 07:00 最後更新： 2026/12/16 11:43 分享： 分享： ▲ 創興銀行港元定存最高10厘！2026年12月最新利率 摘要 ",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-16",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "B",
+          "tier_reason": "hket站内搜索正文核验·标题点名创兴",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 16,
+          "hash": "1110f4955697dcb04e1fbf1b7811a936fe58ff3b",
+          "title": "【港元定存】港元特別定存最高息11.2厘 另大行加128天年息兼送千元",
+          "link": "https://inews.hket.com/article/4242210/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：【港元定存】港元特別定存最高息11.2厘 另大行加128天年息兼送千元 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/16 17:01 最後更新： 2026/12/17 16:17 分享： 分享： ▲ 定存有3大新玩法 摘要 港銀年結前搶存，定存息率持續向上 港股表現疲弱，投資者傾向選擇定期存款 聯儲局官員鷹派言論，預期美國通脹持續 文內導航 - 點擊跳至： 按圖👇👇",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-16",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 17,
+          "hash": "9a6d664c0465c72b52723c551f8d141dde3b2cee",
+          "title": "日圓創近4個月低位　找換店最低見4.84算　分析：2027年美元兌日圓維持160水平",
+          "link": "https://wealth.hket.com/article/4241272/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：每百日圓兌港元匯率銀行比較 銀行 每百日圓兌換港元（電匯賣出價） 南洋商業銀行 4.853 工銀亞洲 4.859 招商永隆銀行 4.859 華僑銀行 4.86 創興銀行 4.862 建行亞洲 4.865 交銀香港 4.866 上海商業銀行 4.868 信銀國際 4.869 中銀香港 4.872 東亞銀行 4.873 星展銀行 4.874 恒生銀行 4.876 大新銀行 4.877 截至2026年12月16日上午10時46分 找換店日圓兌換價 每",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-16",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        }
+      ],
       "hk_print": [
         {
-          "id": 1,
+          "id": 14,
           "hash": "b9363c874339b291",
           "title": " 定存攻略｜美元定期存款大比拼 10間銀行3個月逾4厘息 ",
           "link": "https://www.stheadline.com/investment/3623151/定存攻略美元定期存款大比拼-10間銀行3個月逾4厘息",
@@ -455,7 +952,7 @@
           "source_name": "星島頭條·RSS",
           "source_cat": "hk_print",
           "lang": "CH",
-          "pub_date": "Wed, 16 Dec 2026 13:31:42 +0800",
+          "pub_date": "2026-12-16",
           "fetch_date": "2026-12-16T10:27:36.010Z",
           "tier": "C",
           "tier_reason": "Wiser宽口径：正文含创兴银行（邻近窗口）",
@@ -471,7 +968,7 @@
   },
   {
     "report_date": "2026-12-15",
-    "generated_at": "2026-12-15T17:19:26.539Z",
+    "generated_at": "2026-12-23T07:11:04.146Z",
     "stats": {
       "total": 0,
       "A": 0,
@@ -485,104 +982,160 @@
       "C": [],
       "X": []
     },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-15T17:11:52.272Z",
-      "steps": [
-        {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "608/710源正常，102源失败，命中2333"
-        },
-        {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
-        }
-      ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
-    }
+    "by_category": {}
   },
   {
     "report_date": "2026-12-14",
-    "generated_at": "2026-12-14T11:16:22.264Z",
+    "generated_at": "2026-12-23T07:11:04.104Z",
     "stats": {
-      "total": 0,
+      "total": 3,
       "A": 0,
       "B": 0,
-      "C": 0,
+      "C": 3,
       "X": 0
     },
-    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "summary": "C类·例行提及 3 条",
     "tiers": {
       "B": [],
-      "C": [],
-      "X": []
-    },
-    "by_category": {},
-    "run_health": {
-      "run_at": "2026-12-14T11:09:33.291Z",
-      "steps": [
+      "C": [
         {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "611/710源正常，99源失败，命中2541"
+          "id": 18,
+          "hash": "08c8a009ccc9bce0e35d0537eebc4893b1534b2a",
+          "title": "【歐元定存】歐元定存息最高13.88厘　花旗料歐央行明年再加多少次息才收手？",
+          "link": "https://wealth.hket.com/article/4240358/",
+          "description": "原文正文核验：大小港銀普遍休戰，僅創興逆市獨加歐元定期存款息；創興全綫加短中長息，7天/14天/1個月各加0.2厘至1.5/1.6/1.9厘，2個月至1年各加0.1厘齊報2厘",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-14",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "歐元定存專題：創興逆市獨加歐元定存息",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
+          "id": 19,
+          "hash": "105f23de00fa5a04fcd0cefb5e862050f3652249",
+          "title": "美元定期存款利率大比拼【截至 2026 年 12 月 14 日】",
+          "link": "https://www.stashaway.hk/r/best-usd-time-deposit-interest-rates-and-offers",
+          "description": "原文正文核验：页面更新至「截至 2026 年 12 月 14 日」，美元定存利率表中列有創興銀行（USD 1,000 起存档 0.25%）",
+          "source_id": "s_stashaway",
+          "source_name": "StashAway Hong Kong",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-14",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "Wisers外媒体·StashAway美元定存比较页更新含創興銀行",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
+          "id": 20,
+          "hash": "7c7c2faff1be0e27d6a6763fd62e25991bc5c966",
+          "title": "港元定期存款利率比較【截至 2026 年 12 月 14 日】",
+          "link": "https://www.stashaway.hk/r/best-hkd-time-deposit-interest-rates-and-offers",
+          "description": "原文正文核验：页面更新至「截至 2026 年 12 月 14 日」，港元定存利率表中列有創興銀行（HKD 5,000 起存档）",
+          "source_id": "s_stashaway",
+          "source_name": "StashAway Hong Kong",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-14",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "Wisers外媒体·StashAway港元定存比较页更新含創興銀行",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
         }
       ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": ""
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 18,
+          "hash": "08c8a009ccc9bce0e35d0537eebc4893b1534b2a",
+          "title": "【歐元定存】歐元定存息最高13.88厘　花旗料歐央行明年再加多少次息才收手？",
+          "link": "https://wealth.hket.com/article/4240358/",
+          "description": "原文正文核验：大小港銀普遍休戰，僅創興逆市獨加歐元定期存款息；創興全綫加短中長息，7天/14天/1個月各加0.2厘至1.5/1.6/1.9厘，2個月至1年各加0.1厘齊報2厘",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-14",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "歐元定存專題：創興逆市獨加歐元定存息",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        },
+        {
+          "id": 19,
+          "hash": "105f23de00fa5a04fcd0cefb5e862050f3652249",
+          "title": "美元定期存款利率大比拼【截至 2026 年 12 月 14 日】",
+          "link": "https://www.stashaway.hk/r/best-usd-time-deposit-interest-rates-and-offers",
+          "description": "原文正文核验：页面更新至「截至 2026 年 12 月 14 日」，美元定存利率表中列有創興銀行（USD 1,000 起存档 0.25%）",
+          "source_id": "s_stashaway",
+          "source_name": "StashAway Hong Kong",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-14",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "Wisers外媒体·StashAway美元定存比较页更新含創興銀行",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        },
+        {
+          "id": 20,
+          "hash": "7c7c2faff1be0e27d6a6763fd62e25991bc5c966",
+          "title": "港元定期存款利率比較【截至 2026 年 12 月 14 日】",
+          "link": "https://www.stashaway.hk/r/best-hkd-time-deposit-interest-rates-and-offers",
+          "description": "原文正文核验：页面更新至「截至 2026 年 12 月 14 日」，港元定存利率表中列有創興銀行（HKD 5,000 起存档）",
+          "source_id": "s_stashaway",
+          "source_name": "StashAway Hong Kong",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-14",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "Wisers外媒体·StashAway港元定存比较页更新含創興銀行",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        }
+      ]
     }
   },
   {

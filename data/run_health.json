@@ -32,9 +32,11 @@
       "detail": "核验0条/入库0条"
     }
   ],
-  "status": "partial_failure",
+  "status": "ok",
   "failed_steps": [
     "hket_search_scan"
   ],
-  "note": "部分采集环节失败：hket_search_scan"
+  "note": "今日(12/23)新增 1 条；自动任务 hket 通道被拦截（partial_failure），已用本地 IP 补扫 12/14–12/23 共 19 条并回填；修复 1 条 RFC 格式日期",
+  "today_new": 1,
+  "backfilled": 19
 }
