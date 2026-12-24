@@ -44,10 +44,12 @@ const OFFICIAL = /(chbank\.com|创兴银行官网|創興銀行官網)/i;
 
 const argv = process.argv.slice(2);
 function arg(name, def) { const i = argv.indexOf('--' + name); return i >= 0 ? (argv[i + 1] || def) : def; }
+// 香港时间日期（UTC+8）：云端 runner 为 UTC，07:00–07:59 HKT 运行时会落在 UTC 前一天。
+function hkDateStr(ts = Date.now()) { return new Date(ts + 8 * 3600 * 1000).toISOString().slice(0, 10); }
 const DAYS = parseInt(arg('days', '10'), 10);
 const PAGES = parseInt(arg('pages', '4'), 10);
 const DRY = argv.includes('--dry-run');
-const CUTOFF = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10);
+const CUTOFF = hkDateStr(Date.now() - DAYS * 86400000);
 const KEYWORDS = (arg('keywords', '創興銀行,創興,创兴银行,Chong Hing')).split(',').filter(Boolean);
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
@@ -116,12 +118,12 @@ function resolveDate(dateTxt, html) {
     const r = re.exec(html);
     if (r && /^20\d{2}-\d{2}-\d{2}/.test(r[1])) return r[1].slice(0, 10);
   }
-  if (/今日|今天/.test(dateTxt)) return now.toISOString().slice(0, 10);
-  if (/昨日|昨天/.test(dateTxt)) return new Date(now.getTime() - 86400000).toISOString().slice(0, 10);
+  if (/今日|今天/.test(dateTxt)) return hkDateStr();
+  if (/昨日|昨天/.test(dateTxt)) return hkDateStr(now.getTime() - 86400000);
   const m = dateTxt.match(/(20\d{2})[\/\-](\d{1,2})[\/\-](\d{1,2})/);
   if (m) return m[1] + '-' + m[2].padStart(2, '0') + '-' + m[3].padStart(2, '0');
   const md = dateTxt.match(/(\d{1,2})\/(\d{1,2})/);
-  if (md) return now.getFullYear() + '-' + md[1].padStart(2, '0') + '-' + md[2].padStart(2, '0');
+  if (md) return new Date(now.getTime() + 8 * 3600 * 1000).getUTCFullYear() + '-' + md[1].padStart(2, '0') + '-' + md[2].padStart(2, '0');
   return '';
 }
 
@@ -212,7 +214,7 @@ async function main() {
     const m = new RegExp('.{0,80}(?:' + CHB.source + ').{0,140}', 'i').exec(body);
     const evidence = ocrKind ? '图片OCR含创兴' : (m ? m[0] : body.slice(0, 200));
     const base = {
-      source: c.source, srcId: 's0160', title: c.title, url: c.url, date: date || new Date().toISOString().slice(0, 10),
+      source: c.source, srcId: 's0160', title: c.title, url: c.url, date: date || hkDateStr(),
       titleHasChb: CHB.test(c.title), body: evidence, hash: urlHash, key, scope,
       verified_by: ocrKind ? 'image_ocr' : 'body', ocr_kind: ocrKind,
     };

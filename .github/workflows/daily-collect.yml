@@ -2,14 +2,16 @@ name: CHB News Daily Collection
 
 on:
   schedule:
-    # 每天香港时间早上8:00（UTC 0:00）运行
-    - cron: '0 0 * * *'
+    # 每天香港时间 07:00 触发（UTC 23:00 前一天）。
+    # 作业内再随机等待 0–100 分钟 + 0–59 秒，实际采集开始时间落在
+    # 07:00–08:40 HKT（加 runner 调度延迟约 08:45 前），且每天不固定。
+    - cron: '0 23 * * *'
   workflow_dispatch: # 支持手动触发
 
 jobs:
   collect-and-report:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180 # 100 分钟随机等待 + 采集约 45 分钟
     permissions:
       contents: write # 允许 git push 回仓库
     
@@ -26,8 +28,19 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
+      - name: Random start delay (07:00-09:00 HKT)
+        run: |
+          # 每天随机落在 07:00–08:40 HKT 之间启动，避免固定整点规律
+          MIN=$(( RANDOM % 101 ))
+          SEC=$(( RANDOM % 60 ))
+          WAIT=$(( MIN * 60 + SEC ))
+          echo "随机延迟: ${MIN} 分 ${SEC} 秒（${WAIT} 秒）"
+          echo "预计采集开始时间（香港）: $(TZ=Asia/Hong_Kong date -d "+${WAIT} seconds" '+%Y-%m-%d %H:%M:%S')"
+          sleep "${WAIT}"
+
       - name: Run Daily Collection
         env:
+          TZ: Asia/Hong_Kong
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -47,7 +60,7 @@ jobs:
           if git diff --staged --quiet 2>/dev/null; then
             echo "No data changes to commit"
           else
-            git commit -m "daily: $(date -u +%Y-%m-%d) news collection update"
+            git commit -m "daily: $(TZ=Asia/Hong_Kong date +%Y-%m-%d) news collection update"
             git push
             echo "Data pushed, Vercel will auto-redeploy"
           fi

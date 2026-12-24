@@ -94,7 +94,7 @@ function arg(name, def) {
 const DRY = argv.includes('--dry-run');
 const DAYS = parseInt(arg('days', '7'), 10);
 const MAX_PER_SITE = parseInt(arg('max', '25'), 10);
-const CUTOFF = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10);
+const CUTOFF = new Date(Date.now() - DAYS * 86400000 + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
 // 降级通道：部分站点（如明报）对 node-fetch 的 TLS 指纹返回 403，但 curl 正常
 function curlText(url, timeout = 15000) {
@@ -357,7 +357,7 @@ async function main() {
     const evidence = ocrHit ? ocrHit.evidence : (hitMatch ? hitMatch[0] : body.slice(0, 300));
     const base = {
       source: c.source, srcId: c.srcId, title: meta.title || '',
-      url: c.url, date: date || new Date().toISOString().slice(0, 10),
+      url: c.url, date: date || new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10),
       titleHasChb, body: evidence, hash: urlHash, key,
       verified_by: ocrHit ? 'image_ocr' : 'body',
       ocr_kind: ocrHit ? ocrHit.kind : '',

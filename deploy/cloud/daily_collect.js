@@ -33,9 +33,18 @@ const EMAIL_CONFIG = {
   bcc_addrs: (process.env.BCC_ADDRS || '').split(',').filter(Boolean),
 };
 
+/**
+ * 香港时间日期（UTC+8），格式 YYYY-MM-DD。
+ * 云端 runner 时区是 UTC；采集窗口 07:00–09:00 HKT 中，07:00–07:59 对应 UTC 前一天 23:xx。
+ * 若直接用 toISOString() 取「今天」，日报会被记到昨天，故统一按香港时区换算。
+ */
+function hkDateStr(ts = Date.now()) {
+  return new Date(ts + 8 * 3600 * 1000).toISOString().slice(0, 10);
+}
+
 async function runCloudDailyJob() {
   const now = new Date();
-  const todayStr = now.toISOString().split('T')[0];
+  const todayStr = hkDateStr(now.getTime());
   console.log(`\n========================================`);
   console.log(`  创兴银行新闻监测系统 · 云端每日采集`);
   console.log(`  日期: ${todayStr}`);
@@ -275,9 +284,7 @@ async function runCloudDailyJob() {
 
     // 同时更新最近7天的报告（补充遗漏）
     for (let i = 1; i <= 7; i++) {
-      const d = new Date();
-      d.setDate(d.getDate() - i);
-      const dateStr = d.toISOString().split('T')[0];
+      const dateStr = hkDateStr(Date.now() - i * 86400000);
       const r = getReportForDate(dateStr);
       if (r && r.stats.total > 0) {
         saveDailyReport(r);

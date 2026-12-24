@@ -37,7 +37,7 @@ const argv = process.argv.slice(2);
 function arg(name, def) { const i = argv.indexOf('--' + name); return i >= 0 ? (argv[i + 1] || def) : def; }
 const DAYS = parseInt(arg('days', '30'), 10);
 const DRY = !argv.includes('--import');
-const CUTOFF = new Date(Date.now() - DAYS * 86400000).toISOString().slice(0, 10);
+const CUTOFF = new Date(Date.now() - DAYS * 86400000 + 8 * 3600 * 1000).toISOString().slice(0, 10);
 
 function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
 function curl(url, timeout = 20000) {
@@ -181,7 +181,7 @@ async function main() {
       id: news.length + 1, hash: h, title: r.title, link: r.realUrl,
       description: 'Wisers外媒体正文核验：' + r.evidence,
       source_id: r.srcId, source_name: r.source, source_cat: 'cn_mainland', lang: 'CH',
-      pub_date: r.date || new Date().toISOString().slice(0, 10), fetch_date: new Date().toISOString(),
+      pub_date: r.date || new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10), fetch_date: new Date().toISOString(),
       tier: CHB.test(r.title) ? 'B' : 'C', tier_reason: 'Wisers外扩容源·正文核验含创兴银行',
       body_verified: true, body_scope: r.scope, body_verified_at: new Date().toISOString(),
       verified_by: 'body', status: 'active', provenance: 'external_media_scan',
