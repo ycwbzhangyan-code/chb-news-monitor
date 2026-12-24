@@ -29,6 +29,7 @@ jobs:
         run: npm install
 
       - name: Random start delay (07:00-09:00 HKT)
+        if: github.event_name == 'schedule'
         run: |
           # 每天随机落在 07:00–08:40 HKT 之间启动，避免固定整点规律
           MIN=$(( RANDOM % 101 ))
