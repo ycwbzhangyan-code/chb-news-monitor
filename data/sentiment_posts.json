@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:25.620Z",
+    "generated_at": "2026-12-26T10:31:29.008Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 53,
+    "count": 54,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 99,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "89b4615c83d6c74f5f9a66db1e2732dc864e9b4f9e2e559244cb9246f805ebd8",
+      "author_masked": "飞**0",
+      "content": "【话题：简单谈谈创兴银行】似乎不行，有分行职员说申请后还是要到线下KYC和预约差别不大",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#pid-50086651",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:29.008+08:00",
+      "collected_at": "2026-12-26T18:31:29.008+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民指網上申請後仍須線下KYC，與預約無異，質疑便利性。",
+      "reply_suggestion": "多謝你嘅分享。我哋明白大家最關心係開戶流程要行幾多步，網上申請後如需補做身份核實，我哋會檢視通知同預約安排講得夠唔夠清楚，避免客人白行一趟；亦會將你嘅意見轉交相關部門，睇下有冇空間簡化流程。如你願意，可以私訊我哋提供分行同日期，等我哋跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:29.008+08:00"
+    },
     {
       "id": 98,
       "platform": "flyert",
