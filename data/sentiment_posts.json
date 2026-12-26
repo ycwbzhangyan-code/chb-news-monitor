@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:48.391Z",
+    "generated_at": "2026-12-26T10:32:51.929Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 76,
+    "count": 77,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 122,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "543dba49c9294170dde54a4a6d465fdf15113fefc2df20730fc529d90ca58fb2",
+      "author_masked": "浦**痒",
+      "content": "【话题：简单谈谈创兴银行】在港线下开户要预约，虽然官网提供预约，但是分行不一定会认。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#pid-50064068",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:51.928+08:00",
+      "collected_at": "2026-12-26T18:32:51.928+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民指官網預約開戶分行未必認，開戶流程資訊不一致。",
+      "reply_suggestion": "多謝你反映。我哋會檢視官網預約同分行安排係咪一致，並加強前線同事溝通；如你方便，歡迎私訊提供分行同日期，等我哋跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:51.928+08:00"
+    },
     {
       "id": 121,
       "platform": "flyert",
