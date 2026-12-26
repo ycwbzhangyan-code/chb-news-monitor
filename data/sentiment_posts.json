@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:51.748Z",
+    "generated_at": "2026-12-26T10:31:54.688Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 62,
+    "count": 63,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 108,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "f3ff2739cdb330b4b9f7a2f51f2706d4d5c728dde3ab6bbc9e219c66a3ede185",
+      "author_masked": "永**",
+      "content": "【话题：CNID 批核创兴银行信用卡】现在创兴APP可以当天开户成功了吗？之前去APP申请开户次日才回电让去网点，但是只去了一天，就让他取消了",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#pid-53858653",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:54.688+08:00",
+      "collected_at": "2026-12-26T18:31:54.688+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障"
+      ],
+      "one_liner": "網民問創興App能否即日開戶，反映開戶流程慢、要親身到分行。",
+      "reply_suggestion": "多謝你分享經驗。現時App遞交開戶申請後，部分個案需職員跟進核實，未必可以即日完成；我哋會持續檢視流程，希望縮短等候時間。如想了解最新安排，歡迎致電客戶服務熱線查詢。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:54.688+08:00"
+    },
     {
       "id": 107,
       "platform": "flyert",
