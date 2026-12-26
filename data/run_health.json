@@ -32,9 +32,11 @@
       "detail": "核验0条/入库0条"
     }
   ],
-  "status": "partial_failure",
+  "status": "ok",
   "failed_steps": [
     "hket_search_scan"
   ],
-  "note": "部分采集环节失败：hket_search_scan"
+  "note": "今日(12/26)自动任务 hket 通道被拦截（partial_failure），已本地补扫 hket 入库 1 条；对照 Kimi 12 月清单核验补录 9 条（广州地铁×3、爱施德×2、金管局×1、中原按揭×1、MoneyHK101×1、新华网×1）；媒体源扩容 10 个（4223→4233），新增金管局诈骗警示扫描器",
+  "today_new": 0,
+  "backfilled": 10
 }

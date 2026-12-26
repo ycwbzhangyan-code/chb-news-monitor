@@ -1,17 +1,32 @@
 {
-  "run": "2026-12-26T04:04:55.089Z",
-  "days": 7,
+  "run": "2026-12-26T07:53:39.292Z",
+  "days": 5,
   "pages": 4,
   "dry": false,
   "keywords": [
     "創興銀行",
     "創興"
   ],
-  "status": "search_empty",
-  "scanned": 0,
-  "found": 0,
+  "status": "ok",
+  "scanned": 176,
+  "found": 1,
   "ocrHit": 0,
-  "skippedDate": 0,
-  "skippedDup": 0,
-  "items": []
+  "skippedDate": 41,
+  "skippedDup": 1,
+  "items": [
+    {
+      "source": "香港經濟日報·搜尋·創興",
+      "srcId": "s0160",
+      "title": "【美元定存】1年美元定存新高息4.5厘 滙豐相隔半年再加短存至4厘",
+      "url": "https://inews.hket.com/article/4244476/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+      "date": "2026-12-23",
+      "titleHasChb": false,
+      "body": "【美元定存】1年美元定存新高息4.5厘 滙豐相隔半年再加短存至4厘 Hot Talk 撰文： 特約記者：曾桂芬 發布時間： 2026/12/23 16:12 分享： 分享： ▲ 滙豐提早報佳音加存息 摘要 港銀為搶吸美元資金紛紛上調定期存款利率 滙豐大幅調高三個月獎賞錢年息至四厘 市場預期聯儲局明年初將持續加息應對通脹 文內導航 - 點擊跳至： 按圖👇👇👇👇即睇1年美元定存息率比較 花旗料",
+      "hash": "ff4d32c2a9ab952085e0190244c08ed16e547351",
+      "key": "美元定存1年美元定存新高息45厘滙豐相隔半年再加短存至4厘",
+      "scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+      "verified_by": "body",
+      "ocr_kind": ""
+    }
+  ]
 }

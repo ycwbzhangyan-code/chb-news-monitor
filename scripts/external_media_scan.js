@@ -52,6 +52,7 @@ function discover(cfg) {
   const out = [];
   const srcs = cfg.sources.filter(s => s.id && s.id.startsWith('ext_'));
   for (const s of srcs) {
+    if (!s.rss) continue; // crawl_only 等无发现通道的源跳过
     const xml = curl(s.rss, 20000);
     if (!xml) { console.log('  [发现失败] ' + s.name); continue; }
     let n = 0;
@@ -143,14 +144,21 @@ async function main() {
     await sleep(400);
   }
   // 真实 RSS 源：直接核验 RSS 里的创兴条目
+  // 2026-12-26 改进：比较类/排行榜/公告类稿件的标题往往不点名创兴（创兴只出现在正文表格里），
+  // 原先「标题必须含创兴」会把这类稿件整条丢掉。改为：近窗口内 RSS 条目逐条抓正文核验，
+  // 正文（含图片 OCR 兜底）确实含创兴才入库；标题不含创兴但正文命中的标 C 级。
   for (const s of cfg.sources.filter(x => x.id && x.id.startsWith('ext_') && x.access === 'rss')) {
-    const items = rssResolve(s.rss).filter(x => CHB.test(x.title) && !NOISE.test(x.title) && (!x.date || x.date >= CUTOFF));
-    for (const it of items) {
+    const recent = rssResolve(s.rss).filter(x => (!x.date || x.date >= CUTOFF) && !NOISE.test(x.title)).slice(0, 40);
+    for (const it of recent) {
+      const titleHit = CHB.test(it.title);
       const v = verifyBody(it.url);
       if (v) {
         resolved.push({ title: it.title, date: it.date, source: s.name.replace('Wisers外-', ''), srcId: s.id, realUrl: it.url, ...v });
-        console.log('  ★ RSS核验通过 ' + it.title.slice(0, 45));
-      } else unverified.push({ title: it.title, date: it.date, source: s.name.replace('Wisers外-', ''), srcId: s.id, reason: 'body_no_chb', realUrl: it.url });
+        console.log('  ★ RSS核验通过 ' + (titleHit ? '' : '[正文命中] ') + it.title.slice(0, 45));
+      } else if (titleHit) {
+        unverified.push({ title: it.title, date: it.date, source: s.name.replace('Wisers外-', ''), srcId: s.id, reason: 'body_no_chb', realUrl: it.url });
+      }
+      await sleep(250);
     }
   }
   // 其它媒体：GNews 发现到但无法反查真实链接 → 记入待核验

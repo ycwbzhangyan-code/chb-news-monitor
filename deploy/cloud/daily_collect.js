@@ -262,6 +262,21 @@ async function runCloudDailyJob() {
       console.log(`  -> Wisers外扩容源扫描出错（非致命）: ${e.message}`);
     }
 
+    // 2026-12-26 金管局诈骗警示页扫描（12/10 創興銀行偽冒網站即由此渠道补入）
+    console.log('  -> 金管局诈骗警示页扫描...');
+    try {
+      const kout = execFileSync(process.execPath,
+        [path.join(__dirname, '..', '..', 'scripts', 'hkma_fraud_scan.js'), '--days', '14', '--import'],
+        { encoding: 'utf-8', timeout: 120000 });
+      const km = kout.match(/入库新增 (\d+) 条/);
+      if (km) totalNewNews += parseInt(km[1]);
+      recordStep('hkma_fraud_scan', true, `新增${km ? km[1] : '0'}条`);
+      console.log(`     金管局警示扫描入库: ${km ? km[1] : '0'} 条`);
+    } catch (e) {
+      recordStep('hkma_fraud_scan', false, e.message);
+      console.log(`  -> 金管局警示扫描出错（非致命）: ${e.message}`);
+    }
+
     // 记录采集日志
     try { store.addFetchLogs(results); } catch(e) { console.log(`  -> 日志记录失败（非致命）: ${e.message}`); }
 
