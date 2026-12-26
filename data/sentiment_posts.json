@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:33.785Z",
+    "generated_at": "2026-12-26T10:30:37.745Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 37,
+    "count": 38,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 83,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "654473ae4cede137daca57e0071028f4d3efa2406005b1efda9e7936c47e88b0",
+      "author_masked": "j**i",
+      "content": "【话题：有没有内地ID申请了创兴银行信用卡？】迎新罢了，这银行性价比太低，之前存款略有优势。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#pid-53158486",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:37.745+08:00",
+      "collected_at": "2026-12-26T18:30:37.745+08:00",
+      "sentiment": "negative",
+      "negative_score": 45,
+      "tags": [
+        "定存/利率/收費",
+        "市場活動/廣告反饋"
+      ],
+      "one_liner": "網民指創興信用卡僅靠迎新、性價比低，存款優勢亦減弱。",
+      "reply_suggestion": "多謝意見。我哋會檢視信用卡迎新同定存定價嘅競爭力，亦歡迎你分享具體產品期望，等我哋可以改善。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:37.745+08:00"
+    },
     {
       "id": 82,
       "platform": "flyert",
