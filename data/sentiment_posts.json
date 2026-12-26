@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:10.176Z",
+    "generated_at": "2026-12-26T10:32:14.077Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 68,
+    "count": 69,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 114,
+      "platform": "hongkongcard",
+      "external_id": null,
+      "dedup_hash": "e4163aa2409280cd3803fb80267173e9643daa3e993071d2ac6f454e42df4d6c",
+      "author_masked": "P**H",
+      "content": "早三個多星期前係創興銀行申請張Visa普通卡, 批核時間都幾耐下, 都算喇, 我月入一萬月, 銀行有一筆十幾萬的存款, 兩樣都有提供證明俾佢地, 前日收到佢寄來張卡, 一睇之下非常之嬲, 佢地夠膽死批我$13000元信用額, 於是我今日帶埋張卡到佢地的中環總行度, 同佢地講, 我要即時取消張卡(張卡仲未電話確認和簽名), 佢地問我點解要取消張卡呀? 我就答佢你地個Card Centre都離哂譜, 我月入一萬, 居然批我萬三元額(連月薪一倍都無), 佢地依家當我係乞衣呀, 我同自己講, 以後都唔申請呢間垃圾銀行的信用卡.",
+      "url": "https://www.hongkongcard.com/forum/show/1612?page=1#post-1",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:14.077+08:00",
+      "collected_at": "2026-12-26T18:32:14.077+08:00",
+      "sentiment": "negative",
+      "negative_score": 68,
+      "tags": [
+        "其他",
+        "分行服務/排隊",
+        "客服/投訴"
+      ],
+      "one_liner": "網民不滿創興信用卡批核慢、額度僅1.3萬，到總行即場取消並揚言不再申請。",
+      "reply_suggestion": "多謝你嘅意見，我哋明白你對批核時間同信用額度嘅失望。信用卡額度會按申請人整體財務狀況同風險評估而定，未必單睇月薪或存款；我哋會將你嘅個案轉交相關部門跟進，並檢視溝通同處理流程，希望日後做得更好。如你仍想了解額度檢討安排，歡迎隨時同我哋聯絡。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:14.077+08:00"
+    },
     {
       "id": 113,
       "platform": "flyert",
