@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:35.102Z",
+    "generated_at": "2026-12-26T17:59:37.769Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 90,
+    "count": 91,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 136,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "dd777d0bff34406810d79407f6af8b22b4dbee54289b5a8e61552d5d6b4c0a2d",
+      "author_masked": "匿名**",
+      "content": "Title: CNID 批核创兴银行信用卡",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#ugc-e3e46e950454",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:37.769+08:00",
+      "collected_at": "2026-12-27T01:59:37.769+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "網民查詢用內地身份證申請創興信用卡的批核情況，屬一般查詢。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:37.769+08:00"
+    },
     {
       "id": 135,
       "platform": "flyert",
