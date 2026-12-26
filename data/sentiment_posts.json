@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:37.769Z",
+    "generated_at": "2026-12-26T17:59:40.140Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 91,
+    "count": 92,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 137,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "1953c5a6b763cb0c7c50e1924c0127e1c851ea121a9a6a5ac1cb83dfe74461e8",
+      "author_masked": "匿名**",
+      "content": "FLYERT_»_会员说_›_银行卡_›_海外用卡_›_CNID 批核创兴银行信用卡",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#ugc-acb666522758",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:40.140+08:00",
+      "collected_at": "2026-12-27T01:59:40.140+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "網民分享以內地身份證成功批核創興信用卡，屬經驗交流。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:40.140+08:00"
+    },
     {
       "id": 136,
       "platform": "flyert",
