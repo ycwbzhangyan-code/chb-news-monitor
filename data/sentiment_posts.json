@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T18:00:19.004Z",
+    "generated_at": "2026-12-26T18:00:21.792Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 105,
+    "count": 106,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 151,
+      "platform": "google_maps",
+      "external_id": null,
+      "dedup_hash": "f23b3f8328f7416577e548836441375b8c1f741a151b215dba642c7855d6b9f9",
+      "author_masked": "匿名**",
+      "content": "Chong Hing Bank",
+      "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C%E5%B0%96%E6%B2%99%E5%92%80%E5%88%86%E8%A1%8C/@22.29964,114.173253,17z/data=!4m5!3m4!1s0x0:0x49c66f98756ea825!8m2!3d22.29964!4d114.173253?hl=zh-TW#ugc-5eee717add5c",
+      "lang": "zh-HK",
+      "is_ugc": false,
+      "posted_at": "2026-12-27T02:00:21.792+08:00",
+      "collected_at": "2026-12-27T02:00:21.792+08:00",
+      "sentiment": "neutral",
+      "negative_score": 10,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "僅輸入銀行名稱，無實質點評內容，不構成輿情。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T02:00:21.792+08:00"
+    },
     {
       "id": 150,
       "platform": "hongkongcard",
