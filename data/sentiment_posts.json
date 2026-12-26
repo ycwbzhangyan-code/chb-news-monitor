@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T08:41:19.676Z",
+    "generated_at": "2026-12-26T08:41:44.557Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 25,
+    "count": 26,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 71,
+      "platform": "manual",
+      "external_id": null,
+      "dedup_hash": "f65f22cb274a98ef8de9e9d38b031ecdb095604549c4ec0c008515dfc4ca00a2",
+      "author_masked": "匿名**",
+      "content": "請教，德輔道西341號，創興銀行督x， 之後的是什麼字？",
+      "url": "https://www.threads.com/@kc.wong.hk/post/De6rdHwGMDB?xmt=AQG0N7M7VpYEVitn9_trqy2rsEZswUKTn7Y1EOiM5iINhg",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T16:41:44.557+08:00",
+      "collected_at": "2026-12-26T16:41:44.557+08:00",
+      "sentiment": "neutral",
+      "negative_score": 20,
+      "tags": [
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民查詢德輔道西分行名稱中「督」字後的字，屬一般查詢。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T16:41:44.557+08:00"
+    },
     {
       "id": 70,
       "platform": "manual",
