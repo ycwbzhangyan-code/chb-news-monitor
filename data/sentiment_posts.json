@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:30.474Z",
+    "generated_at": "2026-12-26T10:30:33.785Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 36,
+    "count": 37,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 82,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "27272cde8cff99aa8284fc5897a56fcf93ee7e4948bdd003f49bca87dd5d1409",
+      "author_masked": "h**n",
+      "content": "有没有内地ID成功申请香港创兴信用卡的？这个卡看起来也很不错啊！apple pay消费8000有7%的回赠，也不算低了，虽然还比不上信银。不知道是不是因为这个银行太冷门阴间，开户也不容易，信用卡批卡的门槛不确定得放多少砖，没有太大的好处，所以就没有人想尝试的？大家都感觉没啥必要，没有长期的活动，只是拿来刷迎新优惠，所以就不想申请？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#pid-53158480",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:33.785+08:00",
+      "collected_at": "2026-12-26T18:30:33.785+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "市場活動/廣告反饋",
+        "其他"
+      ],
+      "one_liner": "內地客問創興信用卡批卡門檻，質疑銀行冷門、開戶難、活動短。",
+      "reply_suggestion": "多謝查詢。創興信用卡歡迎不同地區客戶申請，批核會按個別情況評估，建議直接聯絡客戶服務了解所需文件同流程；我哋亦會持續檢視迎新同長期優惠，令客戶有更多著數。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:33.785+08:00"
+    },
     {
       "id": 81,
       "platform": "flyert",
