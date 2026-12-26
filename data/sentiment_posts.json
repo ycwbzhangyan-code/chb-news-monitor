@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:17.759Z",
+    "generated_at": "2026-12-26T10:31:22.465Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 51,
+    "count": 52,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 97,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "f654823f628772b982d6863c9fa9a1a4c418a761eebc5abf9c23ba02384a3e39",
+      "author_masked": "c**m",
+      "content": "【话题：简单谈谈创兴银行】创兴15的不算贵 南阳收50基本上类似叫人家吃是翔的收手续费的嘴脸 其实小行ATM稀少 更应该给出取现优惠 这两家都是老年人很多 HK年轻人更热衷大行和本地银行",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#pid-50066973",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:22.465+08:00",
+      "collected_at": "2026-12-26T18:31:22.465+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "定存/利率/收費",
+        "分行服務/排隊",
+        "其他"
+      ],
+      "one_liner": "網民批創興收費高、ATM少，指小行應給取現優惠。",
+      "reply_suggestion": "多謝意見。我哋會檢視跨行提款同手續費安排，並研究為客戶提供更多取現優惠；同時會持續增加ATM及分行網絡覆蓋，方便長者同各區客戶使用。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:22.465+08:00"
+    },
     {
       "id": 96,
       "platform": "flyert",
