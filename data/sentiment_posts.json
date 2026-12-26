@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:19.074Z",
+    "generated_at": "2026-12-26T10:30:22.479Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 32,
+    "count": 33,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 78,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "2317f073ce3524b859579d60d8ccc168abdee2ecc18b8df12edac304641a2506",
+      "author_masked": "j**i",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】是，开户恶心坏了。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-1939746b",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:22.479+08:00",
+      "collected_at": "2026-12-26T18:30:22.479+08:00",
+      "sentiment": "negative",
+      "negative_score": 62,
+      "tags": [
+        "開戶/KYC門檻",
+        "客服/投訴"
+      ],
+      "one_liner": "網民批創興開戶體驗差，並質疑信用卡申請門檻。",
+      "reply_suggestion": "多謝你嘅意見，我哋好重視開戶同申請流程嘅體驗。可否透過私訊提供分行同日期等資料，等我哋跟進返邊個環節出咗問題，再盡快改善？",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:22.479+08:00"
+    },
     {
       "id": 77,
       "platform": "flyert",
