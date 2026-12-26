@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:59.731Z",
+    "generated_at": "2026-12-26T10:33:02.818Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 79,
+    "count": 80,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 125,
+      "platform": "google_maps",
+      "external_id": null,
+      "dedup_hash": "b44ba91c750eae7f60d96142549bbab5948a7997215fa418c5ccb2d70442d798",
+      "author_masked": "C**T",
+      "content": "【創興銀行荃灣分行 Google 評論】銀行又舊又霉掉漆非常污糟，牆身也有黑黑的致癌霉菌，只有見客室天花正常乾淨，入錢機又冇，5個櫃位2服務員，每次等很久 在香港現今也有這樣污糟的銀行，基本翻新清潔也節省，很少見",
+      "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C/@22.369154,114.117496,17z/data=!4m6!3m5!1s0x3403f8ecf5d306f5:0x28de1e6c8d2f82e8!8m2!3d22.369114!4d114.11733!16s%2Fg%2F1tdq85gv?hl=zh-TW#review-ChunMT",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:33:02.818+08:00",
+      "collected_at": "2026-12-26T18:33:02.818+08:00",
+      "sentiment": "negative",
+      "negative_score": 68,
+      "tags": [
+        "分行服務/排隊",
+        "其他"
+      ],
+      "one_liner": "荃灣分行環境殘舊發霉、櫃位人手不足，網民批等得耐又污糟。",
+      "reply_suggestion": "多謝你反映荃灣分行嘅情況，我哋好重視。已即時轉交物業管理同分行團隊跟進牆身霉菌同清潔翻新，並檢視櫃位人手安排同入錢機配置，盡快改善等候時間同環境衛生。方便嘅話可透過客戶服務熱線或電郵留低聯絡方法，我哋會直接跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:33:02.818+08:00"
+    },
     {
       "id": 124,
       "platform": "hongkongcard",
