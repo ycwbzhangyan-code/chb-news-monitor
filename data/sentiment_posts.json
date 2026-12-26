@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:11.005Z",
+    "generated_at": "2026-12-26T10:31:14.492Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 49,
+    "count": 50,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 95,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "6d2ad6eff4b89c7ccd09c5e33e1a51dc2b2ae5f00008f3b82a07251e88c724c3",
+      "author_masked": "浦**痒",
+      "content": "内地人在创兴银行开户比渣打困难一些，也大可能会经受保险推销的连番轰炸。当时开户花了四个多小时，看到这几天在创兴流动理财上似乎可以线上开户了，心里有点复杂。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#post-1a",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:14.492+08:00",
+      "collected_at": "2026-12-26T18:31:14.492+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "市場活動/廣告反饋",
+        "網銀/App故障"
+      ],
+      "one_liner": "內地客指創興開戶較渣打難、耗逾四小時兼被保險推銷，對線上開戶心情複雜。",
+      "reply_suggestion": "多謝分享親身經歷。我們留意到內地客戶開戶流程及等候時間仍有改善空間，會檢視分行安排與產品推介的溝通方式，並持續優化流動理財的線上開戶體驗；如有具體個案，歡迎透過客戶服務熱線與我們聯絡跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:14.492+08:00"
+    },
     {
       "id": 94,
       "platform": "flyert",
