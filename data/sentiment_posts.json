@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:14.873Z",
+    "generated_at": "2026-12-26T17:59:17.061Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 82,
+    "count": 83,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 128,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "839f021d083ff0a8ff9cc4fb1cd28e643865236ec29592a91de4d4d5a558f9e3",
+      "author_masked": "匿名**",
+      "content": "FLYERT_»_会员说_›_银行卡_›_海外用卡_›_有没有内地ID申请了创兴银行信用卡？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#ugc-fab2f461a225",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:17.061+08:00",
+      "collected_at": "2026-12-27T01:59:17.061+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民在論壇問內地身份證能否申請創興信用卡，屬查詢非投訴。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:17.061+08:00"
+    },
     {
       "id": 127,
       "platform": "flyert",
