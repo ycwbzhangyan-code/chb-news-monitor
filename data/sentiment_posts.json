@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:22.479Z",
+    "generated_at": "2026-12-26T10:30:24.994Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 33,
+    "count": 34,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 79,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "668f7717c89d96af77fc49396e2c8a78bd31f8bce952cc94c19fe55a06af4d6f",
+      "author_masked": "P**e",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】這卡面有點上世紀的感覺",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-3246776",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:24.993+08:00",
+      "collected_at": "2026-12-26T18:30:24.993+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "市場活動/廣告反饋"
+      ],
+      "one_liner": "網民調侃創興信用卡卡面設計過時，屬外觀吐槽非服務投訴。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:24.993+08:00"
+    },
     {
       "id": 78,
       "platform": "flyert",
