@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:40.785Z",
+    "generated_at": "2026-12-26T10:30:44.213Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 39,
+    "count": 40,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 85,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "9435fc6f6ccb99ef9ffa2a143db35e22ae012575f0df1b58a385b91b61ede144",
+      "author_masked": "K**a",
+      "content": "【话题：有没有内地ID申请了创兴银行信用卡？】这家账户都不好开",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#pid-53159733",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:44.213+08:00",
+      "collected_at": "2026-12-26T18:30:44.213+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "網民指創興開戶門檻高，內地客難申請信用卡。",
+      "reply_suggestion": "多謝你嘅分享。創興銀行一直按監管要求做好客戶盡職審查，內地客戶開戶及信用卡申請會因應個人情況同文件齊備程度而有唔同安排。如果你方便，歡迎透過私訊提供更多詳情，等我哋同事跟進了解，睇下有咩可以幫到你。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:44.213+08:00"
+    },
     {
       "id": 84,
       "platform": "flyert",
