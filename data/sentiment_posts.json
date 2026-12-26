@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:46.332Z",
+    "generated_at": "2026-12-26T10:31:48.836Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 60,
+    "count": 61,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 106,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "01e955e21b2e0e303ca320e815eb943a6ecd79c47625394dc91f0b36e8e233ac",
+      "author_masked": "j**i",
+      "content": "之前去开了创兴银行，顺便咨询了內地居民办理创兴信用卡，RM 表示欢迎申请，提交：1. 中国身份证 2. 港澳通行证，并填写好申请表后如果需要补材料会通过 SMS 或电子邮件联系，在网上提交材料就行。问及门槛，表示不存款也可以申请，审批权在信用卡部门，可以先申请。于是申请了一张，前几天刷 eBanking 的时候发现已经批准了，额度数万。创兴 VISA 信用卡可以加入到 Apple Pay，也支持 Google Pay。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#post-1a",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:48.836+08:00",
+      "collected_at": "2026-12-26T18:31:48.836+08:00",
+      "sentiment": "positive",
+      "negative_score": 8,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障"
+      ],
+      "one_liner": "網民分享內地居民成功申請創興信用卡，門檻寬鬆、額度數萬，體驗正面。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:48.836+08:00"
+    },
     {
       "id": 105,
       "platform": "flyert",
