@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:33.115Z",
+    "generated_at": "2026-12-26T10:32:48.391Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 75,
+    "count": 76,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 121,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "419361e3e80249437dc069acec42a7bb7a7b6aada81eb6034b078449f594c07b",
+      "author_masked": "h**n",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】听别人说只要十万定存三个月就可以了，和招商永隆一样？不过没啥人申请？户口难开，信用卡也没啥特色？感觉还好啊！不过对我来说门槛还是高了点！不然全部申请一遍！",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#pid-15638",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:48.391+08:00",
+      "collected_at": "2026-12-26T18:32:48.391+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "定存/利率/收費",
+        "其他"
+      ],
+      "one_liner": "網民討論創興信用卡十萬定存門檻，認為門檻偏高但整體評價中性。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:48.391+08:00"
+    },
     {
       "id": 120,
       "platform": "google_maps",
