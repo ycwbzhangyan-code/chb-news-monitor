@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:15.828Z",
+    "generated_at": "2026-12-26T10:30:19.074Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 31,
+    "count": 32,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 77,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "8d0f0de5c51bb857fe4803d95290880a48cf993f94a3333d1138dc6cd6183736",
+      "author_masked": "m**7",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】一分錢沒存就下了全家桶.最難的反而是開戶",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-3299060",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:19.074+08:00",
+      "collected_at": "2026-12-26T18:30:19.074+08:00",
+      "sentiment": "positive",
+      "negative_score": 8,
+      "tags": [
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民稱零存款獲批創興全家桶信用卡，反而開戶最難。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:19.074+08:00"
+    },
     {
       "id": 76,
       "platform": "flyert",
