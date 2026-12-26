@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:05.075Z",
+    "generated_at": "2026-12-26T10:31:07.622Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 47,
+    "count": 48,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 93,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "8535ac4183770e6e81af2b6d17c8c8c7b807ee5b5a9aff57976921155c15f252",
+      "author_masked": "s**u",
+      "content": "【话题：香港创兴银行APP更新】终于像个银行样子…",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#pid-51530960",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:07.622+08:00",
+      "collected_at": "2026-12-26T18:31:07.622+08:00",
+      "sentiment": "positive",
+      "negative_score": 8,
+      "tags": [
+        "網銀/App故障"
+      ],
+      "one_liner": "網民讚創興App更新後介面終似銀行，屬正面反饋。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:07.622+08:00"
+    },
     {
       "id": 92,
       "platform": "flyert",
