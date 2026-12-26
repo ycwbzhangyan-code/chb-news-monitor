@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T18:00:04.470Z",
+    "generated_at": "2026-12-26T18:00:07.499Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 101,
+    "count": 102,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 147,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "6a94915d5ad5243ba90e881f6b31b467c9a50e350efa92929ab2cc3c58174ae6",
+      "author_masked": "匿名**",
+      "content": "第二，越秀金融控股有限公司是创兴银行的唯一股东。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4598685#ugc-84d7280e0cce",
+      "lang": "zh-HK",
+      "is_ugc": false,
+      "posted_at": "2026-12-27T02:00:07.499+08:00",
+      "collected_at": "2026-12-27T02:00:07.499+08:00",
+      "sentiment": "neutral",
+      "negative_score": 10,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "內容為股權結構陳述，非網民點評，與輿情無關。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T02:00:07.499+08:00"
+    },
     {
       "id": 146,
       "platform": "flyert",
