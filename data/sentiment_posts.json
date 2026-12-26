@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:56.228Z",
+    "generated_at": "2026-12-26T10:30:59.393Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 44,
+    "count": 45,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 90,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "7575d36450770ff5cca3c3218dc1a02d812de385564fd7f5cee39f85f1258351",
+      "author_masked": "h**n",
+      "content": "【香港创兴银行APP更新】这个银行之前让我觉得很奇葩的一点就是线上预约开户可以选择护照，线下只能身份证，但是因为预约的证件是护照，改成身份证需要几个工作日，所以我绑定了WeChat，但是解绑之后就不能再绑定了，然后其他人不用被强制修改成身份证，但是我被强制了，真是搞不明白。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#post-1d",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:59.393+08:00",
+      "collected_at": "2026-12-26T18:30:59.393+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障",
+        "客服/投訴"
+      ],
+      "one_liner": "網民投訴線上線下開戶證件要求不一，改證件要等數日，解綁WeChat後無法再綁。",
+      "reply_suggestion": "多謝你詳細反映，線上線下證件要求唔一致、改資料要等幾個工作日，加上解綁後綁唔返WeChat，確實會令人好困擾。我哋會將個案轉交開戶及數碼渠道團隊跟進，並檢視預約流程同綁定機制有冇改善空間；方便嘅話可以透過私訊提供參考編號，等我哋盡快幫你處理。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:59.393+08:00"
+    },
     {
       "id": 89,
       "platform": "flyert",
