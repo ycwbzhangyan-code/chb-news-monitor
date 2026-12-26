@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:29:45.428Z",
+    "generated_at": "2026-12-26T10:30:13.219Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 29,
+    "count": 30,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 75,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "76d3f05145715a83a667c09f4ad215f35c15fa82b265ae4451314c04541af711",
+      "author_masked": "羊**跑",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】开户不好开呀",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-1854489",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:13.219+08:00",
+      "collected_at": "2026-12-26T18:30:13.219+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民指創興開戶門檻高、唔易開，屬一般負面體驗分享。",
+      "reply_suggestion": "多謝你嘅分享。開戶要求會因應客戶情況同監管規定而有唔同，我哋明白流程可能令人覺得麻煩。方便嘅話可以私訊我哋講多啲細節，等我哋幫你睇吓有咩安排可以順暢啲。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:13.219+08:00"
+    },
     {
       "id": 74,
       "platform": "google_maps",
