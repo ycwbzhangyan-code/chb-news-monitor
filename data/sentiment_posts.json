@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:35.671Z",
+    "generated_at": "2026-12-26T10:31:38.473Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 56,
+    "count": 57,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 102,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "54455cdc88e844bd9e7d947eeb55ba437033ab8c2e1ee0fac599be68869ef604",
+      "author_masked": "h**n",
+      "content": "对于创兴银行而言，没有可以ATM存现钞的，整个香港都没有。连门口保安都说创兴银行是小银行来的。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#post-1c",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:38.473+08:00",
+      "collected_at": "2026-12-26T18:31:38.473+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "分行服務/排隊",
+        "其他"
+      ],
+      "one_liner": "網民指創興全港無ATM存現鈔，保安更稱「小銀行」，觀感受損。",
+      "reply_suggestion": "多謝你嘅意見。我哋會檢視現鈔存入渠道嘅安排，並加強前線同事同保安嘅溝通培訓，避免引起誤會。如需協助，歡迎致電客戶服務熱線或到分行查詢。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:38.473+08:00"
+    },
     {
       "id": 101,
       "platform": "flyert",
