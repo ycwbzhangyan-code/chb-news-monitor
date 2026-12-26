@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T08:58:24.650Z",
+    "generated_at": "2026-12-26T09:01:17.580Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 27,
+    "count": 28,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 73,
+      "platform": "manual",
+      "external_id": null,
+      "dedup_hash": "80307c6b0c4224f6bce64d8f484b14049472ed27f42e9c8c72194b67860608dc",
+      "author_masked": "匿名**",
+      "content": "星期六朝早八點\n瞓到自然醒\n爬起身飲杯啡\n開 LinkedIn 碌吓。\n創興請 研究中心主管 (Head of Research Centre)！\n以為自己眼花\n洗咗個面再睇多次個 Requirements\n哇！\n要求：至少 20 年以上\n經濟或行業分析經驗\n仲要 10 年以上做 Head！\n最好有 PhD 博士學位\n同計量經濟學背景！\n靠 LinkedIn 出個 Post\n去等運到？\nElvis，真係發夢冇咁早！\n呢啲 C-level 或者 Head 級嘅\n候選人\n平時日理千萬機\n邊有閒情逸致自己上 Job portal\n慢慢填 Form 㩒 Apply？\n就算真係有\nHR 收到份 CV 都分分鐘\n係啲九唔搭八嘅人亂投\n講緊 20 年經驗\n做過 10 年 Head 嘅 Macro 專家\n喺外資 iBank 或者 MA\n都已經係 Chief Economist 啦！\n跳槽入去創興銀行？\nElvis 係咪對自己間 Bank 喺\n職場嘅吸引力有咩深層誤解？",
+      "url": "https://www.threads.com/@insightspotato/post/DbMf2GhEqtq?xmt=AQG0N7M7VpYEVitn9_trqy2rsEZswUKTn7Y1EOiM5iINhg",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T17:01:17.580+08:00",
+      "collected_at": "2026-12-26T17:01:17.580+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "企業銀行/僱主品牌",
+        "其他"
+      ],
+      "one_liner": "網民質疑創興以LinkedIn招聘研究主管門檻過高、吸引力不足。",
+      "reply_suggestion": "多謝留意我哋嘅招聘資訊。Head of Research Centre 屬專業領導崗位，我哋會透過多渠道物色合適人選，包括獵頭及業界網絡，LinkedIn 只係其中一個曝光渠道。我哋亦會檢視招聘訊息嘅表述，令市場更清楚我哋對研究業務發展嘅投入同定位。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T17:01:17.580+08:00"
+    },
     {
       "id": 72,
       "platform": "manual",
