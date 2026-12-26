@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:07.117Z",
+    "generated_at": "2026-12-26T10:32:10.176Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 67,
+    "count": 68,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 113,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "2c6219303b4dca8752a6f112a43135c693bdb2797fa870343948dbb868f589e9",
+      "author_masked": "j**i",
+      "content": "【香港银行不能开户】越秀银行（创兴）：非理财客户费用高，网点少可替代性强，没啥特点毫无开户欲望",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4598685#pid-53858600",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:10.175+08:00",
+      "collected_at": "2026-12-26T18:32:10.175+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "定存/利率/收費",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民批創興非理財客收費高、網點少、無特色，無開戶意欲。",
+      "reply_suggestion": "多謝意見。我哋明白客戶關心收費同分行便利，會持續檢視服務組合及網點安排；如方便可私訊了解你嘅具體需要，等我哋同事跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:10.175+08:00"
+    },
     {
       "id": 112,
       "platform": "flyert",
