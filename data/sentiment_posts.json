@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:30.828Z",
+    "generated_at": "2026-12-26T10:32:33.115Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 74,
+    "count": 75,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 120,
+      "platform": "google_maps",
+      "external_id": null,
+      "dedup_hash": "848ee74efc3305cb168f9878061b57ecf52786d268b98757de604d9098a50e70",
+      "author_masked": "謝**",
+      "content": "【創興銀行荃灣分行 Google 評論】唔多人， 服務良好。",
+      "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C/@22.369154,114.117496,17z/data=!4m6!3m5!1s0x3403f8ecf5d306f5:0x28de1e6c8d2f82e8!8m2!3d22.369114!4d114.11733!16s%2Fg%2F1tdq85gv?hl=zh-TW#review-谢智杰",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:33.115+08:00",
+      "collected_at": "2026-12-26T18:32:33.115+08:00",
+      "sentiment": "positive",
+      "negative_score": 5,
+      "tags": [
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民讚荃灣分行人流少、服務良好。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:33.115+08:00"
+    },
     {
       "id": 119,
       "platform": "google_maps",
