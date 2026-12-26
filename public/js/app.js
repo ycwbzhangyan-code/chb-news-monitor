@@ -15,6 +15,7 @@ document.querySelectorAll('.nav-link').forEach(link => {
     if (view === 'stats') loadStats();
     if (view === 'wiser') loadWiser(1);
     if (view === 'targetmedia') loadTargetMedia(1);
+    if (view === 'sentiment') loadSentiment();
   });
 });
 
@@ -738,3 +739,88 @@ document.getElementById('btn-refresh').addEventListener('click', runFetch);
 // 初始加载
 loadLatestReport();
 loadSystemStatus();
+
+// ===== 网民舆情看板（与新闻看板独立）=====
+const SENT_LABEL = { critical: '严重预警', negative: '负面', neutral: '中性', positive: '正面', pending: '待分析' };
+const SENT_STATUS = { pending: '待评估', escalated: '需回应/转交', responded: '已回应', archived: '已归档' };
+const SENT_PLAT = { instagram: 'Instagram', facebook: 'Facebook', baby_kingdom: '亲子王国',
+  xiaohongshu: '小红书', threads: 'Threads', x: 'X', lihkg: '连登', discuss: '讨论区',
+  linkedin: 'LinkedIn', wechat: '微信', manual: '人工补录' };
+let SENT_ITEMS = [];
+
+async function loadSentiment() {
+  const params = new URLSearchParams({ limit: 150 });
+  const plat = document.getElementById('sent-platform')?.value;
+  const sent = document.getElementById('sentiment')?.value;
+  const st = document.getElementById('sent-status')?.value;
+  const q = document.getElementById('sent-q')?.value.trim();
+  const ugc = document.getElementById('sent-ugconly')?.checked;
+  if (plat) params.set('platform', plat);
+  if (sent) params.set('sentiment', sent);
+  if (st) params.set('status', st);
+  if (q) params.set('q', q);
+  if (ugc) params.set('ugcOnly', '1');
+
+  try {
+    const [statsResp, listResp] = await Promise.all([
+      fetch('/api/sentiment/stats'), fetch('/api/sentiment/list?' + params.toString())
+    ]);
+    const stats = await statsResp.json();
+    const data = await listResp.json();
+    document.getElementById('sent-kpi-total').textContent = stats.total ?? 0;
+    document.getElementById('sent-kpi-neg').textContent = `${stats.negative ?? 0} / ${stats.critical ?? 0}`;
+    document.getElementById('sent-kpi-ocr').textContent = stats.ocr_hits ?? 0;
+    document.getElementById('sent-kpi-today').textContent = stats.today ?? 0;
+    document.getElementById('sent-meta').textContent = `显示 ${data.total} 条 · 更新于 ${stats.generated_at ? stats.generated_at.slice(0, 16).replace('T', ' ') : '-'}`;
+
+    const sel = document.getElementById('sent-platform');
+    if (sel && sel.options.length <= 1) {
+      sel.innerHTML = '<option value="">全部平台</option>' + Object.entries(stats.platforms || {})
+        .map(([k, v]) => `<option value="${escapeHtml(k)}">${escapeHtml(SENT_PLAT[k] || k)} (${v})</option>`).join('');
+      sel.value = plat || '';
+    }
+
+    SENT_ITEMS = data.items || [];
+    const el = document.getElementById('sentiment-list');
+    if (!SENT_ITEMS.length) { el.innerHTML = '<div class="loading">暂无符合条件的舆情</div>'; return; }
+    el.innerHTML = SENT_ITEMS.map(r => {
+      const cls = r.sentiment === 'critical' ? 'crit' : (r.sentiment === 'negative' ? 'neg' : '');
+      const isOcr = String(r.content || '').includes('[圖片OCR命中品牌]');
+      const content = String(r.content || '').replace('[圖片OCR命中品牌]', '').trim();
+      return `<div class="sent-post ${cls}">
+        <div class="sent-meta-row">
+          <span class="sent-chip sent-${escapeHtml(r.sentiment || 'pending')}">${SENT_LABEL[r.sentiment] || '待分析'}</span>
+          <span>${escapeHtml(SENT_PLAT[r.platform] || r.platform)}</span>
+          <span>${escapeHtml(r.author_masked || '匿名')}</span>
+          <span>${r.posted_at ? r.posted_at.slice(0, 16).replace('T', ' ') : ''}</span>
+          <span class="sent-score">烈度 ${r.negative_score || 0}
+            <span class="sent-score-bar"><i style="width:${Math.min(100, r.negative_score || 0)}%"></i></span></span>
+          <span class="sent-chip sent-pending">${SENT_STATUS[r.status] || r.status || '待评估'}</span>
+          ${isOcr ? '<span class="sent-chip sent-ocr">图片OCR命中</span>' : ''}
+          ${r.is_ugc === false ? '<span class="sent-chip sent-official">官方/非UGC</span>' : ''}
+          ${r.url ? `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">查看原帖 ↗</a>` : ''}
+        </div>
+        <div class="sent-content">${escapeHtml(content)}</div>
+        ${r.one_liner ? `<div class="sent-oneliner"><b>一句话总结：</b>${escapeHtml(r.one_liner)}</div>` : ''}
+        ${r.reply_suggestion ? `<div class="sent-reply"><b>回应口径建议：</b>${escapeHtml(r.reply_suggestion)}</div>` : ''}
+        <div class="sent-tags">${(r.tags || []).map(t => `<span class="sent-tag">${escapeHtml(t)}</span>`).join('')}</div>
+      </div>`;
+    }).join('');
+  } catch (e) {
+    console.error('加载舆情失败', e);
+    document.getElementById('sentiment-list').innerHTML = '<div class="loading">加载失败，请刷新重试</div>';
+  }
+}
+
+function exportSentimentCSV() {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const cols = [['平台', 'platform'], ['脱敏昵称', 'author_masked'], ['情绪', 'sentiment'],
+    ['负面烈度', 'negative_score'], ['业务标签', 'tags'], ['一句话总结', 'one_liner'],
+    ['回应口径', 'reply_suggestion'], ['状态', 'status'], ['原文', 'content'],
+    ['原帖链接', 'url'], ['发布时间', 'posted_at']];
+  const lines = [cols.map(c => q(c[0])).join(',')].concat(
+    SENT_ITEMS.map(r => cols.map(c => q(Array.isArray(r[c[1]]) ? r[c[1]].join('、') : r[c[1]])).join(',')));
+  const blob = new Blob(['\uFEFF' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = 'chb_sentiment_posts.csv'; a.click();
+}

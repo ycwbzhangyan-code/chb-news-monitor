@@ -573,3 +573,35 @@ body { font-family: var(--ff); background: var(--c-bg); color: var(--c-text); li
   .allnews-table { font-size: 11px; }
   body { background: #fff !important; }
 }
+
+/* ===== 网民舆情看板 ===== */
+.nav-sentiment { background: rgba(255,255,255,0.16); border-radius: 6px; font-weight: 600; }
+.nav-sentiment.active { background: #fff; color: var(--c-primary); }
+.sentiment-sub { font-size: 13px; font-weight: 400; color: var(--c-muted); margin-left: 8px; }
+.sent-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 16px; }
+.sent-filters .search-input { width: 220px; }
+.sent-meta { font-size: 12px; color: var(--c-muted); margin-left: auto; }
+.btn-secondary { padding: 8px 14px; border: 1px solid var(--c-border); background: #fff; color: var(--c-text); border-radius: 6px; cursor: pointer; font-size: 13px; }
+.btn-secondary:hover { background: var(--c-bg); }
+.sent-list { display: flex; flex-direction: column; gap: 12px; }
+.sent-post { background: var(--c-card-bg); border: 1px solid var(--c-border); border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow-sm); }
+.sent-post.crit { border-left: 4px solid var(--c-a); }
+.sent-post.neg { border-left: 4px solid #d97706; }
+.sent-meta-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 12px; color: var(--c-muted); margin-bottom: 8px; }
+.sent-chip { padding: 2px 8px; border-radius: 5px; font-weight: 600; font-size: 11px; }
+.sent-critical { background: var(--c-a-bg); color: var(--c-a); }
+.sent-negative { background: #fff7ed; color: #b45309; }
+.sent-neutral { background: var(--c-b-bg); color: var(--c-b); }
+.sent-positive { background: #ecfdf3; color: #067647; }
+.sent-pending { background: #f3f4f6; color: #6b7280; }
+.sent-ocr { background: #eef2ff; color: #4338ca; }
+.sent-official { background: #f3f4f6; color: #6b7280; }
+.sent-content { font-size: 14px; white-space: pre-wrap; word-break: break-word; margin-bottom: 8px; }
+.sent-oneliner { background: #f8fafc; border-radius: 6px; padding: 7px 10px; font-size: 13px; color: #374151; margin-bottom: 6px; }
+.sent-reply { background: #ecfdf3; border-radius: 6px; padding: 7px 10px; font-size: 12.5px; color: #065f46; margin-bottom: 6px; }
+.sent-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 6px; }
+.sent-tag { background: #eef2ff; color: #3538cd; border-radius: 4px; padding: 1px 7px; font-size: 11px; }
+.sent-score { font-weight: 600; }
+.sent-score-bar { display: inline-block; width: 60px; height: 5px; background: #e5e7eb; border-radius: 3px; vertical-align: middle; margin-left: 4px; overflow: hidden; }
+.sent-score-bar > i { display: block; height: 100%; background: var(--c-a); }
+.sent-post a { font-size: 12px; margin-left: auto; }

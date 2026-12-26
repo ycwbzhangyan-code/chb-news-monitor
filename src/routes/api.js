@@ -502,4 +502,56 @@ router.get('/target-media/list', (req, res) => {
   } catch (e) { res.status(500).json({ error: e.message }); }
 });
 
+// ===== 网民舆情看板（与传统新闻分库分板，数据由 scripts/sync_sentiment.js 同步）=====
+const SENTIMENT_FILE = path.join(__dirname, '..', '..', 'data', 'sentiment_posts.json');
+function loadSentiment() {
+  if (!fs.existsSync(SENTIMENT_FILE)) return { meta: null, items: [] };
+  try { return JSON.parse(fs.readFileSync(SENTIMENT_FILE, 'utf-8')); }
+  catch (e) { return { meta: null, items: [] }; }
+}
+
+router.get('/sentiment/stats', (req, res) => {
+  const items = loadSentiment().items;
+  const dist = {}, platforms = {}, tags = {};
+  let today = 0, ocrHits = 0, ugc = 0;
+  const todayHKT = new Date(Date.now() + 8 * 3600 * 1000).toISOString().slice(0, 10);
+  for (const p of items) {
+    dist[p.sentiment || 'pending'] = (dist[p.sentiment || 'pending'] || 0) + 1;
+    platforms[p.platform || 'manual'] = (platforms[p.platform || 'manual'] || 0) + 1;
+    for (const t of (p.tags || [])) tags[t] = (tags[t] || 0) + 1;
+    if ((p.collected_at || '').slice(0, 10) === todayHKT) today++;
+    if (String(p.content || '').includes('[圖片OCR命中品牌]')) ocrHits++;
+    if (p.is_ugc !== false) ugc++;
+  }
+  const negative = (dist.negative || 0) + (dist.critical || 0);
+  res.json({
+    total: items.length, today, negative, critical: dist.critical || 0,
+    negative_ratio: items.length ? +(negative / items.length * 100).toFixed(1) : 0,
+    ocr_hits: ocrHits, ugc,
+    sentiment_dist: dist, platforms,
+    tags: Object.entries(tags).sort((a, b) => b[1] - a[1]).slice(0, 12).map(([tag, n]) => ({ tag, n })),
+    generated_at: loadSentiment().meta?.generated_at || null,
+  });
+});
+
+router.get('/sentiment/list', (req, res) => {
+  const { platform, sentiment, status, q, ugcOnly, limit } = req.query;
+  let items = loadSentiment().items.slice();
+  if (platform) items = items.filter(x => x.platform === platform);
+  if (sentiment) items = items.filter(x => x.sentiment === sentiment);
+  if (status) items = items.filter(x => x.status === status);
+  if (ugcOnly === '1') items = items.filter(x => x.is_ugc !== false);
+  if (q) {
+    const k = String(q).toLowerCase();
+    items = items.filter(x => String(x.content || '').toLowerCase().includes(k)
+      || String(x.one_liner || '').toLowerCase().includes(k));
+  }
+  items.sort((a, b) =>
+    (b.sentiment === 'critical') - (a.sentiment === 'critical')
+    || (b.negative_score || 0) - (a.negative_score || 0)
+    || String(b.collected_at || '').localeCompare(String(a.collected_at || '')));
+  const cap = Math.min(parseInt(limit) || 100, 300);
+  res.json({ total: items.length, items: items.slice(0, cap) });
+});
+
 module.exports = router;
