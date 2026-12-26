@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:59.393Z",
+    "generated_at": "2026-12-26T10:31:02.084Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 45,
+    "count": 46,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 91,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "d584f4099ba997bc8021bd3f22d2ea29b18a2f5bb281654fe940e38be686dd61",
+      "author_masked": "h**n",
+      "content": "【香港创兴银行APP更新】我自己的多币种账户一分钱都没有存，然后半年不用就被休眠了，好像客服说只要不是储蓄户口不用就不会收到影响，而且还能自己在APP主动解除休眠，不过之前开了只是为了薅羊毛。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#post-1e",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:02.084+08:00",
+      "collected_at": "2026-12-26T18:31:02.084+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "網銀/App故障",
+        "客服/投訴",
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民指多幣種戶口半年未用被休眠，客服稱可於App自行解除，屬經驗分享。",
+      "reply_suggestion": "多謝分享。多幣種戶口若長期無交易有機會進入休眠狀態，客戶可於App內按指示自行重新激活；如遇到困難，歡迎隨時聯絡我們協助處理。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:02.084+08:00"
+    },
     {
       "id": 90,
       "platform": "flyert",
