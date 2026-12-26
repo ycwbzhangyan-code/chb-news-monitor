@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:53.368Z",
+    "generated_at": "2026-12-26T10:30:56.228Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 43,
+    "count": 44,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 89,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "d6f95cdc7031a638a9b73b5adba82f021935197deab9a3f1741dee0760d549b8",
+      "author_masked": "h**n",
+      "content": "【香港创兴银行APP更新】现在开户和中信国际中银香港一样，可以在香港用手机APP开户，但是需要去线下再核身验证，这点和招商永隆一样，但是开户肯定没有像招商永隆一样去了就给，被拒绝的可能性很大。可能也要过段时间才会完全放低姿态吧！反正在线开户不能一次性搞定拿到户口号码，必须去网点。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#post-1c",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:56.227+08:00",
+      "collected_at": "2026-12-26T18:30:56.227+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障"
+      ],
+      "one_liner": "網民批創興App開戶須再到分行核身，成功率低、未能一次搞掂。",
+      "reply_suggestion": "多謝你嘅意見。我哋明白大家想一次過搞掂開戶，現階段手機開戶後仍需到分行核實身份，係為咗符合監管要求同保障客戶；我哋會持續檢視流程，盡量縮短等候同簡化步驟，有咩唔清楚歡迎隨時搵我哋幫手。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:56.227+08:00"
+    },
     {
       "id": 88,
       "platform": "flyert",
