@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:48.836Z",
+    "generated_at": "2026-12-26T10:31:51.748Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 61,
+    "count": 62,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 107,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "1f6cca112915e2269a15105f3fc69e21d2f0e4e7c7451ff7f18ffeef2573aae5",
+      "author_masked": "j**i",
+      "content": "【CNID 批核创兴银行信用卡】不过整体上信用卡没有什么特别惹眼的福利和活动，首刷 4000 港币返 200 港币（5%，比富邦差一截），之前有 Apple Pay 的活动不知道后续是否还会有。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#post-1b",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:51.747+08:00",
+      "collected_at": "2026-12-26T18:31:51.747+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "市場活動/廣告反饋"
+      ],
+      "one_liner": "網民批核創興信用卡，認為福利一般，首刷回贈遜於同業。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:51.747+08:00"
+    },
     {
       "id": 106,
       "platform": "flyert",
