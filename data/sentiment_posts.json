@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:57.593Z",
+    "generated_at": "2026-12-26T10:32:00.359Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 64,
+    "count": 65,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 110,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "e0b6fd032382d1f969507de360dc83ef20f56efcc43a39f5eaca9cebe176fe28",
+      "author_masked": "烟**离",
+      "content": "重点:本次开户，无论是富邦还是创兴全程无任何保险和理财基金的推销，创兴开户的重点在于你的结单流水问题，会询问流水的疑问情况。很多银行不是不给开户，也不在意你有没有钱，怕的是你拿账户做不好的事情。创兴完全可以walk in，只要他们预约的人不多，反而网上预留的填表给我搞了一点小麻烦，也不局限于网上预约的时间去，周一到周五都可以开户。",
+      "url": "https://www.flyert.com.cn/t-4833945-1-1.html#post-1a",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:00.359+08:00",
+      "collected_at": "2026-12-26T18:32:00.359+08:00",
+      "sentiment": "positive",
+      "negative_score": 12,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民讚創興開戶無硬銷、可walk in，僅網上預留填表略麻煩",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:00.359+08:00"
+    },
     {
       "id": 109,
       "platform": "flyert",
