@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:54.688Z",
+    "generated_at": "2026-12-26T10:31:57.593Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 63,
+    "count": 64,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 109,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "f176f5cf95d767356e6fd13de522ecf393b5389a3a323fc8e09d40958dd01bf4",
+      "author_masked": "h**g",
+      "content": "廖創興銀行其實以前係香港本地潮州家族生意，對香港本地人而言，由於以往嘅存摺儲蓄帳戶不設最低結餘要求，所以開戶門檻相對較低，以往係港幣十元便可開戶，當然營運規模不及香港其他銀行咁大，所以就無乜信用卡優惠嘅，但總行大廈二樓就有附屬嘅證券行，分行以前亦都會擺幾部「大利市」股票機。但係現時嘅創興銀行，由廣州市嘅越秀集團持有，多咗做「港漂」以及粤港跨境貿易嘅公司客，亦可以協助客戶經「深港通註冊易」，於深圳前海註冊成立有限公司",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#pid-53858755",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:57.593+08:00",
+      "collected_at": "2026-12-26T18:31:57.593+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻",
+        "企業銀行/僱主品牌",
+        "其他"
+      ],
+      "one_liner": "網民回顧創興由潮州家族銀行變越秀旗下，提及開戶門檻低及跨境業務轉型。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:57.593+08:00"
+    },
     {
       "id": 108,
       "platform": "flyert",
