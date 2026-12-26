@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:11.718Z",
+    "generated_at": "2026-12-26T17:59:14.873Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 81,
+    "count": 82,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 127,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "f0ea0a3e1a32cd03ebe7ae0e20335eca22bc0499726bc592b6c8a05fe2185fca",
+      "author_masked": "匿名**",
+      "content": "Title: 有没有内地ID申请了创兴银行信用卡？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#ugc-83669f3407ee",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:14.873+08:00",
+      "collected_at": "2026-12-27T01:59:14.873+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "內地客查詢以內地身份證申請創興信用卡的可行性，屬中性查詢。",
+      "reply_suggestion": "多謝查詢。創興銀行信用卡申請一般需持有香港身份證及本地住址證明；如客戶持內地身份證，建議先致電客戶服務熱線或到分行了解個別產品的最新申請要求，我們會按實際情況協助。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:14.873+08:00"
+    },
     {
       "id": 126,
       "platform": "flyert",
