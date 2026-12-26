@@ -1,0 +1,42 @@
+name: CHB External UGC Collection
+
+on:
+  schedule:
+    # 每 6 小时采集一次外部网友评价（UTC 01/07/13/19，即香港时间 09/15/21/03）
+    - cron: '0 1,7,13,19 * * *'
+  workflow_dispatch: # 支持手动触发
+
+jobs:
+  collect-ugc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read # 数据写回由线上 API 使用 GITHUB_TOKEN 完成
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run external UGC collector
+        env:
+          TZ: Asia/Hong_Kong
+          SENTIMENT_API: https://chb-news-monitor.vercel.app
+        run: python scripts/collect_ugc.py
+
+      - name: Commit collection log
+        if: always()
+        run: |
+          git config --global user.name "CHB Monitor Bot"
+          git config --global user.email "chb-monitor-bot@chonghing.uk"
+          git add data/ugc_collect_log.json 2>/dev/null || true
+          if git diff --staged --quiet 2>/dev/null; then
+            echo "No log changes to commit"
+          else
+            git commit -m "ugc: external netizen sentiment collection log"
+            git push
+          fi

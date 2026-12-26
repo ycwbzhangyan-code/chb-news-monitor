@@ -1,0 +1,33 @@
+{
+  "description": "外部网友真实评价（UGC）自动监测源。仅收录外部论坛、评论区、地图评价，不含银行官方账号与新闻稿。",
+  "jina_prefix": "https://r.jina.ai/",
+  "keywords": ["創興銀行", "创兴银行", "Chong Hing Bank", "chonghingbank", "創興", "创兴", "廖創興", "廖创兴"],
+  "max_threads_per_listing": 15,
+  "max_new_items_per_run": 40,
+  "boilerplate": [
+    "勋章", "积分规则", "禁止注册", "禁止讨论", "如果存在违反", "友情提示",
+    "打开飞客App", "扫码下载", "新人福利", "全球9家", "截止至", "立即注册",
+    "已有账号", "其他方式登录", "返回列表", "热门标签", "本版最热", "关注本版",
+    "换一批", "全部关注", "复制链接", "打印", "只看该作者", "来自 [飞客App",
+    "系統會自動處理評論", "Google 政策", "撰寫評論", "搜尋評論", "在地嚮導",
+    "其他人也搜尋了以下項目", "沒有任何評論", "更多評論", "按讚", "分享",
+    "服务说明", "注册视为同意", "登录", "注册"
+  ],
+  "listings": [
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=forumdisplay&fid=228" },
+    { "platform": "hongkongcard", "url": "https://www.hongkongcard.com/forum/101" }
+  ],
+  "threads": [
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4833945" },
+    { "platform": "flyert", "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4598685" },
+    { "platform": "hongkongcard", "url": "https://www.hongkongcard.com/forum/show/1612?page=1" },
+    { "platform": "google_maps", "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C%E5%B0%96%E6%B2%99%E5%92%80%E5%88%86%E8%A1%8C/@22.29964,114.173253,17z/data=!4m5!3m4!1s0x0:0x49c66f98756ea825!8m2!3d22.29964!4d114.173253?hl=zh-TW" },
+    { "platform": "google_maps", "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C/@22.369154,114.117496,17z/data=!4m6!3m5!1s0x3403f8ecf5d306f5:0x28de1e6c8d2f82e8!8m2!3d22.369114!4d114.11733!16s%2Fg%2F1tdq85gv?hl=zh-TW" }
+  ]
+}

@@ -745,7 +745,9 @@ const SENT_LABEL = { critical: '严重预警', negative: '负面', neutral: '中
 const SENT_STATUS = { pending: '待评估', escalated: '需回应/转交', responded: '已回应', archived: '已归档' };
 const SENT_PLAT = { instagram: 'Instagram', facebook: 'Facebook', baby_kingdom: '亲子王国',
   xiaohongshu: '小红书', threads: 'Threads', x: 'X', lihkg: '连登', discuss: '讨论区',
-  linkedin: 'LinkedIn', wechat: '微信', manual: '人工补录' };
+  linkedin: 'LinkedIn', wechat: '微信', manual: '人工补录',
+  flyert: '飞客茶馆', hongkongcard: 'HongKongCard', google_maps: 'Google 地图',
+  localhongkong: 'LocalHongKong' };
 let SENT_ITEMS = [];
 
 async function loadSentiment() {

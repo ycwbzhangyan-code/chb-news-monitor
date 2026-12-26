@@ -222,4 +222,4 @@ async function addManual(body = {}) {
   return { ok: true, item, ai_mode: ai.ai_model, note: '已写回 GitHub，Vercel 将在约 30-60 秒后自动重新部署上线' };
 }
 
-module.exports = { addManual, mentionsCHB, maskAuthor, makeHash };
+module.exports = { addManual, mentionsCHB, maskAuthor, makeHash, aiAnalyze, ruleAnalyze, hkNow, githubGetFile, githubPutFile };
