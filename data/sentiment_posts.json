@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T08:07:35.057Z",
-    "source_api": "http://localhost:8000/api/posts?limit=300",
+    "generated_at": "2026-12-26T08:40:16.730Z",
+    "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 23,
+    "count": 24,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 69,
+      "platform": "manual",
+      "external_id": null,
+      "dedup_hash": "97dfe2250fcc2a1bf9a64bcdf92c49080db9c7f5f20ac37e87a53e54575564ae",
+      "author_masked": "匿名**",
+      "content": "創興銀行唔係老人銀行來架咩？\n依家幾識玩喎😂\n開戶優惠都要睇年齡？\n18–40歲額外送 $500，41歲就冇？\n原來年紀大，連做新客都冇咁值錢",
+      "url": "https://www.threads.com/@privatism_jetso/post/DfCL1hNk6VY?xmt=AQG0N7M7VpYEVitn9_trqy2rsEZswUKTn7Y1EOiM5iINhg",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T16:40:16.730+08:00",
+      "collected_at": "2026-12-26T16:40:16.730+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "市場活動/廣告反饋",
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民質疑開戶優惠按年齡分級，41歲以上新客被排除，嘲諷銀行「年齡歧視」。",
+      "reply_suggestion": "多謝你留意我哋嘅開戶推廣。今次18–40歲額外$500係針對年輕客群嘅階段性推廣，其他年齡層新客同樣有基本開戶禮遇，我哋會檢視未來優惠設計，盡量照顧唔同年齡層客戶嘅感受。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T16:40:16.730+08:00"
+    },
     {
       "id": 42,
       "platform": "manual",
