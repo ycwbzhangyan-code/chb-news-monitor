@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:58.436Z",
+    "generated_at": "2026-12-26T18:00:01.600Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 99,
+    "count": 100,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 145,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "c32b4e3c1997600f1962242ab13f6bbe2d8ba97eb95e67d3295743319322b3bd",
+      "author_masked": "匿名**",
+      "content": "好好的创兴在你这儿怎么就成了",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4598685#ugc-b77dce120abd",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T02:00:01.599+08:00",
+      "collected_at": "2026-12-27T02:00:01.599+08:00",
+      "sentiment": "negative",
+      "negative_score": 45,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "網民質疑創興銀行形象受損，語氣帶諷刺不滿。",
+      "reply_suggestion": "多謝你對創興嘅關注。我哋明白大家對品牌形象好上心，會虛心聽取意見，並持續檢視服務同溝通方式，有咩具體情況歡迎隨時同我哋講。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T02:00:01.599+08:00"
+    },
     {
       "id": 144,
       "platform": "flyert",
