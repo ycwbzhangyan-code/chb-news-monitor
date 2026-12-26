@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:37.745Z",
+    "generated_at": "2026-12-26T10:30:40.785Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 38,
+    "count": 39,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 84,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "9e6a3570fc17fd2e2b96827b5d7eeee79f7da92a428381c5721fa5e35e91fd92",
+      "author_masked": "贤**",
+      "content": "【话题：有没有内地ID申请了创兴银行信用卡？】玩这个还不如主流",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#pid-53158919",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:40.785+08:00",
+      "collected_at": "2026-12-26T18:30:40.785+08:00",
+      "sentiment": "negative",
+      "negative_score": 45,
+      "tags": [
+        "開戶/KYC門檻",
+        "市場活動/廣告反饋"
+      ],
+      "one_liner": "網民指內地身份證申請創興信用卡門檻高，寧願用主流銀行。",
+      "reply_suggestion": "多謝意見。我哋明白內地客戶對信用卡申請流程同審批時間有期望，會檢視相關文件要求同溝通安排，並研究點樣喺合規前提下簡化步驟；如有具體個案，歡迎私訊我哋跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:40.785+08:00"
+    },
     {
       "id": 83,
       "platform": "flyert",
