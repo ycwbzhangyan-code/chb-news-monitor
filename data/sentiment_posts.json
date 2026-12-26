@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:50.760Z",
+    "generated_at": "2026-12-26T10:30:53.368Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 42,
+    "count": 43,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 88,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "979e0f212b747871dd3b69b4ec97cc1d501e72fa0ac3e65fe6f4a7ac712f9cf2",
+      "author_masked": "h**n",
+      "content": "【香港创兴银行APP更新】更新之后UI整体变得非常不错，体验比现在大部分的主流银行APP都好，主要是功能变得特别完整，很多功能之前都是没有的，或者APP根本不显示还得去网银才能设置，现在界面UI看起来就很舒服，要是香港银行都这样就丝滑了。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#post-1b",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:53.368+08:00",
+      "collected_at": "2026-12-26T18:30:53.368+08:00",
+      "sentiment": "positive",
+      "negative_score": 5,
+      "tags": [
+        "網銀/App故障"
+      ],
+      "one_liner": "網民讚創興App更新後UI靚、功能齊全，體驗勝主流銀行。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:53.368+08:00"
+    },
     {
       "id": 87,
       "platform": "flyert",
