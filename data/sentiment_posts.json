@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T08:41:44.557Z",
+    "generated_at": "2026-12-26T08:58:24.650Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 26,
+    "count": 27,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 72,
+      "platform": "manual",
+      "external_id": null,
+      "dedup_hash": "f29874e9b3ad2479a0360931f0f9188c90c05aff4e71f05bef6600ce16ea017b",
+      "author_masked": "匿名**",
+      "content": "偉大嘅演算法幫吓手!!!!請人啊!!!!\n本身喺office好地地做緊marketing\n點知老細冇啦啦話要搞鬼屋????\n仲話嚟緊要我自己長駐係旺角創興地牢返工\n講真我從來都唔敢玩鬼屋 仲要自己一條友 聽到之後想即刻立刻馬上辭職\n但!!!!!!!!!!\n老細話可以請多個人同我一齊返工(多謝晒🙏🏻\n返到11月4號!!\n可以收埋封辭職信先\n工作地點：旺角創興！\n好處係office(?)勁大！\n同埋唔使開冷氣都夠凍🙏🏻\n想知再講\n有冇勇士可以DM打救我\n今次真係 #職場鬼故事",
+      "url": "https://www.threads.com/@theunderneath2024/post/C_vGNt6SYCq?xmt=AQG0N7M7VpYEVitn9_trqy2rsEZswUKTn7Y1EOiM5iINhg",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T16:58:24.650+08:00",
+      "collected_at": "2026-12-26T16:58:24.650+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "企業銀行/僱主品牌",
+        "其他"
+      ],
+      "one_liner": "網民笑稱被派駐旺角創興地牢搞鬼屋，順勢招聘同事。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T16:58:24.650+08:00"
+    },
     {
       "id": 71,
       "platform": "manual",
