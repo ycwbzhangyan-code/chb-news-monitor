@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:07.622Z",
+    "generated_at": "2026-12-26T10:31:11.005Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 48,
+    "count": 49,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 94,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "aa2321f233818bc94117f05e370328fbda02c562dd1a07b6031a76456cf36153",
+      "author_masked": "K**s",
+      "content": "【话题：香港创兴银行APP更新】这个我上个月在线开了，全程没去过线下分行，下了多币种储蓄+定期户，卡也到手了，能正常用，开户行是总行，不知道有没有大佬愿意去试下这家批不批信用卡的",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#pid-51562707",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:11.005+08:00",
+      "collected_at": "2026-12-26T18:31:11.005+08:00",
+      "sentiment": "positive",
+      "negative_score": 8,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障"
+      ],
+      "one_liner": "網民分享線上開戶成功經驗，整體正面，僅好奇信用卡批核。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:11.005+08:00"
+    },
     {
       "id": 93,
       "platform": "flyert",
