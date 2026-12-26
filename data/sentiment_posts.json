@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:41.128Z",
+    "generated_at": "2026-12-26T10:31:43.751Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 58,
+    "count": 59,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 104,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "c60fa8c25295ca71dc44660a3ab2a447f472cffda8b0c90f63aa9572866defb6",
+      "author_masked": "国**安",
+      "content": "【话题：用护照开户的创兴银行】感觉还是 中银+汇丰方便容易再配合两个虚拟行za+livi。有想法就再来个永隆+中信国际其实选择蛮多的。比较冷门和传统的本土银行还是不太适合非常住hk的游客的。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#pid-48436566",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:43.751+08:00",
+      "collected_at": "2026-12-26T18:31:43.751+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "網民指創興等傳統本土銀行不太適合非常住香港的旅客開戶。",
+      "reply_suggestion": "多謝分享。創興銀行一直歡迎各地客戶，開戶要求會按客戶情況及監管規定處理；如旅客有疑問，歡迎聯絡分行或客服，我們樂意協助。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:43.751+08:00"
+    },
     {
       "id": 103,
       "platform": "flyert",
