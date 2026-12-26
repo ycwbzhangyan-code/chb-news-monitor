@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:24.994Z",
+    "generated_at": "2026-12-26T10:30:27.675Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 34,
+    "count": 35,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 80,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "b191741c9deec183c066abbd42647e22a84e9c7d1e5c71762e9d5bf481201203",
+      "author_masked": "蔚**",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】线下好开卡，就是比较麻烦，没啥特色",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-2243549",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:27.675+08:00",
+      "collected_at": "2026-12-26T18:30:27.675+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民指創興信用卡線下可開但手續麻煩、產品欠特色。",
+      "reply_suggestion": "多謝分享意見。我哋會檢視開卡流程同產品設計，睇下有咩可以簡化同加強特色，歡迎隨時同我哋講多啲具體體驗。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:27.675+08:00"
+    },
     {
       "id": 79,
       "platform": "flyert",
