@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:31.837Z",
+    "generated_at": "2026-12-26T17:59:35.102Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 89,
+    "count": 90,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 135,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "e4be50ba0d0f6ac4e180e71a841e2c86f0ae4fcded9c8d5976533a0d1dbadfda",
+      "author_masked": "匿名**",
+      "content": "FLYERT_»_会员说_›_银行卡_›_海外用卡_›_用护照开户的创兴银行",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#ugc-41ef0e97383a",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:35.102+08:00",
+      "collected_at": "2026-12-27T01:59:35.102+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民討論以護照在創興銀行開戶的經驗，屬中性資訊交流。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:35.102+08:00"
+    },
     {
       "id": 134,
       "platform": "flyert",
