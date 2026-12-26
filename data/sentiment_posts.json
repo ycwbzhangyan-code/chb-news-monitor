@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:55.711Z",
+    "generated_at": "2026-12-26T17:59:58.436Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 98,
+    "count": 99,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 144,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "279eb574f2430d293103aa55bc4337a79b284f7cf32ecfc3da161b50cdf5465a",
+      "author_masked": "匿名**",
+      "content": "johnwii发表于 2024-4-13 12:30大新：这银行没啥特点没必要开，内地人不给信用卡上商：上海国资委背景，提款卡收费没有必要OCBC：宏富免一年，另外可以开普卡，存款无息银行难用没有必要大众：香港最小的零售银行，限额低网点少提款卡收费没必要DBS：这银行普卡都要存 20 万免管理费属于穷疯了，费用高没必要富邦：存款利息高支持电子纸票信用卡有特色但是提款卡只有 PLUS，转账限额低属于能开就开不能开拉到花旗：属于不错的银行，除非精神股东或忠实拥趸希望缴纳管理费享受服务，否则没必要开银行服务可替代性强越秀银行（创兴）：非理财客户费用高，网点少可替代性强，没啥特点毫无开户欲望集友：都明示“集邮”了",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4598685#ugc-b359f693d83e",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:58.436+08:00",
+      "collected_at": "2026-12-27T01:59:58.436+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "定存/利率/收費",
+        "分行服務/排隊",
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民逐間點評香港銀行，指創興非理財客收費高、網點少、無特色",
+      "reply_suggestion": "多謝分享。我哋明白大家關心收費同網點便利，會持續檢視服務安排，亦會加強推廣適合不同客戶嘅理財方案，歡迎隨時聯絡我哋了解。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:58.436+08:00"
+    },
     {
       "id": 143,
       "platform": "flyert",
