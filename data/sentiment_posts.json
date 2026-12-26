@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:32.192Z",
+    "generated_at": "2026-12-26T10:31:35.671Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 55,
+    "count": 56,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 101,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "43cf70988abfd2bcac9ec27580123bea07b8175a651741c98780ac7af46ff9cd",
+      "author_masked": "h**n",
+      "content": "【用护照开户的创兴银行】被告知要用身份证开，不能使用护照，然后进进出出审核很多次，不断修改资料，我有点不耐烦，毕竟等待时间太长了，接着他说是因为我的开户证件的缘故，系统没有过审核，要我强制改成身份证，不改不行！不改不行！然后他就给我一份修改开户证件的表格，当场写了一份修改开户证件的表格，然后没有多久就有户口资料和ATM卡了。因为护照申请的缘故，开户应该用了差不多四个小时，很多资料都要改，最后成功把护照改成身份证他们用了三个星期，效率太低太慢了，没有把护照改成身份证我是绑定不了众安银行的，后面我才能顺利绑定众安银行edda入金。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#post-1b",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:35.671+08:00",
+      "collected_at": "2026-12-26T18:31:35.671+08:00",
+      "sentiment": "negative",
+      "negative_score": 62,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊",
+        "客服/投訴"
+      ],
+      "one_liner": "網民批創興開戶用護照被強制改身份證，耗時四小時、改資料三星期，效率極低。",
+      "reply_suggestion": "多謝你詳細分享開戶經歷，亦很抱歉今次流程令你等得太耐、要不斷改資料。用護照開戶涉及額外核實步驟，我們會檢視分行處理及系統審核流程，縮短客戶等候時間；如你仍遇到綁定或入金問題，歡迎透過客戶服務熱線與我們聯絡，我們會盡快跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:35.671+08:00"
+    },
     {
       "id": 100,
       "platform": "flyert",
