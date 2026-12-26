@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:47.033Z",
+    "generated_at": "2026-12-26T10:30:50.760Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 41,
+    "count": 42,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 87,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "052d94f9672490c9d78aec6a95503e04c3fe01a7ac3e77122caccdaae52a5c61",
+      "author_masked": "h**n",
+      "content": "【香港创兴银行APP更新】之前这个银行的UI和体验和现在的南洋商业一样，真是用的很烦，特别是登录的体验很差，里面虽然有Face ID，但是是没用的多余摆设，隔天再登录就要输入户口号码和账户密码，我都不知道这样设置face ID有什么用？很多余，输入账号密码之后还要选择验证码，每次登录都麻烦的一批。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#post-1a",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:50.760+08:00",
+      "collected_at": "2026-12-26T18:30:50.760+08:00",
+      "sentiment": "negative",
+      "negative_score": 62,
+      "tags": [
+        "網銀/App故障",
+        "客服/投訴"
+      ],
+      "one_liner": "網民狠批創興App登入體驗差，Face ID形同虛設，每次登入繁複。",
+      "reply_suggestion": "多謝你咁詳細反映登入體驗嘅問題，我哋明白每次要重新輸入戶口號碼同密碼、再揀驗證碼，確實好擾民。Face ID 嘅設計原意係方便快捷，如果實際用落去幫唔到手，就係我哋要跟進嘅地方。我哋會將你嘅意見轉交數碼銀行團隊檢視登入流程同生物認證嘅穩定性，並研究簡化驗證步驟。方便嘅話可以透過私訊提供你嘅個案資料，等我哋同事直接跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:50.760+08:00"
+    },
     {
       "id": 86,
       "platform": "flyert",
