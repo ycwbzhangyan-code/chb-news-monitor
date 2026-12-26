@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:29.008Z",
+    "generated_at": "2026-12-26T10:31:32.192Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 54,
+    "count": 55,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 100,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "3a78f44ee44f2278a66c466fd05b4bf8249e24da5f52b764b7581541c97c1a63",
+      "author_masked": "h**n",
+      "content": "用身份证或者通行证开的创兴银行，我也不知道有啥用，仔细想想如果是这样的结果，我情愿不开，懒得去维护，那个使用的范围一下子缩小了那么多，和天星银行一样，啥都没有，Apple pay不行，AlipayHK，WeChatHK，都不行，云闪付不行。只有转账玩来玩去了。或者只能把ATM卡当成信用卡在内地刷卡和取现。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#post-1a",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:32.192+08:00",
+      "collected_at": "2026-12-26T18:31:32.192+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障",
+        "其他"
+      ],
+      "one_liner": "網民抱怨創興銀行卡不支援Apple Pay、AlipayHK等主流支付，功能有限，後悔開戶。",
+      "reply_suggestion": "多謝你嘅意見。我哋明白客戶對電子支付支援嘅期望，會將你提到嘅Apple Pay、AlipayHK、WeChat Pay HK同雲閃付等使用體驗轉交相關部門跟進，並持續檢視產品功能同客戶需要。如有查詢，歡迎隨時聯絡我哋客戶服務。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:32.192+08:00"
+    },
     {
       "id": 99,
       "platform": "flyert",
