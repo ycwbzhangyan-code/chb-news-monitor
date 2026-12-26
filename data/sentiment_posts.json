@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T08:40:16.730Z",
+    "generated_at": "2026-12-26T08:41:19.676Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 24,
+    "count": 25,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 70,
+      "platform": "manual",
+      "external_id": null,
+      "dedup_hash": "042a53b95a488b287028aa1a892f3104b72376667056cf071e36e3f121c4c8c4",
+      "author_masked": "匿名**",
+      "content": "AI 香港史對決：Copilot VS Gemini 😂\n抬頭看到唐樓門楣有些字：「創興銀行督」（圖1）。明明五個字都明，但拼在一起竟語意不明。\n回家看Google map, 原來一直有業主立案法團牌（圖2）遮著門楣，現在石上的字重見天日。\n於是我將相片交給Copilot及Gemini.\n大家都提及廖創興家族在西營盤的發跡史，但copilot認為眼前的大廈是銀行其中一間分店（圖3）；Gemini憑相片推斷是「廖創興銀行督建」（圖4），是50、60年代地產商向買家發出「質量保證」的訊息，指有大銀行監督興建。\n五六十年代的社會狀況，已超出了我的認知範圍，Gemini竟再主動提供香港建築風格的演變，非常出色！\n憑相片推理，似乎Gemini略勝一籌；以前用開copilot ，因為資料會提供來源，鮮有虛構內容。\n大家會將一條問題分別問不同AI嗎？會有很大的差異嗎？大家不妨分享交流一下🙏🏻\n我還會四處找找有沒有「XXX督建」的水磨石，如果大家知道，記得留言話我知🙌🏻",
+      "url": "https://www.threads.com/@jleungws/post/DXJdyIFiT23?xmt=AQG0N7M7VpYEVitn9_trqy2rsEZswUKTn7Y1EOiM5iINhg",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T16:41:19.676+08:00",
+      "collected_at": "2026-12-26T16:41:19.676+08:00",
+      "sentiment": "neutral",
+      "negative_score": 12,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "網民比較AI解讀舊唐樓「創興銀行督」石刻，屬歷史趣談非投訴。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T16:41:19.676+08:00"
+    },
     {
       "id": 69,
       "platform": "manual",
