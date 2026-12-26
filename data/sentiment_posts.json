@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:18.100Z",
+    "generated_at": "2026-12-26T10:32:21.324Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 70,
+    "count": 71,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 116,
+      "platform": "hongkongcard",
+      "external_id": null,
+      "dedup_hash": "f42b3a734f0e0077fadcb54408fc51e01942cc4a65710d2fcc5b5fb36f6c16f7",
+      "author_masked": "会**",
+      "content": "It's hard to defend 創興 not a \"垃圾銀行\", but why did 樓主 apply for a card from a \"垃圾銀行\" to start with?",
+      "url": "https://www.hongkongcard.com/forum/show/1612?page=1#reply-5",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:21.324+08:00",
+      "collected_at": "2026-12-26T18:32:21.324+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "客服/投訴",
+        "其他"
+      ],
+      "one_liner": "網民嘲創興為「垃圾銀行」，質疑樓主點解仲要申請佢張卡。",
+      "reply_suggestion": "留意到有網民對本行服務有唔滿意嘅地方，我哋會認真跟進相關意見；如客戶喺申請或使用信用卡時遇到問題，歡迎隨時聯絡客服，我哋會盡快協助處理。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:21.324+08:00"
+    },
     {
       "id": 115,
       "platform": "hongkongcard",
