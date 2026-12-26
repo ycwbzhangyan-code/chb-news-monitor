@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:43.751Z",
+    "generated_at": "2026-12-26T10:31:46.332Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 59,
+    "count": 60,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 105,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "2c588861cc2e099f4801158d0d8bc8479ca308943f387310e9dcb6b9a8e4b56a",
+      "author_masked": "不**0",
+      "content": "【话题：用护照开户的创兴银行】如果自己生活城市，没这家银行没必要办卡。我们办卡的初心是把钱弄出来后，赚到钱回来国内花。你本市没这家银行，取款也没办法。除非有其他用途。我是这样理解的。港卡办多没啥用。得用得上才是好。不过我本市有创兴的网点。毕竟创兴规模太小了。我这边创兴和恒生只办理对公业务，不影响我AMT取款",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#pid-48438661",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:46.332+08:00",
+      "collected_at": "2026-12-26T18:31:46.332+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊",
+        "其他"
+      ],
+      "one_liner": "網民指港卡要就近有網點才有用，創興規模細、部分網點只做對公。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:46.332+08:00"
+    },
     {
       "id": 104,
       "platform": "flyert",
