@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:27.556Z",
+    "generated_at": "2026-12-26T10:32:30.828Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 73,
+    "count": 74,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 119,
+      "platform": "google_maps",
+      "external_id": null,
+      "dedup_hash": "36ef2e8b210f1fc68c33ae71ecdadc2dd79e52dba28dd707329037a163353d9a",
+      "author_masked": "E**u",
+      "content": "【創興銀行荃灣分行 Google 評論】我們在網路上開戶，卻受到了分行經理非常不尊重的態度。她是一位在後屋工作的女士，我排隊等候辦理帳戶業務（C類服務）時，她卻粗魯地告訴我需要等待櫃檯服務（A類服務）。這意味著我必須去按機器上的某個按鈕，然後拿到另一張帶有A類號碼的票據。",
+      "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C/@22.369154,114.117496,17z/data=!4m6!3m5!1s0x3403f8ecf5d306f5:0x28de1e6c8d2f82e8!8m2!3d22.369114!4d114.11733!16s%2Fg%2F1tdq85gv?hl=zh-TW#review-EdwinYu",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:30.828+08:00",
+      "collected_at": "2026-12-26T18:32:30.828+08:00",
+      "sentiment": "negative",
+      "negative_score": 62,
+      "tags": [
+        "分行服務/排隊",
+        "開戶/KYC門檻",
+        "客服/投訴"
+      ],
+      "one_liner": "網上開戶後到荃灣分行辦理，遭經理不尊重對待及排隊指示混亂。",
+      "reply_suggestion": "多謝您抽空反映，對於在荃灣分行辦理網上開戶後續時遇到的不愉快體驗，我們深感抱歉。我們已即時向分行了解當日排隊分流及指示安排，並會提醒同事以尊重、清晰的態度協助客戶。如您方便，歡迎透過客戶服務熱線或電郵提供當日時間及聯絡方式，讓我們跟進並改善流程。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:30.828+08:00"
+    },
     {
       "id": 118,
       "platform": "google_maps",
