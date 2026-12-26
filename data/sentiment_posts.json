@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:33:02.818Z",
+    "generated_at": "2026-12-26T17:59:11.718Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 80,
+    "count": 81,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 126,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "d5a263d69313aa1729bb35ce28664fa3972acbc57275f00f188020898616500b",
+      "author_masked": "匿名**",
+      "content": "Title: 香港创兴银行信用卡申请门槛？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#ugc-bc1ae33ec3ca",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:11.717+08:00",
+      "collected_at": "2026-12-27T01:59:11.717+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "網民查詢創興信用卡申請門檻，屬一般資訊性提問。",
+      "reply_suggestion": "多謝查詢。創興信用卡申請要求會因卡種而異，一般需年滿18歲、持有香港身份證及穩定收入證明；建議直接聯絡本行客戶服務或到分行了解最新詳情，我哋樂意幫你核對最合適嘅方案。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:11.717+08:00"
+    },
     {
       "id": 125,
       "platform": "google_maps",
