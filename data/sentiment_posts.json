@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:13.219Z",
+    "generated_at": "2026-12-26T10:30:15.828Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 30,
+    "count": 31,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 76,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "42bc3bce8cff502239d738b1ab2a643fd902702e8c261d71997929552775b2fc",
+      "author_masked": "M**K",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】没听说这银行有活动，就纯信用卡？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-3143050",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:15.828+08:00",
+      "collected_at": "2026-12-26T18:30:15.828+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "市場活動/廣告反饋",
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民質疑創興信用卡欠宣傳，唔清楚有咩活動。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:15.828+08:00"
+    },
     {
       "id": 75,
       "platform": "flyert",
