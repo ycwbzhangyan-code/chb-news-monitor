@@ -273,6 +273,49 @@
         <button class="btn-secondary" onclick="exportSentimentCSV()">导出 CSV</button>
         <span class="sent-meta" id="sent-meta"></span>
       </div>
+      <!-- 手动补录 -->
+      <div class="sent-manual">
+        <div class="sent-manual-title">
+          <b>手动补录</b>
+          <span>微信群截图 / 朋友转发爆帖 / 各平台真实点评 · 贴原文与真实链接，自动做粤语情绪打标并入库</span>
+          <button class="btn-secondary" type="button" onclick="toggleManualForm()">展开 / 收起</button>
+        </div>
+        <div id="sent-manual-form" style="display:none">
+          <div class="sent-manual-row">
+            <label>点评原文 <em>（必填，须提及「創興 / 创兴 / Chong Hing / CHB」）</em></label>
+            <textarea id="manual-content" rows="3" placeholder="把网民那句话原样贴进来…"></textarea>
+          </div>
+          <div class="sent-manual-row sent-manual-inline">
+            <div>
+              <label>公开原帖链接 <em>（强烈建议填，才有「查看原帖」可点开）</em></label>
+              <input type="text" id="manual-url" placeholder="https://…">
+            </div>
+            <div>
+              <label>平台</label>
+              <select id="manual-platform">
+                <option value="manual">人工补录</option>
+                <option value="xiaohongshu">小红书</option>
+                <option value="facebook">Facebook</option>
+                <option value="instagram">Instagram</option>
+                <option value="threads">Threads</option>
+                <option value="x">X</option>
+                <option value="wechat">微信</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="lihkg">连登</option>
+                <option value="baby_kingdom">亲子王国</option>
+              </select>
+            </div>
+            <div>
+              <label>昵称 <em>（选填，自动脱敏）</em></label>
+              <input type="text" id="manual-author" placeholder="留空=匿名**">
+            </div>
+          </div>
+          <div class="sent-manual-actions">
+            <button class="btn-primary" id="manual-submit" type="button" onclick="submitManualSentiment()">入库并 AI 打标</button>
+            <span id="manual-msg" class="sent-manual-msg"></span>
+          </div>
+        </div>
+      </div>
       <div id="sentiment-list" class="sent-list"><div class="loading">加载中...</div></div>
     </div>
 

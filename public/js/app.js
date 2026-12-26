@@ -812,6 +812,40 @@ async function loadSentiment() {
   }
 }
 
+function toggleManualForm() {
+  const el = document.getElementById('sent-manual-form');
+  if (el) el.style.display = (el.style.display === 'none') ? 'block' : 'none';
+}
+
+async function submitManualSentiment() {
+  const content = (document.getElementById('manual-content')?.value || '').trim();
+  const url = (document.getElementById('manual-url')?.value || '').trim();
+  const platform = document.getElementById('manual-platform')?.value || 'manual';
+  const author = (document.getElementById('manual-author')?.value || '').trim();
+  const msg = document.getElementById('manual-msg');
+  const btn = document.getElementById('manual-submit');
+  if (!content) { msg.textContent = '请先粘贴点评原文'; msg.className = 'sent-manual-msg err'; return; }
+  if (btn) { btn.disabled = true; btn.textContent = '提交中…'; }
+  msg.textContent = '正在校验、去重并调用 AI 分析…'; msg.className = 'sent-manual-msg';
+  try {
+    const r = await fetch('/api/sentiment/manual', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ content, url, platform, author: author || null }),
+    });
+    const d = await r.json();
+    if (!r.ok || d.ok === false) throw new Error(d.error || `HTTP ${r.status}`);
+    msg.textContent = `✓ 已入库（${SENT_LABEL[d.item?.sentiment] || d.item?.sentiment} · AI: ${d.ai_mode}）。GitHub 已更新，约 30-60 秒后线上生效，请稍后刷新。`;
+    msg.className = 'sent-manual-msg ok';
+    ['manual-content', 'manual-url', 'manual-author'].forEach(id => { const e = document.getElementById(id); if (e) e.value = ''; });
+    setTimeout(() => loadSentiment(), 4000);
+  } catch (e) {
+    msg.textContent = '✗ ' + e.message;
+    msg.className = 'sent-manual-msg err';
+  } finally {
+    if (btn) { btn.disabled = false; btn.textContent = '入库并 AI 打标'; }
+  }
+}
+
 function exportSentimentCSV() {
   const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
   const cols = [['平台', 'platform'], ['脱敏昵称', 'author_masked'], ['情绪', 'sentiment'],

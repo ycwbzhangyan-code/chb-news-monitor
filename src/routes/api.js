@@ -554,4 +554,15 @@ router.get('/sentiment/list', (req, res) => {
   res.json({ total: items.length, items: items.slice(0, cap) });
 });
 
+// 手动补录：校验 -> 去重 -> DeepSeek 打标 -> 写回 GitHub -> 触发 Vercel 重新部署
+router.post('/sentiment/manual', async (req, res) => {
+  try {
+    const { addManual } = require('../services/sentimentManual');
+    const result = await addManual(req.body || {});
+    res.json(result);
+  } catch (e) {
+    res.status(e.status || 500).json({ ok: false, error: e.message });
+  }
+});
+
 module.exports = router;
