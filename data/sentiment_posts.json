@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:22.165Z",
+    "generated_at": "2026-12-26T17:59:24.620Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 85,
+    "count": 86,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 131,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "5946f5df951e345a0cca25e7ab4e7f243b3f7ef3147df5606275491fb4a359f5",
+      "author_masked": "匿名**",
+      "content": "FLYERT_»_会员说_›_银行卡_›_海外用卡_›_香港创兴银行APP更新",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#ugc-2064603b9aac",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:24.620+08:00",
+      "collected_at": "2026-12-27T01:59:24.620+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "網銀/App故障"
+      ],
+      "one_liner": "網民討論創興銀行App更新，屬一般用家交流，未見強烈負評。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:24.620+08:00"
+    },
     {
       "id": 130,
       "platform": "flyert",
