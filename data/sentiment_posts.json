@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T18:00:01.600Z",
+    "generated_at": "2026-12-26T18:00:04.470Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 100,
+    "count": 101,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 146,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "12db60b2102d2a7cbe1f51c9e7f8885d00cca63fd65a2a088126e0725b2fcd44",
+      "author_masked": "匿名**",
+      "content": "coram 发表于 2024-4-15 09:32好好的创兴在你这儿怎么就成了越秀区银行？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4598685#ugc-d3cd28be06c7",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T02:00:04.470+08:00",
+      "collected_at": "2026-12-27T02:00:04.470+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "網民質疑創興被稱「越秀區銀行」，屬品牌認知調侃。",
+      "reply_suggestion": "多謝留意，創興銀行係香港本地銀行，亦係越秀集團成員，品牌定位一直清晰，我哋會繼續做好本地服務。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T02:00:04.470+08:00"
+    },
     {
       "id": 145,
       "platform": "flyert",
