@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:40.140Z",
+    "generated_at": "2026-12-26T17:59:42.712Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 92,
+    "count": 93,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 138,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "287c788d2ff18b676ee3320355133270dc546aa16a72ceb0cd6fb21e6b33a331",
+      "author_masked": "匿名**",
+      "content": "CNID 批核创兴银行信用卡",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4796974#ugc-1ea19bc4c790",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:42.712+08:00",
+      "collected_at": "2026-12-27T01:59:42.712+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻",
+        "其他"
+      ],
+      "one_liner": "網民查詢CNID批核創興信用卡進度，屬一般查詢非投訴。",
+      "reply_suggestion": "多謝你嘅查詢。CNID申請一般需時處理，建議你致電客戶服務熱線或登入網上銀行查閱最新申請狀態，我哋會盡快跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:42.712+08:00"
+    },
     {
       "id": 137,
       "platform": "flyert",
