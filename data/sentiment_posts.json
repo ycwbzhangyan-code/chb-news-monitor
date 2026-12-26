@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:38.473Z",
+    "generated_at": "2026-12-26T10:31:41.128Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 57,
+    "count": 58,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 103,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "f252adc15b59c856dc8f49dcc7f842a1cf6757ca87c50cf7e68c770803a9750b",
+      "author_masked": "南**",
+      "content": "【话题：用护照开户的创兴银行】单日限额1万，，，",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4419991#pid-48432882",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:41.127+08:00",
+      "collected_at": "2026-12-26T18:31:41.127+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障"
+      ],
+      "one_liner": "網民抱怨用護照開戶後單日限額僅1萬，質疑不便。",
+      "reply_suggestion": "多謝你反映用護照開戶後單日轉賬限額只有1萬嘅情況。限額安排同賬戶驗證方式有關，我哋會了解你嘅實際需要，建議你聯絡客戶服務或到分行，睇下可唔可以按情況調整限額，同時確保賬戶安全。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:41.127+08:00"
+    },
     {
       "id": 102,
       "platform": "flyert",
