@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:24.620Z",
+    "generated_at": "2026-12-26T17:59:27.131Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 86,
+    "count": 87,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 132,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "d86ce43718a60d2cc4829ac28d47cfe67a769df8e42c05bfb9725cccb2f4c133",
+      "author_masked": "匿名**",
+      "content": "Title: 简单谈谈创兴银行",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#ugc-ac3eeef158a0",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:27.130+08:00",
+      "collected_at": "2026-12-27T01:59:27.130+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "網民泛談創興銀行，內容中性偏淡，未見具體投訴或風險。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:27.130+08:00"
+    },
     {
       "id": 131,
       "platform": "flyert",
