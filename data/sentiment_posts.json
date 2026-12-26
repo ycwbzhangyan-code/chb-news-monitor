@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:00.359Z",
+    "generated_at": "2026-12-26T10:32:03.146Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 65,
+    "count": 66,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 111,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "59fcbdf1e3ddf65e1d3f156594db52c57a03b36d59316ee0f4648e6a5e324568",
+      "author_masked": "烟**离",
+      "content": "【富邦和创兴开户时间线】3月26日凌晨一点预约4月中旬创兴开户。12点到创兴，因为听说创兴要预审核一个星期不能一次性开户，所以询问能不能提交资料先预审。得到同意后，提交三个月在港月结单，工作证明用申根签证遗留的扫描pdf。审核完告知可以今天直接开户，但是需要等到3点钟，由于和富邦冲突，所以我先离开，暂定4点开户。1点创兴致电给我，让我现在过来开户，她们协调好了，然后去网点完整开户。需要柜台存5000现金，港币人民币都可以。两点开完户，经理才去吃饭。",
+      "url": "https://www.flyert.com.cn/t-4833945-1-1.html#post-1b",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:03.146+08:00",
+      "collected_at": "2026-12-26T18:32:03.146+08:00",
+      "sentiment": "positive",
+      "negative_score": 8,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民分享創興開戶流程順暢，職員主動協調提前辦理，體驗正面。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:03.146+08:00"
+    },
     {
       "id": 110,
       "platform": "flyert",
