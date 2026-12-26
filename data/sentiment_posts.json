@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:22.465Z",
+    "generated_at": "2026-12-26T10:31:25.620Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 52,
+    "count": 53,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 98,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "7c2696418db90f424449713dccf76aa57c707ec9794a90ac7a491eecd7a97e97",
+      "author_masked": "不**0",
+      "content": "【话题：简单谈谈创兴银行】我就记得只有建亚，工亚，花旗国内取现不用手续费。创兴都没听过。又是忽悠小白",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#pid-50076385",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:25.620+08:00",
+      "collected_at": "2026-12-26T18:31:25.620+08:00",
+      "sentiment": "negative",
+      "negative_score": 45,
+      "tags": [
+        "定存/利率/收費",
+        "其他"
+      ],
+      "one_liner": "網民指未聽過創興，質疑免手續費宣傳是「忽悠小白」。",
+      "reply_suggestion": "多謝意見。創興銀行喺香港有超過30間分行，亦係越秀集團旗下持牌銀行，客戶可透過手機App或網點查閱最新跨境提款及收費安排；我哋會檢視宣傳字眼，避免引起誤會，歡迎直接聯絡客服了解詳情。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:25.620+08:00"
+    },
     {
       "id": 97,
       "platform": "flyert",
