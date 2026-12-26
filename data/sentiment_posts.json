@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:27.131Z",
+    "generated_at": "2026-12-26T17:59:29.377Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 87,
+    "count": 88,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 133,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "677f3ec1df10aa3f935502ec2e31b9fd8a38512933a52052bfad2ceb8a35c7b7",
+      "author_masked": "匿名**",
+      "content": "FLYERT_»_会员说_›_银行卡_›_海外用卡_›_简单谈谈创兴银行",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#ugc-ed913573ca3c",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:29.377+08:00",
+      "collected_at": "2026-12-27T01:59:29.377+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "其他"
+      ],
+      "one_liner": "飛客論壇會員分享創興銀行海外用卡體驗，內容中性偏資訊性。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:29.377+08:00"
+    },
     {
       "id": 132,
       "platform": "flyert",
