@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T18:00:21.792Z",
+    "generated_at": "2026-12-26T18:00:24.732Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 106,
+    "count": 107,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 152,
+      "platform": "google_maps",
+      "external_id": null,
+      "dedup_hash": "b3476fc6071719bc6197d231955f5d949e439896593914b6d141a270dc907f3e",
+      "author_masked": "匿名**",
+      "content": "創興真係好差, 想做美金定存, 點知無故就凍結左個美金賬號, 真係超差!!!",
+      "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C%E5%B0%96%E6%B2%99%E5%92%80%E5%88%86%E8%A1%8C/@22.29964,114.173253,17z/data=!4m5!3m4!1s0x0:0x49c66f98756ea825!8m2!3d22.29964!4d114.173253?hl=zh-TW#ugc-9aa0fb92beeb",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T02:00:24.732+08:00",
+      "collected_at": "2026-12-27T02:00:24.732+08:00",
+      "sentiment": "negative",
+      "negative_score": 68,
+      "tags": [
+        "定存/利率/收費",
+        "客服/投訴",
+        "其他"
+      ],
+      "one_liner": "網民投訴做美金定存期間賬戶無故被凍結，批創興服務差。",
+      "reply_suggestion": "多謝你反映，我哋好重視。賬戶凍結一般涉及風險或合規審查，不便公開細節；建議你致電客戶服務熱線或到分行，我哋會盡快跟進並解釋處理進度。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T02:00:24.732+08:00"
+    },
     {
       "id": 151,
       "platform": "google_maps",
