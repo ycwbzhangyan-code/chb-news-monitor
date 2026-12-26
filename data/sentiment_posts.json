@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:21.324Z",
+    "generated_at": "2026-12-26T10:32:24.600Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 71,
+    "count": 72,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 117,
+      "platform": "google_maps",
+      "external_id": null,
+      "dedup_hash": "4f6c0e8f7f6092cc68a441769cce2c36d4f0f61785a8f7b49368573b228c6110",
+      "author_masked": "P**n",
+      "content": "【創興銀行尖沙咀分行 Google 評論】有人情味，但自助銀行服務仍有很大改進空間",
+      "url": "https://www.google.com/maps/place/%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C%E5%B0%96%E6%B2%99%E5%92%80%E5%88%86%E8%A1%8C/@22.29964,114.173253,17z/data=!4m5!3m4!1s0x0:0x49c66f98756ea825!8m2!3d22.29964!4d114.173253?hl=zh-TW#review-PatrickChan",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:24.600+08:00",
+      "collected_at": "2026-12-26T18:32:24.600+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "分行服務/排隊",
+        "網銀/App故障"
+      ],
+      "one_liner": "網民讚尖沙咀分行有人情味，但自助銀行服務體驗欠佳。",
+      "reply_suggestion": "多謝你嘅寶貴意見！好開心分行同事嘅服務令你有溫度，同時我哋會認真檢視自助銀行設備同流程，盡快改善，令你下次體驗更順暢。歡迎隨時同我哋分享更多細節。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:24.600+08:00"
+    },
     {
       "id": 116,
       "platform": "hongkongcard",
