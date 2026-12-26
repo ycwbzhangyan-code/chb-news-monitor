@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:51.929Z",
+    "generated_at": "2026-12-26T10:32:55.453Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 77,
+    "count": 78,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 123,
+      "platform": "hongkongcard",
+      "external_id": null,
+      "dedup_hash": "456b82aac9cb97915c8d3f6d24598e97d2e669205a93ab243a9094c7e654167a",
+      "author_masked": "d**8",
+      "content": "【话题：超低信用額, 當我係乞衣呀, 離哂譜（創興銀行）】C兄你都好呀普通VISA卡都有信用額萬三,至少比我已取消嘅BETTER白金卡多4000元,",
+      "url": "https://www.hongkongcard.com/forum/show/1612?page=1#reply-2",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:55.453+08:00",
+      "collected_at": "2026-12-26T18:32:55.453+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "其他",
+        "客服/投訴"
+      ],
+      "one_liner": "網民抱怨創興信用卡額度超低，斥「當我係乞衣」，並比較已取消白金卡額度。",
+      "reply_suggestion": "多謝C兄分享，睇到你有呢個感受我哋會認真跟進。信用卡額度係按個別客戶嘅財務狀況同風險評估而定，未必同卡種掛鈎；如果你覺得額度同實際需要唔匹配，歡迎直接聯絡我哋客戶服務或分行，我哋可以按你最新入息同還款紀錄再作檢視，睇下有冇調整空間。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:55.453+08:00"
+    },
     {
       "id": 122,
       "platform": "flyert",
