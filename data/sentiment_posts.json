@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:44.213Z",
+    "generated_at": "2026-12-26T10:30:47.033Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 40,
+    "count": 41,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 86,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "ebe5c158a543de410d350fafa2f4ce71aff8ca27c9d1f05b59a21020523ba31e",
+      "author_masked": "5**o",
+      "content": "lz能说说创兴咋开户吗？线上申请都被拒了啊更别说信用卡了",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4749667#pid-53198062",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:47.033+08:00",
+      "collected_at": "2026-12-26T18:30:47.033+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "開戶/KYC門檻",
+        "客服/投訴"
+      ],
+      "one_liner": "網民線上開戶被拒，信用卡亦申請無門，質疑創興開戶門檻過高。",
+      "reply_suggestion": "多謝你嘅分享。線上開戶會按個別情況做審核，未必一次過批，建議帶齊身份證明同住址證明去分行，同事可以幫你睇吓邊一環卡住，再按需要跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:47.033+08:00"
+    },
     {
       "id": 85,
       "platform": "flyert",
