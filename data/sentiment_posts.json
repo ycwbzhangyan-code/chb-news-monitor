@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T17:59:45.119Z",
+    "generated_at": "2026-12-26T17:59:47.643Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 94,
+    "count": 95,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 140,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "61db8484c50ee604f520c0475555f0566eaa8ca83449832c826a29f3c406b498",
+      "author_masked": "匿名**",
+      "content": "FLYERT_»_会员说_›_银行卡_›_海外用卡_›_富邦和创兴开户时间线。以及恒生信用卡近况",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4833945#ugc-913f6cdd321c",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T01:59:47.643+08:00",
+      "collected_at": "2026-12-27T01:59:47.643+08:00",
+      "sentiment": "neutral",
+      "negative_score": 22,
+      "tags": [
+        "開戶/KYC門檻",
+        "網銀/App故障",
+        "其他"
+      ],
+      "one_liner": "網民分享富邦、創興開戶時間線及恒生信用卡近況，屬經驗交流。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T01:59:47.643+08:00"
+    },
     {
       "id": 139,
       "platform": "flyert",
