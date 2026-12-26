@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:14.492Z",
+    "generated_at": "2026-12-26T10:31:17.759Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 50,
+    "count": 51,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 96,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "6c1dd00fdfaed55a366cc00d5657127dc07157cffbd7610fd9284fcf2a111d14",
+      "author_masked": "浦**痒",
+      "content": "创兴银行如果不是开越秀理财的话，手续费类目还是比较多的，使用起来不如大银行实惠。因为体量不大，不太适合内地人使用：他家的创兴流动理财APP是今年才改版的，但也基本是WEB套壳，首次启动流动保安编码还需要打电话找客服复核；他家的验证码发给非本港号码延时很长，有时收到验证码就已经超时了；他家的电话银行基本是接入人工但是周末似乎不上班，好处在于似乎是外包给内地的，说普通话问题不大。如果开创兴银行的户口是为集邮的话那倒无所谓。",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4534231#post-1b",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:17.759+08:00",
+      "collected_at": "2026-12-26T18:31:17.759+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "網銀/App故障",
+        "開戶/KYC門檻",
+        "客服/投訴"
+      ],
+      "one_liner": "內地客批創興App套殼、驗證碼延時、客服週末停擺，手續費多唔實惠。",
+      "reply_suggestion": "多謝你咁詳細分享用後感，我哋會認真跟進App體驗、非本地號碼驗證碼時效同週末客服安排，並檢視收費結構，務求做得更貼地。歡迎你隨時透過官方渠道再同我哋反映，等我哋逐項改善。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:17.759+08:00"
+    },
     {
       "id": 95,
       "platform": "flyert",
