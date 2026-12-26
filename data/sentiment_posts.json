@@ -1,13 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:32:55.453Z",
+    "generated_at": "2026-12-26T10:32:59.731Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 78,
+    "count": 79,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 124,
+      "platform": "hongkongcard",
+      "external_id": null,
+      "dedup_hash": "5621cf40a9d47b8c4ada64dfee99a59df8d69c9a8bfa1c53f07b7242e2d9e874",
+      "author_masked": "会**",
+      "content": "【话题：超低信用額, 當我係乞衣呀, 離哂譜（創興銀行）】其實稍為高月薪些少既信用額始終方便周轉或旅行或大件貨品, 太低真係唔知有咩用.",
+      "url": "https://www.hongkongcard.com/forum/show/1612?page=1#reply-4",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:32:59.731+08:00",
+      "collected_at": "2026-12-26T18:32:59.731+08:00",
+      "sentiment": "negative",
+      "negative_score": 58,
+      "tags": [
+        "開戶/KYC門檻",
+        "客服/投訴",
+        "其他"
+      ],
+      "one_liner": "網民批創興信用卡額度過低，形容「當我係乞衣」，質疑用途有限。",
+      "reply_suggestion": "多謝你嘅意見。信用卡額度會按申請人嘅入息、信貸紀錄同整體財務狀況作綜合評估，未必反映個人實際還款能力。如果你覺得額度未夠用，可以透過客戶服務熱線或分行提交最新入息證明申請覆核，我哋會盡快跟進。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:32:59.731+08:00"
+    },
     {
       "id": 123,
       "platform": "hongkongcard",
