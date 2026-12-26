@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:30:27.675Z",
+    "generated_at": "2026-12-26T10:30:30.474Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 35,
+    "count": 36,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 81,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "d91437f295fe5ff277803eb1a835697e321606d834837ea3928451cee2639f85",
+      "author_masked": "E**3",
+      "content": "【话题：香港创兴银行信用卡申请门槛？】最近开户非常简单，官网填好预约等分行那边rm加微信要些信息，然后现场做一个活动就好",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#reply-2030758",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:30:30.474+08:00",
+      "collected_at": "2026-12-26T18:30:30.474+08:00",
+      "sentiment": "positive",
+      "negative_score": 8,
+      "tags": [
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民分享創興開戶流程順暢，官網預約後RM微信跟進，現場辦活動即可。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:30:30.474+08:00"
+    },
     {
       "id": 80,
       "platform": "flyert",
