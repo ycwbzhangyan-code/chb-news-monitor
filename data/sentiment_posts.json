@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:31:02.084Z",
+    "generated_at": "2026-12-26T10:31:05.075Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 46,
+    "count": 47,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 92,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "b209f092ca405ea67df9733aea505f58a916528718d76314671cdcc5f81989ef",
+      "author_masked": "飞**9",
+      "content": "【话题：香港创兴银行APP更新】开这个银行的都是大聪明",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4635237#pid-51528400",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-26T18:31:05.075+08:00",
+      "collected_at": "2026-12-26T18:31:05.075+08:00",
+      "sentiment": "negative",
+      "negative_score": 52,
+      "tags": [
+        "網銀/App故障",
+        "其他"
+      ],
+      "one_liner": "網民嘲諷創興App更新，暗指用戶「大聰明」，屬負面調侃。",
+      "reply_suggestion": "多謝留意我哋App更新。我哋明白大家對新版本有唔同睇法，會繼續收集意見、改善體驗；如有使用上嘅問題，歡迎隨時搵我哋客服幫手。",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-26T18:31:05.075+08:00"
+    },
     {
       "id": 91,
       "platform": "flyert",
