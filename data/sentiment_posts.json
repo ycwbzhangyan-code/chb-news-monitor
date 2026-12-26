@@ -1,13 +1,39 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T18:00:12.030Z",
+    "generated_at": "2026-12-26T18:00:15.106Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 103,
+    "count": 104,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 149,
+      "platform": "hongkongcard",
+      "external_id": null,
+      "dedup_hash": "f9bf96ee0ab6b339cf32b264a1a7578154ce41dff9f108922b5ce721121bc97b",
+      "author_masked": "匿名**",
+      "content": "好心銀行肯批卡予你，就吾好咁多要求啦，万三蚊吾够你用咩，用了咪又要還，你知嗎，香港銀行批信用額已經算高，比較內地，澳門銀行信用卡的額為高，他們往往都是批少於月薪，我的澳門朋友在賭場工作，有銀行出糧月結單，稅單，月入17k，都係批六千元，人地比你更嬲，今次創興肯批万三，咁你仲想點，除非你想走路，先需要一開始高信用额，但若用一段日子，銀行通常會提升低信用額的客戶，你打電話去問都算啦，仲要親身走去分行理論，大喊Cut卡，你真係好失禮，銀行無你一個客又吾會死，懒巴閉，銀行職員咪當你係笑話，在心中笑你。",
+      "url": "https://www.hongkongcard.com/forum/show/1612?page=1#ugc-bf1cbbb14884",
+      "lang": "zh-HK",
+      "is_ugc": true,
+      "posted_at": "2026-12-27T02:00:15.106+08:00",
+      "collected_at": "2026-12-27T02:00:15.106+08:00",
+      "sentiment": "neutral",
+      "negative_score": 28,
+      "tags": [
+        "開戶/KYC門檻",
+        "分行服務/排隊"
+      ],
+      "one_liner": "網民反駁投訴者，指萬三信用額已算高，親身到分行理論失禮。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-27T02:00:15.106+08:00"
+    },
     {
       "id": 148,
       "platform": "hongkongcard",
