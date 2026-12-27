@@ -1,5 +1,68 @@
 [
   {
+    "report_date": "2026-12-27",
+    "generated_at": "2026-12-27T03:44:47.754Z",
+    "stats": {
+      "total": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0,
+      "X": 0
+    },
+    "summary": "今日未监测到涉及创兴银行的新闻。",
+    "tiers": {
+      "B": [],
+      "C": [],
+      "X": []
+    },
+    "by_category": {},
+    "run_health": {
+      "run_at": "2026-12-27T03:37:41.355Z",
+      "steps": [
+        {
+          "name": "rss_fetch",
+          "ok": true,
+          "detail": "614/717源正常，103源失败，命中2492"
+        },
+        {
+          "name": "site_crawlers",
+          "ok": true,
+          "detail": "匯港通訊0条/U Lifestyle0条"
+        },
+        {
+          "name": "body_verification",
+          "ok": true,
+          "detail": "入库0条"
+        },
+        {
+          "name": "broad_scan",
+          "ok": true,
+          "detail": "新增0条/回填0条"
+        },
+        {
+          "name": "hket_search_scan",
+          "ok": false,
+          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
+        },
+        {
+          "name": "external_media_scan",
+          "ok": true,
+          "detail": "核验1条/入库0条"
+        },
+        {
+          "name": "hkma_fraud_scan",
+          "ok": true,
+          "detail": "新增0条"
+        }
+      ],
+      "status": "ok",
+      "failed_steps": [
+        "hket_search_scan"
+      ],
+      "note": ""
+    }
+  },
+  {
     "report_date": "2026-12-26",
     "generated_at": "2026-12-26T07:57:02.686Z",
     "stats": {
@@ -61,7 +124,7 @@
   },
   {
     "report_date": "2026-12-25",
-    "generated_at": "2026-12-26T07:57:02.649Z",
+    "generated_at": "2026-12-27T03:44:47.813Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -145,7 +208,7 @@
   },
   {
     "report_date": "2026-12-23",
-    "generated_at": "2026-12-26T07:57:02.558Z",
+    "generated_at": "2026-12-27T03:44:47.852Z",
     "stats": {
       "total": 4,
       "A": 0,
@@ -345,7 +408,7 @@
   },
   {
     "report_date": "2026-12-22",
-    "generated_at": "2026-12-26T07:57:02.514Z",
+    "generated_at": "2026-12-27T03:44:47.885Z",
     "stats": {
       "total": 4,
       "A": 0,
@@ -545,7 +608,7 @@
   },
   {
     "report_date": "2026-12-21",
-    "generated_at": "2026-12-26T07:57:02.473Z",
+    "generated_at": "2026-12-27T03:44:47.916Z",
     "stats": {
       "total": 5,
       "A": 0,
@@ -789,7 +852,7 @@
   },
   {
     "report_date": "2026-12-20",
-    "generated_at": "2026-12-26T04:05:05.852Z",
+    "generated_at": "2026-12-27T03:44:47.946Z",
     "stats": {
       "total": 2,
       "A": 0,
@@ -802,7 +865,7 @@
       "B": [],
       "C": [
         {
-          "id": 7,
+          "id": 15,
           "hash": "0b87d41d42141b1f2db3d8586bde94f0b1ec2811",
           "title": "80萬港元定存比較　一年勁收息3萬元！3個月速賺逾$7,000",
           "link": "https://wealth.hket.com/article/4243520/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -824,7 +887,7 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 8,
+          "id": 16,
           "hash": "578f81723048214e488bdf9cd5eb7d72b046a978",
           "title": "【2026稅貸戰】滙豐稅貸息「加時作賽」跟中銀齊於明年初到期　另邊間行回贈最多10萬元",
           "link": "https://inews.hket.com/article/4243105/",
@@ -851,7 +914,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 7,
+          "id": 15,
           "hash": "0b87d41d42141b1f2db3d8586bde94f0b1ec2811",
           "title": "80萬港元定存比較　一年勁收息3萬元！3個月速賺逾$7,000",
           "link": "https://wealth.hket.com/article/4243520/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -873,7 +936,7 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 8,
+          "id": 16,
           "hash": "578f81723048214e488bdf9cd5eb7d72b046a978",
           "title": "【2026稅貸戰】滙豐稅貸息「加時作賽」跟中銀齊於明年初到期　另邊間行回贈最多10萬元",
           "link": "https://inews.hket.com/article/4243105/",
