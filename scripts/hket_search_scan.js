@@ -36,6 +36,7 @@ const NEWS_FILE = path.join(ROOT, 'data', 'news_items.json');
 const LOG_FILE = path.join(ROOT, 'data', 'hket_search_scan_log.json');
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36';
+const GOOGLEBOT_UA = 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)';
 const AL = 'zh-HK,zh-TW;q=0.9,zh;q=0.8';
 const CHB = /(创兴银行|創興銀行|创興銀行|Chong\s*Hing\s*Bank|Chong\s*Hing|chbank)/i;
 const CHB_SHORT = /(創興|创兴)/;
@@ -73,7 +74,17 @@ function curlGet(url, timeout = 15000, tries = 2) {
   for (let i = 0; i < tries; i++) {
     const t = curl(['-sL', '--compressed', '--max-time', String(Math.ceil(timeout / 1000)),
       '-A', UA, '-H', 'Accept-Language: ' + AL, url], timeout);
-    if (t && t.length > 800 && !/Attention Required|Just a moment/i.test(t.slice(0, 3000))) return t;
+    if (t && t.length > 800 && !/Attention Required|Just a moment/i.test(t.slice(0, 3000))) {
+      // 2026-12-28：invest.hket.com 等频道对普通 UA 只返回 700 字节左右的 SPA 空壳
+      // （<div id=root> + JS 渲染），extractArticleBody 取不到正文 → 正文含创兴判定失败 → 漏检。
+      // 实测 Googlebot UA 仍返回完整 SSR 正文（含发布时间与全部段落），空壳时改用 Googlebot UA 重抓一次。
+      if (t.length < 3000 || /id=["']?root["']?/i.test(t) || !/<article|article-body|article-content|發布時間|article:published_time/i.test(t)) {
+        const g = curl(['-sL', '--compressed', '--max-time', String(Math.ceil(timeout / 1000)),
+          '-A', GOOGLEBOT_UA, '-H', 'Accept-Language: ' + AL, url], timeout);
+        if (g && g.length > t.length && !/Attention Required|Just a moment/i.test(g.slice(0, 3000))) return g;
+      }
+      return t;
+    }
     if (i < tries - 1) sleepClock(1000);
   }
   return null;
@@ -173,6 +184,12 @@ async function main() {
   const existHashes = new Set(news.map(n => n.hash));
   const existUrls = new Set(news.map(n => n.link));
   const existTitles = new Set(news.map(n => normTitle(n.title)));
+  // 2026-12-28：同一 hket 文章 ID 在同一天只保留一条。
+  // 同一稿被 hket 原地改标题（如「2026稅貸戰」→「2027稅貸戰」）后，URL 带 srkw 参数、
+  // 标题也不同，会绕过 hash/标题判重，导致同一篇文章同日入库两条（12/20 4243105 实测）。
+  // 跨日期仍允许各记一条（与 Wisers 按日 clipping 口径一致，如 12/21 与 12/24 的 4244413）。
+  const articleIdOf = u => (String(u || '').match(/\/article\/(\d+)/) || [])[1] || '';
+  const existIdDate = new Set(news.map(n => articleIdOf(n.link) + '|' + String(n.pub_date || '').slice(0, 10)).filter(x => !x.startsWith('|')));
   const wiserNoLink = new Map();
   for (const n of news) {
     if (n.provenance === 'wiser_archive' && !n.link) {
@@ -193,7 +210,11 @@ async function main() {
     scanned++;
     await sleep(350);
     if (OFFICIAL.test(c.url)) { skippedDup++; continue; }
-    const { text: body, scope } = extractArticleBody(html);
+    const { text: rawBody, scope } = extractArticleBody(html);
+    // 2026-12-28：財資快訊等每日行情稿文末固定附「各行港元最優惠利率一覽」样表，
+    // 表内列有「創興」字样，会让正文闸门把整篇行情稿误判为提及创兴（10 天 15 条）。
+    // 核验前剔除该样板表，只认真实新闻正文；命中证据也取自剔除后的正文。
+    const body = String(rawBody || '').replace(/各行港元最優惠利率一覽[\s\S]{0,800}?－{5,}/, ' ');
     let matched = CHB.test(body);
     let ocrKind = '';
     if (!matched && CHB_SHORT.test(body) && FIN.test(body)) matched = true; // 简称+金融语境
@@ -210,6 +231,8 @@ async function main() {
     if (date && date < CUTOFF) { skippedDate++; continue; }
     const urlHash = hashUrl(c.url);
     if (existHashes.has(urlHash) || existUrls.has(c.url)) { skippedDup++; continue; }
+    const aid = articleIdOf(c.url);
+    if (aid && existIdDate.has(aid + '|' + (date || ''))) { skippedDup++; continue; }
     const key = normTitle(c.title);
     const m = new RegExp('.{0,80}(?:' + CHB.source + ').{0,140}', 'i').exec(body);
     const evidence = ocrKind ? '图片OCR含创兴' : (m ? m[0] : body.slice(0, 200));

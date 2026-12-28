@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-27T03:37:41.355Z",
+  "run_at": "2026-12-28T01:28:31.267Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "614/717源正常，103源失败，命中2492"
+      "detail": "651/717源正常，66源失败，命中2503"
     },
     {
       "name": "site_crawlers",
@@ -19,12 +19,12 @@
     {
       "name": "broad_scan",
       "ok": true,
-      "detail": "新增0条/回填0条"
+      "detail": "新增1条/回填0条"
     },
     {
       "name": "hket_search_scan",
-      "ok": false,
-      "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
+      "ok": true,
+      "detail": "新增2条/回填0条"
     },
     {
       "name": "external_media_scan",
@@ -37,9 +37,9 @@
       "detail": "新增0条"
     }
   ],
-  "status": "partial_failure",
-  "failed_steps": [
-    "hket_search_scan"
-  ],
-  "note": "部分采集环节失败：hket_search_scan"
+  "status": "ok",
+  "failed_steps": [],
+  "note": "12/28 本地全量采集（Actions hket 通道仍被拦，改本地跑全流程）：rss 651/717 源正常、命中 2503；hket 站内搜索新增 2 条（12/26 港元定存 7.88 厘、12/24 美元定存高息榜原地更新）；broad_scan 新增 1 条（12/25 50萬港元定存）；Google News when:7d 交叉核对补录 4 条（12/18、12/21 hket 港元定存加息稿因 invest.hket.com SPA 空壳漏检；12/22 星島加拿大 定存攻略；12/24 香港01 澳元定存）；修复 hket 抓取 SPA 空壳回退 Googlebot UA，并剔除財資快訊最優惠利率样板表噪音",
+  "today_new": 3,
+  "backfilled": 4
 }
