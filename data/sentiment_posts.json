@@ -1,13 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T07:55:50.900Z",
+    "generated_at": "2026-12-28T07:55:53.452Z",
     "source_api": "manual补录",
     "total_fetched": 89,
     "excluded_news": 66,
-    "count": 109,
+    "count": 110,
     "note": "仅同步自媒体/网民舆情；传统新闻由新闻监测系统单独采集"
   },
   "items": [
+    {
+      "id": 155,
+      "platform": "flyert",
+      "external_id": null,
+      "dedup_hash": "2fe2b64f4281268bf0c9aeb6b972adc43075ee4a0d5b3cf3313b05cd83218030",
+      "author_masked": "匿名**",
+      "content": "香港创兴银行信用卡申请门槛？",
+      "url": "https://www.flyert.com.cn/forum.php?mod=viewthread&tid=4879810#ugc-01b1a8da418c",
+      "lang": "zh-HK",
+      "is_ugc": false,
+      "posted_at": "2026-12-28T15:55:53.452+08:00",
+      "collected_at": "2026-12-28T15:55:53.452+08:00",
+      "sentiment": "neutral",
+      "negative_score": 20,
+      "tags": [
+        "開戶/KYC門檻"
+      ],
+      "one_liner": "網民查詢創興信用卡申請門檻，屬一般資訊查詢非點評。",
+      "reply_suggestion": "",
+      "ai_model": "deepseek-chat",
+      "status": "pending",
+      "assignee": null,
+      "department": null,
+      "updated_at": "2026-12-28T15:55:53.452+08:00"
+    },
     {
       "id": 154,
       "platform": "flyert",
