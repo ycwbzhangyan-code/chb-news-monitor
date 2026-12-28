@@ -1,7 +1,7 @@
 [
   {
     "report_date": "2026-12-28",
-    "generated_at": "2026-12-28T01:45:46.249Z",
+    "generated_at": "2026-12-28T04:21:51.128Z",
     "stats": {
       "total": 0,
       "A": 0,
@@ -17,12 +17,12 @@
     },
     "by_category": {},
     "run_health": {
-      "run_at": "2026-12-28T01:28:31.267Z",
+      "run_at": "2026-12-28T04:13:54.733Z",
       "steps": [
         {
           "name": "rss_fetch",
           "ok": true,
-          "detail": "651/717源正常，66源失败，命中2503"
+          "detail": "593/717源正常，124源失败，命中2494"
         },
         {
           "name": "site_crawlers",
@@ -37,12 +37,12 @@
         {
           "name": "broad_scan",
           "ok": true,
-          "detail": "新增1条/回填0条"
+          "detail": "新增0条/回填0条"
         },
         {
           "name": "hket_search_scan",
-          "ok": true,
-          "detail": "新增2条/回填0条"
+          "ok": false,
+          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
         },
         {
           "name": "external_media_scan",
@@ -56,10 +56,10 @@
         }
       ],
       "status": "ok",
-      "failed_steps": [],
-      "note": "12/28 本地全量采集（Actions hket 通道仍被拦，改本地跑全流程）：rss 651/717 源正常、命中 2503；hket 站内搜索新增 2 条（12/26 港元定存 7.88 厘、12/24 美元定存高息榜原地更新）；broad_scan 新增 1 条（12/25 50萬港元定存）；Google News when:7d 交叉核对补录 4 条（12/18、12/21 hket 港元定存加息稿因 invest.hket.com SPA 空壳漏检；12/22 星島加拿大 定存攻略；12/24 香港01 澳元定存）；修复 hket 抓取 SPA 空壳回退 Googlebot UA，并剔除財資快訊最優惠利率样板表噪音",
-      "today_new": 3,
-      "backfilled": 4
+      "failed_steps": [
+        "hket_search_scan"
+      ],
+      "note": ""
     }
   },
   {
@@ -127,7 +127,7 @@
   },
   {
     "report_date": "2026-12-26",
-    "generated_at": "2026-12-28T02:00:21.373Z",
+    "generated_at": "2026-12-28T04:21:51.169Z",
     "stats": {
       "total": 1,
       "A": 0,
@@ -189,53 +189,11 @@
           "created_at": "2026-12-28T01:44:54.630Z"
         }
       ]
-    },
-    "run_health": {
-      "run_at": "2026-12-26T03:57:10.596Z",
-      "steps": [
-        {
-          "name": "rss_fetch",
-          "ok": true,
-          "detail": "607/710源正常，103源失败，命中2527"
-        },
-        {
-          "name": "site_crawlers",
-          "ok": true,
-          "detail": "匯港通訊0条/U Lifestyle0条"
-        },
-        {
-          "name": "body_verification",
-          "ok": true,
-          "detail": "入库0条"
-        },
-        {
-          "name": "broad_scan",
-          "ok": true,
-          "detail": "新增0条/回填0条"
-        },
-        {
-          "name": "hket_search_scan",
-          "ok": false,
-          "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
-        },
-        {
-          "name": "external_media_scan",
-          "ok": true,
-          "detail": "核验0条/入库0条"
-        }
-      ],
-      "status": "ok",
-      "failed_steps": [
-        "hket_search_scan"
-      ],
-      "note": "今日(12/26)自动任务 hket 通道被拦截（partial_failure），已本地补扫 hket 入库 1 条；对照 Kimi 12 月清单核验补录 9 条（广州地铁×3、爱施德×2、金管局×1、中原按揭×1、MoneyHK101×1、新华网×1）；媒体源扩容 10 个（4223→4233），新增金管局诈骗警示扫描器",
-      "today_new": 0,
-      "backfilled": 10
     }
   },
   {
     "report_date": "2026-12-25",
-    "generated_at": "2026-12-28T02:00:21.343Z",
+    "generated_at": "2026-12-28T04:21:51.190Z",
     "stats": {
       "total": 2,
       "A": 0,
@@ -341,7 +299,7 @@
   },
   {
     "report_date": "2026-12-24",
-    "generated_at": "2026-12-28T02:00:21.317Z",
+    "generated_at": "2026-12-28T04:21:51.217Z",
     "stats": {
       "total": 2,
       "A": 0,
@@ -451,7 +409,7 @@
   },
   {
     "report_date": "2026-12-23",
-    "generated_at": "2026-12-28T01:45:46.465Z",
+    "generated_at": "2026-12-28T04:21:51.237Z",
     "stats": {
       "total": 4,
       "A": 0,
@@ -464,7 +422,7 @@
       "B": [],
       "C": [
         {
-          "id": 5,
+          "id": 6,
           "hash": "cf5927e54ec7413eda3996d0f38fb4167d209c0c",
           "title": "港元定存｜6個月排行榜3.5厘起　4厘高息最後召集",
           "link": "https://wealth.hket.com/article/4245435/",
@@ -486,7 +444,7 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "id": 6,
+          "id": 7,
           "hash": "ff4d32c2a9ab952085e0190244c08ed16e547351",
           "title": "【美元定存】1年美元定存新高息4.5厘 滙豐相隔半年再加短存至4厘",
           "link": "https://inews.hket.com/article/4244476/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -508,7 +466,7 @@
           "created_at": "2026-12-26T07:53:39.295Z"
         },
         {
-          "id": 7,
+          "id": 8,
           "hash": "652e791a92d2e7b64b985bd6ce0e64d1c2c60c60",
           "title": "广州地铁集团2026年12月第二次1年期流动资金贷款比选项目中选公告",
           "link": "http://ygcg.gzggzy.cn/p92/fw2/20261223/482874.html",
@@ -530,7 +488,7 @@
           "created_at": "2026-12-26T07:54:45.474Z"
         },
         {
-          "id": 8,
+          "id": 9,
           "hash": "59dfa594baf4147cb7e34dbaa4beaa4bc6f84048",
           "title": "中原按揭：轉按登記創近3年新高 11月登記量連升6個月錄1469宗",
           "link": "https://ps.hket.com/article/4245823/",
@@ -557,7 +515,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 5,
+          "id": 6,
           "hash": "cf5927e54ec7413eda3996d0f38fb4167d209c0c",
           "title": "港元定存｜6個月排行榜3.5厘起　4厘高息最後召集",
           "link": "https://wealth.hket.com/article/4245435/",
@@ -579,7 +537,7 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "id": 6,
+          "id": 7,
           "hash": "ff4d32c2a9ab952085e0190244c08ed16e547351",
           "title": "【美元定存】1年美元定存新高息4.5厘 滙豐相隔半年再加短存至4厘",
           "link": "https://inews.hket.com/article/4244476/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -601,7 +559,7 @@
           "created_at": "2026-12-26T07:53:39.295Z"
         },
         {
-          "id": 8,
+          "id": 9,
           "hash": "59dfa594baf4147cb7e34dbaa4beaa4bc6f84048",
           "title": "中原按揭：轉按登記創近3年新高 11月登記量連升6個月錄1469宗",
           "link": "https://ps.hket.com/article/4245823/",
@@ -625,7 +583,7 @@
       ],
       "cn_mainland": [
         {
-          "id": 7,
+          "id": 8,
           "hash": "652e791a92d2e7b64b985bd6ce0e64d1c2c60c60",
           "title": "广州地铁集团2026年12月第二次1年期流动资金贷款比选项目中选公告",
           "link": "http://ygcg.gzggzy.cn/p92/fw2/20261223/482874.html",
@@ -651,7 +609,7 @@
   },
   {
     "report_date": "2026-12-22",
-    "generated_at": "2026-12-28T02:00:21.285Z",
+    "generated_at": "2026-12-28T04:21:51.256Z",
     "stats": {
       "total": 5,
       "A": 0,
@@ -895,7 +853,7 @@
   },
   {
     "report_date": "2026-12-21",
-    "generated_at": "2026-12-28T02:00:21.260Z",
+    "generated_at": "2026-12-28T04:21:51.275Z",
     "stats": {
       "total": 6,
       "A": 0,
