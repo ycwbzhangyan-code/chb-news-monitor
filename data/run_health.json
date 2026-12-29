@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-28T04:13:54.733Z",
+  "run_at": "2026-12-29T02:04:27.527Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "593/717源正常，124源失败，命中2494"
+      "detail": "653/717源正常，64源失败，命中2584"
     },
     {
       "name": "site_crawlers",
@@ -23,13 +23,13 @@
     },
     {
       "name": "hket_search_scan",
-      "ok": false,
-      "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
+      "ok": true,
+      "detail": "新增1条/回填0条"
     },
     {
       "name": "external_media_scan",
       "ok": true,
-      "detail": "核验1条/入库0条"
+      "detail": "核验0条/入库0条"
     },
     {
       "name": "hkma_fraud_scan",
@@ -37,9 +37,9 @@
       "detail": "新增0条"
     }
   ],
-  "status": "partial_failure",
-  "failed_steps": [
-    "hket_search_scan"
-  ],
-  "note": "部分采集环节失败：hket_search_scan"
+  "status": "ok",
+  "failed_steps": [],
+  "note": "12/29 本地全量采集（Actions 的 hket 通道仍被拦，本地跑全流程）：rss 653/717 源正常、命中 2584，正文核验新增 0；hket 站内搜索新增 1 条（12/28 創興銀行港元定存最高10厘 2027版）；Google News when:7d 交叉核对补录 3 条（12/28 hket 期間限定激賞25厘倒數、12/28 hket 28大銀行比較（标题不含創興，站内搜索按标题匹配抓不到，改 GNews 发现）、12/29 明報 創興3個月美元定存4.35厘）；12/29 当日 1 条（明報）",
+  "today_new": 1,
+  "backfilled": 3
 }

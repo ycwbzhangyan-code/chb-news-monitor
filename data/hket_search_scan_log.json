@@ -1,5 +1,5 @@
 {
-  "run": "2026-12-28T04:21:18.420Z",
+  "run": "2026-12-29T02:19:45.818Z",
   "days": 7,
   "pages": 4,
   "dry": false,
@@ -7,11 +7,26 @@
     "創興銀行",
     "創興"
   ],
-  "status": "search_empty",
-  "scanned": 0,
-  "found": 0,
+  "status": "ok",
+  "scanned": 202,
+  "found": 1,
   "ocrHit": 0,
-  "skippedDate": 0,
-  "skippedDup": 0,
-  "items": []
+  "skippedDate": 89,
+  "skippedDup": 6,
+  "items": [
+    {
+      "source": "香港經濟日報·搜尋·創興銀行",
+      "srcId": "s0160",
+      "title": "創興銀行港元定存最高10厘、現有客戶3.4厘！2027年最新利率",
+      "url": "https://wealth.hket.com/article/4247267/?mtc=40001&srkw=%E5%89%B5%E8%88%88%E9%8A%80%E8%A1%8C",
+      "date": "2026-12-28",
+      "titleHasChb": true,
+      "body": "創興銀行港元定存最高10厘、現有客戶3.4厘！2027年最新利率 每日定存 撰文： 廖毅然 欄名： 存款收息 發布時間： 17 小時前 最後更新： 16 小時前 分享： 分享： ▲ 創興銀行港元定存2027年最新利率 【港元定存2027】創興銀行港元定期存款年利率最高10厘，存款期限涵蓋",
+      "hash": "0a2172e6f6ac0f248a6f71a5e8d9eb592ca92b6f",
+      "key": "創興銀行港元定存最高10厘現有客戶34厘！2027年最新利率",
+      "scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+      "verified_by": "body",
+      "ocr_kind": ""
+    }
+  ]
 }
