@@ -358,6 +358,21 @@ router.get('/system/status', (req, res) => {
     latest_news_date: stats.latest_date,
     total_sources: (() => { try { return require('../../config/sources_full_config.json').sources.length; } catch (e) { return 3865; } })(),
     rss_sources: (() => { try { return require('../../config/sources_full_config.json').sources.filter(s => s.rss).length; } catch (e) { return 355; } })(),
+    // 2026-12-29 聚焦监测：按 monitor 标记统计（focus/discovery 每日抓取，paused 暂停，alias 合并重复，library 仅存档）
+    focus_mode: (() => {
+      try {
+        const cfg = require('../../config/sources_full_config.json');
+        const c = { focus: 0, discovery: 0, paused: 0, alias: 0, library: 0, unset: 0 };
+        for (const s of cfg.sources) { const k = s.monitor || 'unset'; c[k] = (c[k] || 0) + 1; }
+        return {
+          ...c,
+          active_feeds: c.focus + c.discovery,
+          updated: (cfg.meta && cfg.meta.focus && cfg.meta.focus.date) || null,
+          mainland_sources: cfg.sources.filter(s => s.cat === 'cn_mainland' || s.cat === 'cn_business').length,
+          mainland_active: cfg.sources.filter(s => (s.cat === 'cn_mainland' || s.cat === 'cn_business') && (s.monitor === 'focus' || s.monitor === 'discovery')).length,
+        };
+      } catch (e) { return null; }
+    })(),
     // 2026-12-03 Wisers 外媒体扩容覆盖
     external_media: (() => {
       try {

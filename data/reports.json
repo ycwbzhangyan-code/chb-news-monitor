@@ -105,9 +105,9 @@
       ],
       "status": "ok",
       "failed_steps": [],
-      "note": "12/29 本地全量采集（Actions 的 hket 通道仍被拦，本地跑全流程）：rss 653/717 源正常、命中 2584，正文核验新增 0；hket 站内搜索新增 1 条（12/28 創興銀行港元定存最高10厘 2027版）；Google News when:7d 交叉核对补录 3 条（12/28 hket 期間限定激賞25厘倒數、12/28 hket 28大銀行比較（标题不含創興，站内搜索按标题匹配抓不到，改 GNews 发现）、12/29 明報 創興3個月美元定存4.35厘）；12/29 当日 1 条（明報）",
+      "note": "12/29 本地全量采集（Actions 的 hket 通道仍被拦，本地跑全流程）：rss 653/717 源正常、命中 2584；hket 站内搜索新增 1 条（12/28 創興銀行港元定存最高10厘 2027版）；Google News 交叉核对补录 3 条（12/28 hket 期間限定激賞25厘倒數、12/28 hket 28大銀行比較、12/29 明報 創興3個月美元定存4.35厘）；12/29 当日 1 条（明報）。另完成两项系统改进：①聚焦监测上线——4275 源中每日实抓 256 个唯一源（聚焦 232 + 发现雷达 24），暂停 348 个从未报道/死链源（保留在库 90 天复检）、合并重复源 148 个、3523 个无 RSS 原库条目仅存档；②内地扩容——新增 42 个内地媒体/机构源（央广网、环球网、光明网、中国经营报、华夏时报、时代周报、中国基金报、蓝鲸财经、钛媒体、36氪、虎嗅、中国银行保险报、金融时报、羊城晚报、南方网、深圳新闻网、北京日报、每日印尼、金融监管总局、央行、外汇局、银行业协会、越秀集团等），并补录 4 条内地报道（12/21 21财经、12/19 凤凰网房产广州、11/30 凤凰网、12/23 每日印尼）",
       "today_new": 1,
-      "backfilled": 3
+      "backfilled": 7
     }
   },
   {
@@ -699,20 +699,20 @@
   },
   {
     "report_date": "2026-12-23",
-    "generated_at": "2026-12-29T02:20:59.073Z",
+    "generated_at": "2026-12-29T02:34:52.352Z",
     "stats": {
-      "total": 4,
+      "total": 5,
       "A": 0,
       "B": 0,
-      "C": 4,
+      "C": 5,
       "X": 0
     },
-    "summary": "C类·例行提及 4 条",
+    "summary": "C类·例行提及 5 条",
     "tiers": {
       "B": [],
       "C": [
         {
-          "id": 7,
+          "id": 10,
           "hash": "cf5927e54ec7413eda3996d0f38fb4167d209c0c",
           "title": "港元定存｜6個月排行榜3.5厘起　4厘高息最後召集",
           "link": "https://wealth.hket.com/article/4245435/",
@@ -734,7 +734,7 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "id": 8,
+          "id": 11,
           "hash": "ff4d32c2a9ab952085e0190244c08ed16e547351",
           "title": "【美元定存】1年美元定存新高息4.5厘 滙豐相隔半年再加短存至4厘",
           "link": "https://inews.hket.com/article/4244476/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -756,7 +756,7 @@
           "created_at": "2026-12-26T07:53:39.295Z"
         },
         {
-          "id": 9,
+          "id": 12,
           "hash": "652e791a92d2e7b64b985bd6ce0e64d1c2c60c60",
           "title": "广州地铁集团2026年12月第二次1年期流动资金贷款比选项目中选公告",
           "link": "http://ygcg.gzggzy.cn/p92/fw2/20261223/482874.html",
@@ -778,7 +778,7 @@
           "created_at": "2026-12-26T07:54:45.474Z"
         },
         {
-          "id": 10,
+          "id": 13,
           "hash": "59dfa594baf4147cb7e34dbaa4beaa4bc6f84048",
           "title": "中原按揭：轉按登記創近3年新高 11月登記量連升6個月錄1469宗",
           "link": "https://ps.hket.com/article/4245823/",
@@ -798,6 +798,28 @@
           "status": "active",
           "provenance": "catchup_kimi_1226",
           "created_at": "2026-12-26T07:54:45.474Z"
+        },
+        {
+          "id": 14,
+          "hash": "3d2b79177635c070c06254fb9f627da7c164e9ba",
+          "title": "印尼药监局赴广州洽谈设驻华代表机构",
+          "link": "https://www.indonesia-daily.com/page_53764.html",
+          "description": "原文正文核验：访问期间，他还与广州交易集团及创兴银行相关负责人会面。（每日印尼 2026-12-23 14:24）",
+          "source_id": "ext_38e4c8e4",
+          "source_name": "每日印尼",
+          "source_cat": "cn_mainland",
+          "lang": "CH",
+          "pub_date": "2026-12-23",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
+          "tier": "C",
+          "tier_reason": "印尼药监局访穗·与创兴银行相关负责人会面",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
         }
       ],
       "X": []
@@ -805,7 +827,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 7,
+          "id": 10,
           "hash": "cf5927e54ec7413eda3996d0f38fb4167d209c0c",
           "title": "港元定存｜6個月排行榜3.5厘起　4厘高息最後召集",
           "link": "https://wealth.hket.com/article/4245435/",
@@ -827,7 +849,7 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "id": 8,
+          "id": 11,
           "hash": "ff4d32c2a9ab952085e0190244c08ed16e547351",
           "title": "【美元定存】1年美元定存新高息4.5厘 滙豐相隔半年再加短存至4厘",
           "link": "https://inews.hket.com/article/4244476/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -849,7 +871,7 @@
           "created_at": "2026-12-26T07:53:39.295Z"
         },
         {
-          "id": 10,
+          "id": 13,
           "hash": "59dfa594baf4147cb7e34dbaa4beaa4bc6f84048",
           "title": "中原按揭：轉按登記創近3年新高 11月登記量連升6個月錄1469宗",
           "link": "https://ps.hket.com/article/4245823/",
@@ -873,7 +895,7 @@
       ],
       "cn_mainland": [
         {
-          "id": 9,
+          "id": 12,
           "hash": "652e791a92d2e7b64b985bd6ce0e64d1c2c60c60",
           "title": "广州地铁集团2026年12月第二次1年期流动资金贷款比选项目中选公告",
           "link": "http://ygcg.gzggzy.cn/p92/fw2/20261223/482874.html",
@@ -893,6 +915,28 @@
           "status": "active",
           "provenance": "catchup_kimi_1226",
           "created_at": "2026-12-26T07:54:45.474Z"
+        },
+        {
+          "id": 14,
+          "hash": "3d2b79177635c070c06254fb9f627da7c164e9ba",
+          "title": "印尼药监局赴广州洽谈设驻华代表机构",
+          "link": "https://www.indonesia-daily.com/page_53764.html",
+          "description": "原文正文核验：访问期间，他还与广州交易集团及创兴银行相关负责人会面。（每日印尼 2026-12-23 14:24）",
+          "source_id": "ext_38e4c8e4",
+          "source_name": "每日印尼",
+          "source_cat": "cn_mainland",
+          "lang": "CH",
+          "pub_date": "2026-12-23",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
+          "tier": "C",
+          "tier_reason": "印尼药监局访穗·与创兴银行相关负责人会面",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
         }
       ]
     }
@@ -1143,20 +1187,20 @@
   },
   {
     "report_date": "2026-12-21",
-    "generated_at": "2026-12-28T04:21:51.275Z",
+    "generated_at": "2026-12-29T02:34:52.309Z",
     "stats": {
-      "total": 6,
+      "total": 7,
       "A": 0,
       "B": 0,
-      "C": 6,
+      "C": 7,
       "X": 0
     },
-    "summary": "C类·例行提及 6 条",
+    "summary": "C类·例行提及 7 条",
     "tiers": {
       "B": [],
       "C": [
         {
-          "id": 15,
+          "id": 20,
           "hash": "8dae75522d280b876f815f955ec95ed47c23a272",
           "title": "【港元定存】港元定存期間限定激賞25厘倒數 16港銀逾40個快閃超高息逐個睇",
           "link": "https://inews.hket.com/article/4244433/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -1178,7 +1222,7 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 16,
+          "id": 21,
           "hash": "26621ddd8db4638374199126664a1fe01afea9b4",
           "title": "港元定存12個月3.78厘　十大排行榜3.45厘起　三年期3.65厘再破頂",
           "link": "https://wealth.hket.com/article/4244202/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -1200,7 +1244,7 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 17,
+          "id": 22,
           "hash": "cb9cb9b2ef1129840311d469408a8fc8bf5f6c90",
           "title": "美元定存高息榜｜3個月新資金4.6厘、長息4.5厘　短存高達20.6厘",
           "link": "https://wealth.hket.com/article/4244413/",
@@ -1222,7 +1266,7 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "id": 18,
+          "id": 23,
           "hash": "af9e557deb2bd237daac882fe349a6d6cf8c188f",
           "title": "广州地铁集团关于2026年12月第二次1年期流动资金贷款公开比选的中选候选人公示",
           "link": "https://www.mtrmart.com/Bids/BidsNotice/NewDetail?Id=251d2f88-0c5b-483f-b611-9d2104eaae5f",
@@ -1244,7 +1288,7 @@
           "created_at": "2026-12-26T07:54:45.474Z"
         },
         {
-          "id": 19,
+          "id": 24,
           "hash": "f503daff0ec70dc9edfe1b3bf90142e4814de9db",
           "title": "美元定期存款利率比較：即睇10間銀行1個月/3個月/12個月定存利率＋最新優惠（12月22日更新）",
           "link": "https://www.moneyhk101.com/us-fixed-deposit/",
@@ -1266,7 +1310,7 @@
           "created_at": "2026-12-26T07:57:02.071Z"
         },
         {
-          "id": 20,
+          "id": 25,
           "hash": "3975d7e736da744e180bd13a953fc3c055eb5dbf",
           "title": "港元定存｜12個月最高3.78厘 18間銀行加息搶客",
           "link": "https://invest.hket.com/article/4243013/",
@@ -1286,6 +1330,28 @@
           "status": "active",
           "provenance": "catchup_gnews_1228",
           "created_at": "2026-12-28T02:00:02.303Z"
+        },
+        {
+          "id": 26,
+          "hash": "d05dffc31371ba98a1072e894a47b7edfaeb2115",
+          "title": "从排队等床位到从容享晚年，大湾区接住港澳长者养老期待",
+          "link": "https://m.21jingji.com/article/20261221/herald/e5284e1f8455f96ca13c74a936f5a312.html",
+          "description": "原文正文核验：同时，依托越秀集团旗下创兴银行、香港人寿两大香港金融平台，项目进一步打通跨境支付和保险权益兑换通道，让跨城养老在日常就医、出行和结算等环节更加顺畅。（21财经 2026-12-21 13:56）",
+          "source_id": "s_21jingji",
+          "source_name": "21财经",
+          "source_cat": "cn_mainland",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
+          "tier": "C",
+          "tier_reason": "大湾区跨境养老·越秀集团旗下创兴银行、香港人寿打通跨境支付与保险权益兑换",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
         }
       ],
       "X": []
@@ -1293,7 +1359,7 @@
     "by_category": {
       "hk_business": [
         {
-          "id": 15,
+          "id": 20,
           "hash": "8dae75522d280b876f815f955ec95ed47c23a272",
           "title": "【港元定存】港元定存期間限定激賞25厘倒數 16港銀逾40個快閃超高息逐個睇",
           "link": "https://inews.hket.com/article/4244433/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -1315,7 +1381,7 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 16,
+          "id": 21,
           "hash": "26621ddd8db4638374199126664a1fe01afea9b4",
           "title": "港元定存12個月3.78厘　十大排行榜3.45厘起　三年期3.65厘再破頂",
           "link": "https://wealth.hket.com/article/4244202/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -1337,7 +1403,7 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 17,
+          "id": 22,
           "hash": "cb9cb9b2ef1129840311d469408a8fc8bf5f6c90",
           "title": "美元定存高息榜｜3個月新資金4.6厘、長息4.5厘　短存高達20.6厘",
           "link": "https://wealth.hket.com/article/4244413/",
@@ -1359,7 +1425,7 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         },
         {
-          "id": 19,
+          "id": 24,
           "hash": "f503daff0ec70dc9edfe1b3bf90142e4814de9db",
           "title": "美元定期存款利率比較：即睇10間銀行1個月/3個月/12個月定存利率＋最新優惠（12月22日更新）",
           "link": "https://www.moneyhk101.com/us-fixed-deposit/",
@@ -1381,7 +1447,7 @@
           "created_at": "2026-12-26T07:57:02.071Z"
         },
         {
-          "id": 20,
+          "id": 25,
           "hash": "3975d7e736da744e180bd13a953fc3c055eb5dbf",
           "title": "港元定存｜12個月最高3.78厘 18間銀行加息搶客",
           "link": "https://invest.hket.com/article/4243013/",
@@ -1405,7 +1471,7 @@
       ],
       "cn_mainland": [
         {
-          "id": 18,
+          "id": 23,
           "hash": "af9e557deb2bd237daac882fe349a6d6cf8c188f",
           "title": "广州地铁集团关于2026年12月第二次1年期流动资金贷款公开比选的中选候选人公示",
           "link": "https://www.mtrmart.com/Bids/BidsNotice/NewDetail?Id=251d2f88-0c5b-483f-b611-9d2104eaae5f",
@@ -1425,6 +1491,28 @@
           "status": "active",
           "provenance": "catchup_kimi_1226",
           "created_at": "2026-12-26T07:54:45.474Z"
+        },
+        {
+          "id": 26,
+          "hash": "d05dffc31371ba98a1072e894a47b7edfaeb2115",
+          "title": "从排队等床位到从容享晚年，大湾区接住港澳长者养老期待",
+          "link": "https://m.21jingji.com/article/20261221/herald/e5284e1f8455f96ca13c74a936f5a312.html",
+          "description": "原文正文核验：同时，依托越秀集团旗下创兴银行、香港人寿两大香港金融平台，项目进一步打通跨境支付和保险权益兑换通道，让跨城养老在日常就医、出行和结算等环节更加顺畅。（21财经 2026-12-21 13:56）",
+          "source_id": "s_21jingji",
+          "source_name": "21财经",
+          "source_cat": "cn_mainland",
+          "lang": "CH",
+          "pub_date": "2026-12-21",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
+          "tier": "C",
+          "tier_reason": "大湾区跨境养老·越秀集团旗下创兴银行、香港人寿打通跨境支付与保险权益兑换",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
         }
       ]
     }
@@ -1541,20 +1629,20 @@
   },
   {
     "report_date": "2026-12-19",
-    "generated_at": "2026-12-26T04:05:05.880Z",
+    "generated_at": "2026-12-29T02:34:52.269Z",
     "stats": {
-      "total": 2,
+      "total": 3,
       "A": 0,
       "B": 0,
-      "C": 2,
+      "C": 3,
       "X": 0
     },
-    "summary": "C类·例行提及 2 条",
+    "summary": "C类·例行提及 3 条",
     "tiers": {
       "B": [],
       "C": [
         {
-          "id": 9,
+          "id": 29,
           "hash": "9644a9d18845d8da50156dd0b3f38eaca21816d7",
           "title": "港元定存3個月排行榜　前十大3.35厘起　滙豐驚現3.6厘",
           "link": "https://wealth.hket.com/article/4239551/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -1576,7 +1664,78 @@
           "created_at": "2026-12-23T07:08:30.938Z"
         },
         {
-          "id": 10,
+          "id": 30,
+          "hash": "feaa744347220cc087377c60a66a0006b9401366",
+          "title": "【港元定存】港元1年定存再爆頂3.78厘　滙豐突擊全周17銀行加息",
+          "link": "https://wealth.hket.com/article/4243338/",
+          "description": "原文正文核验：一周加息榜：創興 3.6厘（+0.1），與東亞、匯立、工銀亞洲同列3.5–3.6厘檔",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-23T07:10:58.546Z",
+          "tier": "C",
+          "tier_reason": "全周17銀行加息榜含創興加0.1厘",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_1223",
+          "created_at": "2026-12-23T07:10:58.546Z"
+        },
+        {
+          "id": 31,
+          "hash": "573f284952679ffc633d25806fb0ad8226d79f1b",
+          "title": "构建多层次养老服务体系，越秀康养打造高品质养老新标杆",
+          "link": "https://gz.house.ifeng.com/news/2026_12_19-57560546_0.shtml",
+          "description": "原文正文核验：同时，依托越秀集团旗下创兴银行、香港人寿两大香港金融平台，项目进一步打通跨境支付和保险权益兑换通道。（凤凰网房产广州 2026-12-19 14:36）",
+          "source_id": "s_ifeng_gz",
+          "source_name": "凤凰网房产广州",
+          "source_cat": "cn_mainland",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
+          "tier": "C",
+          "tier_reason": "越秀康养·依托创兴银行、香港人寿跨境金融平台",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
+        }
+      ],
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 29,
+          "hash": "9644a9d18845d8da50156dd0b3f38eaca21816d7",
+          "title": "港元定存3個月排行榜　前十大3.35厘起　滙豐驚現3.6厘",
+          "link": "https://wealth.hket.com/article/4239551/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "hket站内搜索正文核验证据：100元 新資金 富邦銀行 3.45厘 100萬元 手機銀行新資金 交銀香港 3.4厘 100萬元 理財客戶網上新資金 集友銀行 3.4厘 100萬元 新資金 創興銀行 3.4厘 50萬元 現有客戶網上開立 信銀國際 3.4厘 1萬元 手機銀行開立 工銀亞洲 3.365厘 300萬元 工銀財富客戶電子渠道開立 大眾銀行 3.35厘 50萬元 手機銀行開立有額外0.15厘 滙豐銀行︰特選客戶3.6厘、「獎賞錢定存」3.295厘 滙豐銀行近期提供最",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-12-19",
+          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-23T07:08:30.938Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-23T07:08:30.938Z"
+        },
+        {
+          "id": 30,
           "hash": "feaa744347220cc087377c60a66a0006b9401366",
           "title": "【港元定存】港元1年定存再爆頂3.78厘　滙豐突擊全周17銀行加息",
           "link": "https://wealth.hket.com/article/4243338/",
@@ -1598,53 +1757,28 @@
           "created_at": "2026-12-23T07:10:58.546Z"
         }
       ],
-      "X": []
-    },
-    "by_category": {
-      "hk_business": [
+      "cn_mainland": [
         {
-          "id": 9,
-          "hash": "9644a9d18845d8da50156dd0b3f38eaca21816d7",
-          "title": "港元定存3個月排行榜　前十大3.35厘起　滙豐驚現3.6厘",
-          "link": "https://wealth.hket.com/article/4239551/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
-          "description": "hket站内搜索正文核验证据：100元 新資金 富邦銀行 3.45厘 100萬元 手機銀行新資金 交銀香港 3.4厘 100萬元 理財客戶網上新資金 集友銀行 3.4厘 100萬元 新資金 創興銀行 3.4厘 50萬元 現有客戶網上開立 信銀國際 3.4厘 1萬元 手機銀行開立 工銀亞洲 3.365厘 300萬元 工銀財富客戶電子渠道開立 大眾銀行 3.35厘 50萬元 手機銀行開立有額外0.15厘 滙豐銀行︰特選客戶3.6厘、「獎賞錢定存」3.295厘 滙豐銀行近期提供最",
-          "source_id": "s0160",
-          "source_name": "香港經濟日報·搜尋·創興",
-          "source_cat": "hk_business",
+          "id": 31,
+          "hash": "573f284952679ffc633d25806fb0ad8226d79f1b",
+          "title": "构建多层次养老服务体系，越秀康养打造高品质养老新标杆",
+          "link": "https://gz.house.ifeng.com/news/2026_12_19-57560546_0.shtml",
+          "description": "原文正文核验：同时，依托越秀集团旗下创兴银行、香港人寿两大香港金融平台，项目进一步打通跨境支付和保险权益兑换通道。（凤凰网房产广州 2026-12-19 14:36）",
+          "source_id": "s_ifeng_gz",
+          "source_name": "凤凰网房产广州",
+          "source_cat": "cn_mainland",
           "lang": "CH",
           "pub_date": "2026-12-19",
-          "fetch_date": "2026-12-23T07:08:30.938Z",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
           "tier": "C",
-          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
-          "body_verified": true,
-          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
-          "body_verified_at": "2026-12-23T07:08:30.938Z",
-          "verified_by": "body",
-          "status": "active",
-          "provenance": "hket_search",
-          "created_at": "2026-12-23T07:08:30.938Z"
-        },
-        {
-          "id": 10,
-          "hash": "feaa744347220cc087377c60a66a0006b9401366",
-          "title": "【港元定存】港元1年定存再爆頂3.78厘　滙豐突擊全周17銀行加息",
-          "link": "https://wealth.hket.com/article/4243338/",
-          "description": "原文正文核验：一周加息榜：創興 3.6厘（+0.1），與東亞、匯立、工銀亞洲同列3.5–3.6厘檔",
-          "source_id": "s0160",
-          "source_name": "香港經濟日報·搜尋·創興",
-          "source_cat": "hk_business",
-          "lang": "CH",
-          "pub_date": "2026-12-19",
-          "fetch_date": "2026-12-23T07:10:58.546Z",
-          "tier": "C",
-          "tier_reason": "全周17銀行加息榜含創興加0.1厘",
+          "tier_reason": "越秀康养·依托创兴银行、香港人寿跨境金融平台",
           "body_verified": true,
           "body_scope": "article",
-          "body_verified_at": "2026-12-23T07:10:58.546Z",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
           "verified_by": "body",
           "status": "active",
-          "provenance": "catchup_1223",
-          "created_at": "2026-12-23T07:10:58.546Z"
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
         }
       ]
     }
@@ -3745,20 +3879,20 @@
   },
   {
     "report_date": "2026-11-30",
-    "generated_at": "2026-12-07T04:54:09.496Z",
+    "generated_at": "2026-12-29T02:34:52.182Z",
     "stats": {
-      "total": 3,
+      "total": 4,
       "A": 0,
       "B": 0,
-      "C": 3,
+      "C": 4,
       "X": 0
     },
-    "summary": "C类·例行提及 3 条",
+    "summary": "C类·例行提及 4 条",
     "tiers": {
       "B": [],
       "C": [
         {
-          "id": 12,
+          "id": 71,
           "hash": "6ce2610a17b06a5228f4c30f686595ebd5c6a9f1",
           "title": "【港元定存】港元定存快閃息88厘終極倒數　1年期突爆3.68厘再衝頂",
           "link": "https://inews.hket.com/article/4233080/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
@@ -3780,7 +3914,7 @@
           "created_at": "2026-12-03T07:47:16.959Z"
         },
         {
-          "id": 13,
+          "id": 72,
           "hash": "f7fa240ad7679efac98a3553a3fb708d27c399d9",
           "title": "美元定期存款利率大比拼【截至 2026 年 11 月 30 日】",
           "link": "https://www.stashaway.hk/r/best-usd-time-deposit-interest-rates-and-offers",
@@ -3803,7 +3937,102 @@
           "created_at": "2026-12-03T07:48:02.537Z"
         },
         {
-          "id": 14,
+          "id": 73,
+          "hash": "4a08b3e7a52d973cf2b4ca43245fdbe939f16528",
+          "title": "人民幣定期存款利率大比拼【截至 2026 年 11 月 30 日】",
+          "link": "https://www.stashaway.hk/r/best-rmb-time-deposit-interest-rates-and-offers",
+          "description": "正文核验：RMB 10,000 Hang Seng Bank 1.10% ... RMB 5,000 Chong Hing Bank 0.35%",
+          "source_id": "stashaway",
+          "source_name": "StashAway Hong Kong",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-11-30",
+          "fetch_date": "2026-12-03T07:48:02.537Z",
+          "tier": "C",
+          "tier_reason": "正文含创兴·标题未点名（Google News 发现，逐篇正文核验）",
+          "body_verified": true,
+          "body_scope": "page_fallback",
+          "body_verified_at": "2026-12-03T07:48:02.537Z",
+          "verified_by": "body",
+          "discovery": "google_news_body_verified",
+          "status": "active",
+          "provenance": "catchup_1203",
+          "created_at": "2026-12-03T07:48:02.537Z"
+        },
+        {
+          "id": 74,
+          "hash": "e4ed1445c3ce8bcb7695b59696395dce1a8c345a",
+          "title": "越秀集团与广东省中医院签订战略合作协议 共建医康养融合服务生态",
+          "link": "https://hainan.ifeng.com/c/8yT7dGFbSwA",
+          "description": "原文正文核验：越秀集团党委书记、董事长陈强，越秀资本党委书记、董事长、创兴银行董事会主席、香港人寿董事局主席李锋，广州中医药大学副校长、广东省中医院院长张忠德等出席仪式并见证签约。（凤凰网 2026-11-30 12:39）",
+          "source_id": "s_ifeng",
+          "source_name": "凤凰网",
+          "source_cat": "cn_mainland",
+          "lang": "CH",
+          "pub_date": "2026-11-30",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
+          "tier": "C",
+          "tier_reason": "越秀集团战略合作签约·创兴银行董事会主席李锋出席",
+          "body_verified": true,
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
+        }
+      ],
+      "X": []
+    },
+    "by_category": {
+      "hk_business": [
+        {
+          "id": 71,
+          "hash": "6ce2610a17b06a5228f4c30f686595ebd5c6a9f1",
+          "title": "【港元定存】港元定存快閃息88厘終極倒數　1年期突爆3.68厘再衝頂",
+          "link": "https://inews.hket.com/article/4233080/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
+          "description": "正文核验：厘 *OCBC華僑銀行3個月3.5厘：門檻300萬元，合資格全新「宏富理財」客戶 *星展3個月3.3厘：門檻50萬元 *創興3個月3.25厘：門檻50萬，全新客戶成功完成任何2個或以上「指定項目」 *工銀亞洲3個月及半年3.4厘，98天、188天及388天3.35厘：門檻300萬元 *渣打1年3.1厘、3個月及半年2.",
+          "source_id": "s0160",
+          "source_name": "香港經濟日報·搜尋·創興",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-11-30",
+          "fetch_date": "2026-12-03T07:47:16.959Z",
+          "tier": "C",
+          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "body_verified": true,
+          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
+          "body_verified_at": "2026-12-03T07:47:16.959Z",
+          "verified_by": "body",
+          "status": "active",
+          "provenance": "hket_search",
+          "created_at": "2026-12-03T07:47:16.959Z"
+        },
+        {
+          "id": 72,
+          "hash": "f7fa240ad7679efac98a3553a3fb708d27c399d9",
+          "title": "美元定期存款利率大比拼【截至 2026 年 11 月 30 日】",
+          "link": "https://www.stashaway.hk/r/best-usd-time-deposit-interest-rates-and-offers",
+          "description": "正文核验：USD 2,000 Chong Hing Bank 0.25% ... USD 10,000 Chong Hing Bank 0.25%",
+          "source_id": "stashaway",
+          "source_name": "StashAway Hong Kong",
+          "source_cat": "hk_business",
+          "lang": "CH",
+          "pub_date": "2026-11-30",
+          "fetch_date": "2026-12-03T07:48:02.537Z",
+          "tier": "C",
+          "tier_reason": "正文含创兴·标题未点名（Google News 发现，逐篇正文核验）",
+          "body_verified": true,
+          "body_scope": "page_fallback",
+          "body_verified_at": "2026-12-03T07:48:02.537Z",
+          "verified_by": "body",
+          "discovery": "google_news_body_verified",
+          "status": "active",
+          "provenance": "catchup_1203",
+          "created_at": "2026-12-03T07:48:02.537Z"
+        },
+        {
+          "id": 73,
           "hash": "4a08b3e7a52d973cf2b4ca43245fdbe939f16528",
           "title": "人民幣定期存款利率大比拼【截至 2026 年 11 月 30 日】",
           "link": "https://www.stashaway.hk/r/best-rmb-time-deposit-interest-rates-and-offers",
@@ -3826,77 +4055,28 @@
           "created_at": "2026-12-03T07:48:02.537Z"
         }
       ],
-      "X": []
-    },
-    "by_category": {
-      "hk_business": [
+      "cn_mainland": [
         {
-          "id": 12,
-          "hash": "6ce2610a17b06a5228f4c30f686595ebd5c6a9f1",
-          "title": "【港元定存】港元定存快閃息88厘終極倒數　1年期突爆3.68厘再衝頂",
-          "link": "https://inews.hket.com/article/4233080/?mtc=40001&srkw=%E5%89%B5%E8%88%88",
-          "description": "正文核验：厘 *OCBC華僑銀行3個月3.5厘：門檻300萬元，合資格全新「宏富理財」客戶 *星展3個月3.3厘：門檻50萬元 *創興3個月3.25厘：門檻50萬，全新客戶成功完成任何2個或以上「指定項目」 *工銀亞洲3個月及半年3.4厘，98天、188天及388天3.35厘：門檻300萬元 *渣打1年3.1厘、3個月及半年2.",
-          "source_id": "s0160",
-          "source_name": "香港經濟日報·搜尋·創興",
-          "source_cat": "hk_business",
+          "id": 74,
+          "hash": "e4ed1445c3ce8bcb7695b59696395dce1a8c345a",
+          "title": "越秀集团与广东省中医院签订战略合作协议 共建医康养融合服务生态",
+          "link": "https://hainan.ifeng.com/c/8yT7dGFbSwA",
+          "description": "原文正文核验：越秀集团党委书记、董事长陈强，越秀资本党委书记、董事长、创兴银行董事会主席、香港人寿董事局主席李锋，广州中医药大学副校长、广东省中医院院长张忠德等出席仪式并见证签约。（凤凰网 2026-11-30 12:39）",
+          "source_id": "s_ifeng",
+          "source_name": "凤凰网",
+          "source_cat": "cn_mainland",
           "lang": "CH",
           "pub_date": "2026-11-30",
-          "fetch_date": "2026-12-03T07:47:16.959Z",
+          "fetch_date": "2026-12-29T02:34:48.421Z",
           "tier": "C",
-          "tier_reason": "hket站内搜索正文核验·正文含创兴·标题未点名",
+          "tier_reason": "越秀集团战略合作签约·创兴银行董事会主席李锋出席",
           "body_verified": true,
-          "body_scope": "<article[^>]*\\bclass=[\"'][^\"']*\\bprint\\b",
-          "body_verified_at": "2026-12-03T07:47:16.959Z",
+          "body_scope": "article",
+          "body_verified_at": "2026-12-29T02:34:48.421Z",
           "verified_by": "body",
           "status": "active",
-          "provenance": "hket_search",
-          "created_at": "2026-12-03T07:47:16.959Z"
-        },
-        {
-          "id": 13,
-          "hash": "f7fa240ad7679efac98a3553a3fb708d27c399d9",
-          "title": "美元定期存款利率大比拼【截至 2026 年 11 月 30 日】",
-          "link": "https://www.stashaway.hk/r/best-usd-time-deposit-interest-rates-and-offers",
-          "description": "正文核验：USD 2,000 Chong Hing Bank 0.25% ... USD 10,000 Chong Hing Bank 0.25%",
-          "source_id": "stashaway",
-          "source_name": "StashAway Hong Kong",
-          "source_cat": "hk_business",
-          "lang": "CH",
-          "pub_date": "2026-11-30",
-          "fetch_date": "2026-12-03T07:48:02.537Z",
-          "tier": "C",
-          "tier_reason": "正文含创兴·标题未点名（Google News 发现，逐篇正文核验）",
-          "body_verified": true,
-          "body_scope": "page_fallback",
-          "body_verified_at": "2026-12-03T07:48:02.537Z",
-          "verified_by": "body",
-          "discovery": "google_news_body_verified",
-          "status": "active",
-          "provenance": "catchup_1203",
-          "created_at": "2026-12-03T07:48:02.537Z"
-        },
-        {
-          "id": 14,
-          "hash": "4a08b3e7a52d973cf2b4ca43245fdbe939f16528",
-          "title": "人民幣定期存款利率大比拼【截至 2026 年 11 月 30 日】",
-          "link": "https://www.stashaway.hk/r/best-rmb-time-deposit-interest-rates-and-offers",
-          "description": "正文核验：RMB 10,000 Hang Seng Bank 1.10% ... RMB 5,000 Chong Hing Bank 0.35%",
-          "source_id": "stashaway",
-          "source_name": "StashAway Hong Kong",
-          "source_cat": "hk_business",
-          "lang": "CH",
-          "pub_date": "2026-11-30",
-          "fetch_date": "2026-12-03T07:48:02.537Z",
-          "tier": "C",
-          "tier_reason": "正文含创兴·标题未点名（Google News 发现，逐篇正文核验）",
-          "body_verified": true,
-          "body_scope": "page_fallback",
-          "body_verified_at": "2026-12-03T07:48:02.537Z",
-          "verified_by": "body",
-          "discovery": "google_news_body_verified",
-          "status": "active",
-          "provenance": "catchup_1203",
-          "created_at": "2026-12-03T07:48:02.537Z"
+          "provenance": "catchup_mainland_1229",
+          "created_at": "2026-12-29T02:34:48.421Z"
         }
       ]
     }

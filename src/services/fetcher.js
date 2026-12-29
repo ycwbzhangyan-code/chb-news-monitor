@@ -272,8 +272,21 @@ async function fetchOneSource(source) {
 }
 
 async function fetchAllSources(daysWindow = 7, concurrency = 20) {
-  const sources = SOURCES.sources.filter(s => s.rss && s.rss.length > 0);
-  console.log(`[Fetcher] 开始采集 ${sources.length} 个RSS源 (并发: ${concurrency})`);
+  // 2026-12-29 聚焦监测：只抓 monitor=focus/discovery 的源（paused/alias/library 跳过），
+  // 并按 RSS URL 去重，避免多个条目共用同一地址被重复抓取。
+  const seenUrls = new Set();
+  const allRss = SOURCES.sources.filter(s => s.rss && s.rss.length > 0);
+  const sources = allRss.filter(s => {
+    const m = s.monitor;
+    if (m === 'paused' || m === 'alias' || m === 'library') return false;
+    const u = String(s.rss).trim();
+    if (seenUrls.has(u)) return false;
+    seenUrls.add(u);
+    return true;
+  });
+  const pausedCount = allRss.filter(s => s.monitor === 'paused').length;
+  const aliasCount = allRss.filter(s => s.monitor === 'alias').length;
+  console.log(`[Fetcher] 开始采集 ${sources.length} 个RSS源（聚焦模式：跳过 paused ${pausedCount} / alias ${aliasCount}，并发: ${concurrency}）`);
   const results = [];
   const allHits = [];
   let batchNum = 0;
