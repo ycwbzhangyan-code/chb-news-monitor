@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-30T01:28:27.860Z",
+  "run_at": "2026-12-30T04:48:39.367Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "255/256源正常，1源失败，命中2506"
+      "detail": "244/256源正常，12源失败，命中2495"
     },
     {
       "name": "site_crawlers",
@@ -23,13 +23,13 @@
     },
     {
       "name": "hket_search_scan",
-      "ok": true,
-      "detail": "新增1条/回填0条"
+      "ok": false,
+      "detail": "搜索通道返回空（已重试），本轮未覆盖，需人工补扫"
     },
     {
       "name": "external_media_scan",
-      "ok": true,
-      "detail": "核验0条/入库0条"
+      "ok": false,
+      "detail": "spawnSync /opt/hostedtoolcache/node/18.20.8/x64/bin/node ETIMEDOUT"
     },
     {
       "name": "hkma_fraud_scan",
@@ -37,7 +37,10 @@
       "detail": "新增0条"
     }
   ],
-  "status": "ok_no_hits",
-  "failed_steps": [],
-  "note": "12/30 本地全量采集：rss 255/256 源正常、命中 2506；hket 站内搜索扫描 170 篇、新增 1 条（4247648《8大高息遺珠》創興銀行3.7厘，發布時間 2026/12/29 17:00，已计入 12/29 日报）；Google News 交叉核对补录 1 条（4247893《盤點12月新推港元定存息最高18厘》創興5連加至3.7厘，12/29 17:04，已计入 12/29 日报）；其余环节 0 新增。12/30 截至 09:50 暂无新稿。"
+  "status": "partial_failure",
+  "failed_steps": [
+    "hket_search_scan",
+    "external_media_scan"
+  ],
+  "note": "部分采集环节失败：hket_search_scan"
 }
