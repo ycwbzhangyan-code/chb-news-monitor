@@ -1,10 +1,10 @@
 {
-  "run_at": "2027-01-01T04:22:58.833Z",
+  "run_at": "2027-01-02T03:47:16.220Z",
   "steps": [
     {
       "name": "rss_fetch",
       "ok": true,
-      "detail": "249/256源正常，7源失败，命中2486"
+      "detail": "249/256源正常，7源失败，命中2365"
     },
     {
       "name": "site_crawlers",
@@ -28,8 +28,8 @@
     },
     {
       "name": "external_media_scan",
-      "ok": true,
-      "detail": "核验0条/入库0条"
+      "ok": false,
+      "detail": "spawnSync /opt/hostedtoolcache/node/18.20.8/x64/bin/node ETIMEDOUT"
     },
     {
       "name": "hkma_fraud_scan",
@@ -39,7 +39,8 @@
   ],
   "status": "partial_failure",
   "failed_steps": [
-    "hket_search_scan"
+    "hket_search_scan",
+    "external_media_scan"
   ],
   "note": "部分采集环节失败：hket_search_scan"
 }
